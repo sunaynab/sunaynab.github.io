@@ -27,8 +27,8 @@ img,video{display:block;max-width:100%}
 .work>h2{font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.2;margin-bottom:2rem}
 .cards{display:grid;gap:4rem 2.5rem}
 .card{display:block;color:var(--ink);text-decoration:none}
-.shot{display:block;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:var(--line)}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.shot{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:#E0ECED}
+.shot img{width:auto;height:62%}
 .card strong{display:block;font:italic 500 clamp(2rem,4vw,2.75rem)/1.15 "Noto Serif Display",Didot,serif;letter-spacing:-.02em;color:var(--navy);margin:1.5rem 0 .6rem}
 .card .go{display:inline-block;margin-top:.9rem;font-weight:700;color:var(--indigo);text-decoration:underline;text-underline-offset:.2em}
 .card:hover .go{color:var(--navy)}
