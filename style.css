@@ -1,0 +1,85 @@
+:root{--navy:#0B1230;--indigo:#4B4DED;--mint:#2DD4A7;--page:#F8F7F4;--ink:#171A26;--soft:rgba(23,26,38,.72);--line:rgba(11,18,48,.16);--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.65 "Manrope",system-ui,sans-serif}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{color:var(--navy)}
+h1,h2{font-family:"Noto Serif Display",Didot,"Times New Roman",serif;font-style:italic;font-weight:500;letter-spacing:-.02em}
+h3{font-size:1.125rem;line-height:1.35;font-weight:700}
+a{color:var(--indigo);text-underline-offset:.2em}
+a:focus-visible,video:focus-visible{outline:3px solid var(--indigo);outline-offset:4px}
+img,video{display:block;max-width:100%}
+.wrap{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding:2rem 0;font-weight:600}
+.top a{color:var(--ink);text-decoration:none}
+.top a:hover{color:var(--indigo);text-decoration:underline}
+.top span{display:flex;gap:1.25rem}
+
+.intro{padding:clamp(3rem,8vw,6.5rem) 0 clamp(4rem,8vw,6.5rem)}
+.intro h1{font-size:clamp(2.75rem,8vw,6rem);line-height:1.08}
+.intro p{font-size:1.25rem;line-height:1.5;margin-top:clamp(1.5rem,3vw,2.25rem)}
+.line{display:block;overflow:hidden;padding:.1em .12em .22em;margin:-.1em -.12em -.22em}
+.line>span{display:block}
+
+.work{padding-bottom:clamp(6rem,12vw,10rem)}
+.work>h2{font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.2;margin-bottom:2rem}
+.cards{display:grid;gap:4rem 2.5rem}
+.card{display:block;color:var(--ink);text-decoration:none}
+.shot{display:block;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.card strong{display:block;font:italic 500 clamp(2rem,4vw,2.75rem)/1.15 "Noto Serif Display",Didot,serif;letter-spacing:-.02em;color:var(--navy);margin:1.5rem 0 .6rem}
+.card .go{display:inline-block;margin-top:.9rem;font-weight:700;color:var(--indigo);text-decoration:underline;text-underline-offset:.2em}
+.card:hover .go{color:var(--navy)}
+
+.head{padding:clamp(2.5rem,6vw,5rem) 0 clamp(3.5rem,7vw,5.5rem)}
+.head h1{font-size:clamp(3rem,9vw,6.5rem);line-height:1.08}
+.lede{font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.45;max-width:30ch;margin-top:1.5rem;text-wrap:balance}
+.actions{display:flex;flex-wrap:wrap;gap:1rem 1.75rem;align-items:center;margin-top:2.5rem;font-weight:700}
+.main{background:var(--indigo);color:#fff;text-decoration:none;padding:.95rem 1.5rem;border-radius:6px}
+.main:hover{background:var(--navy)}
+video{width:100%;height:auto;border-radius:6px;background:var(--line)}
+figcaption,.small{font-size:.9375rem;line-height:1.55;color:var(--soft);margin-top:.9rem}
+.part{padding:clamp(3.5rem,8vw,6.5rem) 0;border-top:1px solid var(--line)}
+.ts-video{padding-bottom:clamp(4rem,8vw,6.5rem)}
+.part h2{font-size:clamp(2rem,4.5vw,3.25rem);line-height:1.15}
+.part>.wrap>p{max-width:46ch;margin-top:1.25rem;font-size:1.1875rem}
+.part>.wrap>p.small{font-size:.9375rem}
+.three{display:grid;gap:2.25rem 3rem;margin-top:2.75rem}
+.three p{margin-top:.5rem;max-width:34ch}
+.runs{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;max-width:34rem;margin-top:2.25rem}
+.runs i{aspect-ratio:1;background:var(--mint);border-radius:2px}
+.runs i.miss{background:none;border:2px solid var(--navy);border-radius:50%}
+.phone{max-width:19rem;margin:3.5rem auto 0}
+
+footer{background:var(--navy);color:#fff;padding:clamp(4rem,9vw,7rem) 0}
+footer h2{color:#fff;font-size:clamp(2.25rem,5vw,3.75rem);line-height:1.15}
+footer a{color:var(--mint);font-weight:700}
+footer h2 a{font-weight:500}
+footer a:focus-visible{outline-color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;margin-top:2rem}
+
+@media(min-width:48rem){
+ .cards{grid-template-columns:1fr 1fr}
+ .three{grid-template-columns:repeat(3,1fr)}
+ .split{display:grid;grid-template-columns:1fr 19rem;gap:5rem;align-items:center}
+ .phone{margin:0}
+}
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ .main{transition:background-color .3s}
+ .shot img{transition:transform 1.2s var(--ease)}
+ .card:hover .shot img{transform:scale(1.035)}
+ .js .line>span{animation:rise 1.1s var(--ease) both}
+ .js .line:nth-child(2)>span{animation-delay:.13s}
+ .js .line:nth-child(3)>span{animation-delay:.26s}
+ .js .late{animation:appear 1s .6s both}
+ .js .reveal{opacity:0;transform:translateY(1.5rem);transition:opacity .9s ease,transform .9s var(--ease)}
+ .js .reveal.in{opacity:1;transform:none}
+ .js .runs i{opacity:0;transform:scale(.3);transition:opacity .35s ease,transform .45s var(--ease);transition-delay:calc(var(--i)*28ms)}
+ .js .runs.in i{opacity:1;transform:none}
+ .js .runs.in i.miss{transition-delay:1.7s}
+}
+@keyframes rise{from{transform:translateY(115%)}}
+@keyframes appear{from{opacity:0}}
+@media print{.js .reveal,.js .runs i{opacity:1!important;transform:none!important}}

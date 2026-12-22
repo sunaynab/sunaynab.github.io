@@ -1,39 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Sunayna Bhikha</title>
-  <style>
-    :root { color-scheme: light dark; --bg: #f7f8f6; --text: #1d2a26; --muted: #56645f; --accent: #0b6b57; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #14201c; --text: #eef3f0; --muted: #a5b5ae; --accent: #7fd6bd; }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; display: grid; align-items: center;
-      padding: 2rem; background: var(--bg); color: var(--text);
-      font: 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-    main { width: 100%; max-width: 38rem; margin: 0 auto; }
-    h1 { margin: 0 0 1rem; font-size: clamp(2.25rem, 9vw, 3.75rem); line-height: 1.1; }
-    p { margin: 0 0 1.5rem; color: var(--muted); }
-    a { color: var(--accent); }
-    .status { font-size: 1rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>
+<title>Sunayna Bhikha: ML engineer and technical product lead</title>
+<meta name="description" content="I work out what to build, then I build it. AI product projects by Sunayna Bhikha.">
+<meta property="og:title" content="Sunayna Bhikha: ML engineer and technical product lead">
+<meta property="og:description" content="I work out what to build, then I build it. AI product projects by Sunayna Bhikha.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunaynabhikha.com/">
+<meta property="og:image" content="https://sunaynabhikha.com/time-steward-poster.jpg">
+<meta name="theme-color" content="#F8F7F4">
+<link rel="canonical" href="https://sunaynabhikha.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Noto+Serif+Display:ital,wght@1,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Sunayna Bhikha</h1>
-    <p>My portfolio is on its way.</p>
-    <p><a href="/reddit-vibe-check/">See the Reddit Vibe Check project</a></p>
-    <p class="status" id="status">Test page loaded.</p>
-  </main>
-  <script>
-    document.getElementById("status").textContent =
-      "Test page loaded from " + (location.host || "a local file") +
-      (location.protocol === "https:" ? " over HTTPS." : " without HTTPS.");
-  </script>
+<header class="wrap top">Sunayna Bhikha<span><a href="https://github.com/sunaynab">GitHub</a><a href="https://www.linkedin.com/in/sunaynabhikha">LinkedIn</a></span></header>
+<main>
+<section class="wrap intro">
+ <h1><span class="line"><span>I work out</span></span> <span class="line"><span>what to build,</span></span> <span class="line"><span>then I build it.</span></span></h1>
+ <p class="late">ML engineer and technical product lead.<br>8 years in engineering, 5 in AI.</p>
+</section>
+<section class="wrap work">
+ <h2 class="late">Which would you open first?</h2>
+ <div class="cards">
+  <a class="card" href="time-steward.html"><span class="shot"><img src="time-steward-poster.jpg" width="900" height="560" alt="Time Steward asking for approval before adding events to a calendar"></span><strong>Time Steward</strong>An AI agent that plans my week, and asks first.<br><span class="go">See Time Steward</span></a>
+  <a class="card" href="vibe-check.html"><span class="shot"><img src="vibe-check-poster.jpg" width="420" height="902" alt="Vibe Check quiz result showing the user's persona"></span><strong>Vibe Check</strong>A 60-second quiz that gets new users to a feed they love.<br><span class="go">See Vibe Check</span></a>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">
+<h2>What would you do differently?</h2>
+<div class="links"><a href="https://www.linkedin.com/in/sunaynabhikha">Message me on LinkedIn</a><a href="https://github.com/sunaynab">GitHub</a></div>
+</div></footer>
+<script src="site.js"></script>
 </body>
 </html>

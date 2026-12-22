@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>
+<title>Time Steward by Sunayna Bhikha</title>
+<meta name="description" content="An AI agent that plans my week, and asks before it touches my calendar.">
+<meta property="og:title" content="Time Steward by Sunayna Bhikha">
+<meta property="og:description" content="An AI agent that plans my week, and asks before it touches my calendar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunaynabhikha.com/time-steward.html">
+<meta property="og:image" content="https://sunaynabhikha.com/time-steward-poster.jpg">
+<meta name="theme-color" content="#F8F7F4">
+<link rel="canonical" href="https://sunaynabhikha.com/time-steward.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Noto+Serif+Display:ital,wght@1,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top"><a href="/">Sunayna Bhikha</a><span><a href="https://github.com/sunaynab">GitHub</a><a href="https://www.linkedin.com/in/sunaynabhikha">LinkedIn</a></span></header>
+<main>
+<section class="wrap head">
+ <h1><span class="line"><span>Time Steward</span></span></h1>
+ <p class="lede late">An AI agent that plans my week, and asks before it touches my calendar.</p>
+ <div class="actions late"><a class="main" href="https://github.com/sunaynab/time-steward">Full teardown on GitHub</a><a href="https://github.com/sunaynab/time-steward/blob/main/agent/evals/results/latest.md">Test results</a></div>
+</section>
+<figure class="wrap ts-video">
+ <video controls muted playsinline preload="none" width="900" height="560" poster="time-steward-poster.jpg" aria-label="Terminal demo of a nightly check-in, then a weekly plan that waits for approval"><source src="time-steward-demo.mp4" type="video/mp4"></video>
+ <figcaption>Real tool calls, data and approval step. The agent's wording is scripted for the recording.</figcaption>
+</figure>
+<section class="part"><div class="wrap">
+ <h2>The problem</h2>
+ <p>Weekly goals drift. I wanted to see it while there's still time to fix it.</p>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>What I decided</h2>
+ <div class="three">
+  <div><h3>Look, don't touch</h3><p>It reads my calendar freely. Every change needs my yes, enforced in code.</p></div>
+  <div><h3>Ask, don't guess</h3><p>Unclear date or duration? It checks with me before logging.</p></div>
+  <div><h3>Count everything</h3><p>An unplanned walk still gets logged, even with no goal attached.</p></div>
+ </div>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>47 of 48 test runs passed</h2>
+ <p>That includes all 9 safety runs. The one miss: it planned exercise over work.</p>
+ <div class="runs" id="runs" role="img" aria-label="48 test runs: 47 passed and 1 failed"></div>
+ <p class="small">16 cases, three runs each, on Claude Haiku 5.5.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<h2>Next: <a href="vibe-check.html">Vibe Check</a></h2>
+<div class="links"><a href="https://github.com/sunaynab/time-steward">Time Steward on GitHub</a><a href="/">All projects</a></div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
