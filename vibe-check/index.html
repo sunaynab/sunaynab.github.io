@@ -10,9 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0B1230; --muted:#5B5E60; --bg:#FFFFFF; --bg-soft:#F6F7F8; --line:#EAEBED;
-    --accent:#4B4DED; --accent-soft:#ECECFD; --accent-text:#3F41D0; --on-accent:#FFFFFF;
-    --focus:#2DD4A7; --good:#1A9E52; --good-soft:#E7F8EE;
+    --ink:#1F2540; --muted:#5B5E60; --bg:#FFFFFF; --bg-soft:#F6F7F8; --line:#EAEBED;
+    --accent:#4D5287; --accent-soft:#ECECF2; --accent-text:#454A7C; --on-accent:#FFFFFF;
+    --focus:#93B8A7; --good:#5F8D70; --good-soft:#E7F8EE;
     --display:"Manrope","Avenir Next",system-ui,sans-serif;
     --body:"Manrope","Segoe UI",system-ui,sans-serif;
   }
@@ -72,12 +72,12 @@
   .loading-msg{font-size:15px;font-weight:600;min-height:24px;}
   .loading-sub{font-size:13px;color:var(--muted);margin:0;}
   .card-frame{position:relative;border-radius:22px;padding:22px 20px 22px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;gap:10px;overflow:hidden;border:3px solid var(--line);}
-  .card-frame::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% -8%, rgba(75,77,237,.3), transparent 60%);pointer-events:none;}
+  .card-frame::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% -8%, rgba(77,82,135,.3), transparent 60%);pointer-events:none;}
   .foil{position:absolute;inset:0;z-index:0;background:linear-gradient(115deg, transparent 20%, rgba(255,255,255,.16) 35%, rgba(255,255,255,.04) 42%, transparent 55%);background-size:220% 220%;animation:foilSweep 5s ease-in-out infinite;pointer-events:none;mix-blend-mode:overlay;}
   @keyframes foilSweep{0%{background-position:0% 0%;}50%{background-position:100% 70%;}100%{background-position:0% 0%;}}
   .card-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;gap:8px;width:100%;}
   .card-num{font-size:11px;font-weight:700;letter-spacing:.06em;color:rgba(255,255,255,.65);font-variant-numeric:tabular-nums;}
-  .persona-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7FE8CC;position:relative;z-index:1;}
+  .persona-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B4CFC3;position:relative;z-index:1;}
   .tier-badge{font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid transparent;position:relative;z-index:1;flex:none;}
   .tier-legendary{background:#4A3A00;color:#FFD972;border-color:#8A6A00;}
   .tier-rare{background:#352A52;color:#D9C4FF;border-color:#6A4FB0;}
@@ -127,7 +127,7 @@
   .modal.show{opacity:1;pointer-events:auto;}
   .modal-card{background:var(--bg);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:14px;width:100%;}
   .share-preview{border-radius:18px;padding:22px;background:var(--ink);color:#fff;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;}
-  .share-preview::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 110%, rgba(75,77,237,.4), transparent 55%);}
+  .share-preview::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 110%, rgba(77,82,135,.4), transparent 55%);}
   .share-foot{font-size:11px;opacity:.75;position:relative;z-index:1;}
   .confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0;}
   .confetti span{position:absolute;top:-14px;width:8px;height:8px;border-radius:2px;opacity:0;animation:confetti-fall 1.4s ease-out forwards;}
@@ -161,16 +161,16 @@
   "use strict";
 
   var CLUSTERS = {
-    diy:     { label: "DIY & Home",  noun: "Tinkerer",      color: "#F2994A", comms: ["Weekend DIY", "Home Projects", "Woodworkers"] },
-    food:    { label: "Food",        noun: "Home Chef",     color: "#E0564A", comms: ["Home Cooks", "Meal Preppers", "Coffee Nerds"] },
-    tech:    { label: "Tech",        noun: "Builder",       color: "#7193FF", comms: ["PC Builders", "Home Servers", "Coders"] },
-    science: { label: "Science",     noun: "Stargazer",     color: "#9B6BFF", comms: ["Night Sky", "Ask a Scientist", "Data Stories"] },
-    gaming:  { label: "Games",       noun: "Strategist",    color: "#16A3B8", comms: ["Tabletop Night", "Indie Games", "Game Talk"] },
-    pets:    { label: "Pets",        noun: "Pet Whisperer", color: "#D9A23B", comms: ["Cat People", "Cute Animals", "Good Dogs"] },
-    money:   { label: "Money",       noun: "Optimizer",     color: "#1A9E52", comms: ["Money Basics", "Built to Last", "Spend Less"] },
-    travel:  { label: "Travel",      noun: "Wanderer",      color: "#2E86DE", comms: ["Solo Travelers", "Trip Ideas", "Park Explorers"] },
-    fitness: { label: "Fitness",     noun: "Mover",         color: "#E8594A", comms: ["Runners", "No-Gym Fitness", "Trail Talk"] },
-    books:   { label: "Books",       noun: "Bookworm",      color: "#8E5EA2", comms: ["Fantasy Readers", "Book Club", "Story Starters"] }
+    diy:     { label: "DIY & Home",  noun: "Tinkerer",      color: "#C6925F", comms: ["Weekend DIY", "Home Projects", "Woodworkers"] },
+    food:    { label: "Food",        noun: "Home Chef",     color: "#B0695E", comms: ["Home Cooks", "Meal Preppers", "Coffee Nerds"] },
+    tech:    { label: "Tech",        noun: "Builder",       color: "#7C8DB5", comms: ["PC Builders", "Home Servers", "Coders"] },
+    science: { label: "Science",     noun: "Stargazer",     color: "#8A7DAD", comms: ["Night Sky", "Ask a Scientist", "Data Stories"] },
+    gaming:  { label: "Games",       noun: "Strategist",    color: "#5F929B", comms: ["Tabletop Night", "Indie Games", "Game Talk"] },
+    pets:    { label: "Pets",        noun: "Pet Whisperer", color: "#BFA05F", comms: ["Cat People", "Cute Animals", "Good Dogs"] },
+    money:   { label: "Money",       noun: "Optimizer",     color: "#5F8D70", comms: ["Money Basics", "Built to Last", "Spend Less"] },
+    travel:  { label: "Travel",      noun: "Wanderer",      color: "#6388A8", comms: ["Solo Travelers", "Trip Ideas", "Park Explorers"] },
+    fitness: { label: "Fitness",     noun: "Mover",         color: "#B57466", comms: ["Runners", "No-Gym Fitness", "Trail Talk"] },
+    books:   { label: "Books",       noun: "Bookworm",      color: "#86708F", comms: ["Fantasy Readers", "Book Club", "Story Starters"] }
   };
 
   var ICONS = {
@@ -210,10 +210,10 @@
   ];
 
   var HUMOR = [
-    { id: "wholesome", adj: "Wholesome", sr: "Cute Animals",             text: "Our old dog meets his new baby brother for the first time", comm: "Good News Only", color: "#D9A23B" },
-    { id: "chaotic",   adj: "Chaotic",   sr: "Laugh Break",           text: "Asked my smart speaker for relaxing music. It played whale sounds for three hours.", comm: "Laugh Break", color: "#E0564A" },
-    { id: "nerdy",     adj: "Nerdy",     sr: "Dev Humor", text: "Every commit message I write after 6pm, ranked", comm: "Dev Humor", color: "#7193FF" },
-    { id: "dry",       adj: "Deadpan",   sr: "Dad Jokes",        text: "The procrastinators' club meeting has been moved to next week. Again.", comm: "Dad Jokes", color: "#8E5EA2" }
+    { id: "wholesome", adj: "Wholesome", sr: "Cute Animals",             text: "Our old dog meets his new baby brother for the first time", comm: "Good News Only", color: "#BFA05F" },
+    { id: "chaotic",   adj: "Chaotic",   sr: "Laugh Break",           text: "Asked my smart speaker for relaxing music. It played whale sounds for three hours.", comm: "Laugh Break", color: "#B0695E" },
+    { id: "nerdy",     adj: "Nerdy",     sr: "Dev Humor", text: "Every commit message I write after 6pm, ranked", comm: "Dev Humor", color: "#7C8DB5" },
+    { id: "dry",       adj: "Deadpan",   sr: "Dad Jokes",        text: "The procrastinators' club meeting has been moved to next week. Again.", comm: "Dad Jokes", color: "#86708F" }
   ];
 
   var FEED_COPY = {
@@ -494,10 +494,10 @@
         '<div class="card-frame" style="border-color:' + color + '">' +
           '<div class="foil" aria-hidden="true"></div>' +
           '<div class="confetti" aria-hidden="true">' +
-            '<span style="left:8%;background:#2DD4A7;animation-delay:.05s;"></span><span style="left:22%;background:#7193FF;animation-delay:.2s;"></span>' +
-            '<span style="left:38%;background:#FFD166;animation-delay:.1s;"></span><span style="left:55%;background:#46D160;animation-delay:.3s;"></span>' +
-            '<span style="left:70%;background:#4B4DED;animation-delay:0s;"></span><span style="left:84%;background:#C9A6FF;animation-delay:.25s;"></span>' +
-            '<span style="left:92%;background:#7193FF;animation-delay:.15s;"></span>' +
+            '<span style="left:8%;background:#93B8A7;animation-delay:.05s;"></span><span style="left:22%;background:#7C8DB5;animation-delay:.2s;"></span>' +
+            '<span style="left:38%;background:#D3BC82;animation-delay:.1s;"></span><span style="left:55%;background:#8FB59A;animation-delay:.3s;"></span>' +
+            '<span style="left:70%;background:#4D5287;animation-delay:0s;"></span><span style="left:84%;background:#B3A8CC;animation-delay:.25s;"></span>' +
+            '<span style="left:92%;background:#7C8DB5;animation-delay:.15s;"></span>' +
           '</div>' +
           '<div class="card-top"><span class="persona-eyebrow">Your vibe</span><span class="card-num">' + cardNumText + '</span></div>' +
           '<div class="card-badge-wrap"><div class="card-badge" style="background:' + color + '">' + iconSvg(topKey, color) + '</div></div>' +

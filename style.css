@@ -1,4 +1,4 @@
-:root{--navy:#0B1230;--indigo:#4B4DED;--mint:#2DD4A7;--page:#F8F7F4;--ink:#171A26;--soft:rgba(23,26,38,.72);--line:rgba(11,18,48,.16);--ease:cubic-bezier(.2,.75,.2,1)}
+:root{--navy:#1F2540;--indigo:#4D5287;--mint:#93B8A7;--page:#F8F7F4;--ink:#171A26;--soft:rgba(23,26,38,.72);--line:rgba(31,37,64,.16);--ease:cubic-bezier(.2,.75,.2,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.65 "Manrope",system-ui,sans-serif}
