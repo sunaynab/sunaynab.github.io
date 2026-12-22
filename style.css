@@ -192,9 +192,9 @@ figcaption{text-align:center;text-wrap:balance}
 .ask h2{width:fit-content;margin-inline:auto}
 @media(max-width:22.5rem){
  .card .go{font-size:.82rem}
- .home .top{font-size:.88rem}
- .home .top .name{font-size:1.05rem}
- .home .top a{font-size:.88rem;margin-left:.7rem}
+ .top{font-size:.88rem}
+ .top .name{font-size:1.05rem!important;margin-left:0!important}
+ .top a{font-size:.88rem;margin-left:.7rem}
  footer h2{font-size:1.5rem}
 }
 /* Recommendations icon: a dot travels to one match at a time, and that match fills in. Still version: the first match is filled. */
@@ -232,3 +232,19 @@ figcaption{text-align:center;text-wrap:balance}
 .words mark{background:rgba(235,165,140,.42);color:var(--navy);padding:.12em .2em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 @media(max-width:47.99rem){.ask h2{font-size:min(5.3vw,1.9rem);white-space:nowrap}}
 .fact{display:block;text-wrap:balance}
+/* Homepage projects: three across on wide screens; one above two on phones and tablets. */
+@media(min-width:60rem){
+ .choice{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .shot{width:clamp(14rem,22vw,18rem)}
+ .card strong{font-size:min(2.3vw,1.9rem);white-space:nowrap}
+}
+@media(max-width:59.99rem){
+ .choice{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem 1.5rem}
+ .card:first-child{grid-column:1/-1}
+ .shot{width:min(100%,13rem)}
+ .choice .card:first-child .shot{width:min(calc(50vw - 2rem),13rem)}
+}
+@media(max-width:47.99rem){.links a[href^="mailto"]{flex-basis:100%}}
+.proof{margin-top:.6rem;font-weight:700;color:var(--navy);max-width:23rem;text-wrap:balance}
+@media(max-width:47.99rem){.proof{font-size:1rem;line-height:1.4}}
+@media(max-width:22.5rem){main form,main .wrap>*{min-width:0}main form input{min-width:0;width:100%}}

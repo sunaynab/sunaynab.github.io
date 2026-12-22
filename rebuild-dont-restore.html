@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>
+<title>Rebuild, Don't Restore - Sunayna Bhikha</title>
+<meta name="description" content="I cut a feature to ship an upgrade, then rebuilt it better.">
+<meta property="og:title" content="Rebuild, Don't Restore - Sunayna Bhikha">
+<meta property="og:description" content="I cut a feature to ship an upgrade, then rebuilt it better.">
+<meta property="og:image" content="https://sunaynabhikha.com/share.png?v=4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunaynabhikha.com/rebuild-dont-restore.html">
+<meta name="theme-color" content="#F4F8F8">
+<link rel="canonical" href="https://sunaynabhikha.com/rebuild-dont-restore.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Noto+Serif+Display:ital,wght@1,400..600&display=swap">
+<link rel="stylesheet" href="style.css?v=40">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+.match-demo{display:grid;gap:1rem;margin:2.5rem 0 0;text-align:left}
+.head .small{text-wrap:balance}
+@media(min-width:60rem){.match-demo{margin:0}}
+@media(max-width:47.99rem){.head h1{font-size:min(10vw,3.25rem)}}
+.match-demo>p{font-weight:700;color:var(--navy);margin:0}
+.panel{border:1px solid var(--line);border-radius:1rem;padding:1.15rem 1.25rem;background:#fff}
+.panel b{display:block;color:var(--indigo);font-size:1rem;margin-bottom:.5rem}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{padding:.5rem 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
+.panel li span{color:var(--soft);font-size:.9375rem;white-space:nowrap}
+.panel.after{background:var(--navy);color:#fff}
+.panel.after b{color:var(--mint)}
+.panel.after li{border-color:rgba(255,255,255,.2)}
+.panel.after li span{color:rgba(255,255,255,.8)}
+.match-demo figcaption{text-align:center}
+</style>
+</head>
+<body>
+<header class="wrap top"><a class="name" href="/">Sunayna Bhikha</a><span><a href="about.html">About</a><a href="https://github.com/sunaynab">GitHub</a><a href="https://www.linkedin.com/in/sunaynabhikha">LinkedIn</a></span></header>
+<main>
+<section class="wrap head split">
+ <div>
+ <div class="logo late"><svg class="disc" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="200" fill="#6BA9A9"/><g stroke-linecap="round" stroke-width="34" fill="none"><path stroke="#10353D" d="M122 272v-34M200 272v-86"/><path stroke="#FFFFFF" d="M278 272V134"/></g><path class="spark" fill="#fff" d="M278 62Q282.6 86.4 307 91Q282.6 95.6 278 120Q273.4 95.6 249 91Q273.4 86.4 278 62Z"/></svg></div>
+ <h1><span class="line"><span>Rebuild, Don't Restore</span></span></h1>
+ <p class="lede late">I cut a feature to ship an upgrade, then rebuilt it better.</p>
+ <p class="small late">From my work on recommendations. Details are generalized to protect confidentiality.</p>
+ </div>
+ <figure class="match-demo"><p>Recipes for a beginner cook</p>
+ <div class="panel"><b>Without skill level</b><ul><li>Buttered toast<span>Too easy</span></li><li>Handmade puff pastry<span>Too hard</span></li><li>Tomato pasta<span>Right level</span></li></ul></div>
+ <div class="panel after"><b>With skill level</b><ul><li>Tomato pasta<span>Right level</span></li><li>Veggie stir-fry<span>Right level</span></li><li>Homemade naan<span>Next step</span></li></ul></div>
+ <figcaption>The idea, shown with recipes. This isn't the real product.</figcaption></figure>
+</section>
+<section class="part" id="more"><div class="wrap">
+ <h2>The problem</h2>
+ <p>We were upgrading a recommendation product, and one of its matching rules stood in the way.</p>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>What I decided</h2>
+ <div class="three">
+  <div><h3>Don't carry it over</h3><p>The old rule was hard to reproduce, and it didn't perform very well.</p></div>
+  <div><h3>Ship without it</h3><p>Removing it let the upgrade go ahead.</p></div>
+  <div><h3>Bring it back better</h3><p>I worked with engineers to bring it back using an LLM instead of the old rule.</p></div>
+ </div>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>The tradeoff</h2>
+ <p>Without it, recommendations were less precise. Bringing it back became the priority.</p>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>How we knew it was ready</h2>
+ <p>We ran evals and checked the LLM's output against golden datasets before release.</p>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>Better than what we replaced</h2>
+ <p>The new version led to fewer customer cases than the original.</p>
+</div></section>
+</main>
+<a class="down next" href="#more" aria-label="Next section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5.5 12.5L12 19l6.5-6.5"/></svg></a>
+<footer><div class="wrap">
+<h2>Next: <a href="time-steward.html">Time Steward</a></h2>
+<div class="links"><a href="mailto:sunaynabhikha@gmail.com">sunaynabhikha@gmail.com</a><a href="about.html">About me</a><a href="/">All projects</a></div>
+</div></footer>
+<script src="site.js?v=6"></script>
+</body>
+</html>
