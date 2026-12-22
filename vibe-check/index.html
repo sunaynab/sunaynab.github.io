@@ -10,15 +10,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1F2540; --muted:#5B5E60; --bg:#FFFFFF; --bg-soft:#F6F7F8; --line:#EAEBED;
-    --accent:#4D5287; --accent-soft:#ECECF2; --accent-text:#454A7C; --on-accent:#FFFFFF;
-    --focus:#93B8A7; --good:#5F8D70; --good-soft:#E7F8EE;
+    --ink:#10353D; --muted:#5B5E60; --bg:#FFFFFF; --bg-soft:#F6F7F8; --line:#EAEBED;
+    --accent:#1B6675; --accent-soft:#E4EFF0; --accent-text:#17596A; --on-accent:#FFFFFF;
+    --focus:#EBA58C; --good:#5F8D70; --good-soft:#E7F8EE;
     --display:"Manrope","Avenir Next",system-ui,sans-serif;
     --body:"Manrope","Segoe UI",system-ui,sans-serif;
   }
   *{box-sizing:border-box;}
   html,body{margin:0;}
-  body{background:#F8F7F4;font-family:var(--body);color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 16px;}
+  body{background:#F4F8F8;font-family:var(--body);color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 16px;}
   h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-0.01em;}
   button{font:inherit;color:inherit;cursor:pointer;}
   button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;}
@@ -72,12 +72,12 @@
   .loading-msg{font-size:15px;font-weight:600;min-height:24px;}
   .loading-sub{font-size:13px;color:var(--muted);margin:0;}
   .card-frame{position:relative;border-radius:22px;padding:22px 20px 22px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;gap:10px;overflow:hidden;border:3px solid var(--line);}
-  .card-frame::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% -8%, rgba(77,82,135,.3), transparent 60%);pointer-events:none;}
+  .card-frame::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% -8%, rgba(27,102,117,.3), transparent 60%);pointer-events:none;}
   .foil{position:absolute;inset:0;z-index:0;background:linear-gradient(115deg, transparent 20%, rgba(255,255,255,.16) 35%, rgba(255,255,255,.04) 42%, transparent 55%);background-size:220% 220%;animation:foilSweep 5s ease-in-out infinite;pointer-events:none;mix-blend-mode:overlay;}
   @keyframes foilSweep{0%{background-position:0% 0%;}50%{background-position:100% 70%;}100%{background-position:0% 0%;}}
   .card-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;gap:8px;width:100%;}
   .card-num{font-size:11px;font-weight:700;letter-spacing:.06em;color:rgba(255,255,255,.65);font-variant-numeric:tabular-nums;}
-  .persona-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B4CFC3;position:relative;z-index:1;}
+  .persona-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F2C0AD;position:relative;z-index:1;}
   .tier-badge{font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid transparent;position:relative;z-index:1;flex:none;}
   .tier-legendary{background:#4A3A00;color:#FFD972;border-color:#8A6A00;}
   .tier-rare{background:#352A52;color:#D9C4FF;border-color:#6A4FB0;}
@@ -127,7 +127,7 @@
   .modal.show{opacity:1;pointer-events:auto;}
   .modal-card{background:var(--bg);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:14px;width:100%;}
   .share-preview{border-radius:18px;padding:22px;background:var(--ink);color:#fff;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;}
-  .share-preview::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 110%, rgba(77,82,135,.4), transparent 55%);}
+  .share-preview::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 110%, rgba(27,102,117,.4), transparent 55%);}
   .share-foot{font-size:11px;opacity:.75;position:relative;z-index:1;}
   .confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0;}
   .confetti span{position:absolute;top:-14px;width:8px;height:8px;border-radius:2px;opacity:0;animation:confetti-fall 1.4s ease-out forwards;}
@@ -494,9 +494,9 @@
         '<div class="card-frame" style="border-color:' + color + '">' +
           '<div class="foil" aria-hidden="true"></div>' +
           '<div class="confetti" aria-hidden="true">' +
-            '<span style="left:8%;background:#93B8A7;animation-delay:.05s;"></span><span style="left:22%;background:#7C8DB5;animation-delay:.2s;"></span>' +
+            '<span style="left:8%;background:#EBA58C;animation-delay:.05s;"></span><span style="left:22%;background:#7C8DB5;animation-delay:.2s;"></span>' +
             '<span style="left:38%;background:#D3BC82;animation-delay:.1s;"></span><span style="left:55%;background:#8FB59A;animation-delay:.3s;"></span>' +
-            '<span style="left:70%;background:#4D5287;animation-delay:0s;"></span><span style="left:84%;background:#B3A8CC;animation-delay:.25s;"></span>' +
+            '<span style="left:70%;background:#1B6675;animation-delay:0s;"></span><span style="left:84%;background:#B3A8CC;animation-delay:.25s;"></span>' +
             '<span style="left:92%;background:#7C8DB5;animation-delay:.15s;"></span>' +
           '</div>' +
           '<div class="card-top"><span class="persona-eyebrow">Your vibe</span><span class="card-num">' + cardNumText + '</span></div>' +
