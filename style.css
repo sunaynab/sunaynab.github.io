@@ -213,3 +213,11 @@ figcaption{text-align:center;text-wrap:balance}
 }
 @keyframes travel{0%{opacity:0;transform:none;animation-timing-function:ease-in-out}2%{opacity:1;transform:none;animation-timing-function:cubic-bezier(.5,0,.3,1)}13%{opacity:1;transform:translate(var(--x),var(--y))}15%,100%{opacity:0;transform:translate(var(--x),var(--y))}}
 @keyframes matched{0%,11%{transform:scale(0);animation-timing-function:cubic-bezier(.3,1.4,.5,1)}16%,41%{transform:scale(1);animation-timing-function:ease-in}46%,100%{transform:scale(0)}}
+/* Project pages: one arrow stays at the bottom of the screen until the end. */
+.next{position:fixed;left:50%;bottom:max(1.1rem,env(safe-area-inset-bottom));margin:0 0 0 -1.5rem;width:3rem;height:3rem;z-index:5;background:var(--navy);color:#fff;border-color:rgba(255,255,255,.35)}
+@media(hover:hover){.next:hover{background:var(--indigo)}}
+@media(hover:none){.next:hover{background:var(--navy)}}
+@media(max-width:47.99rem){.next{left:auto;right:1rem;margin:0}}
+.next.gone{opacity:0;visibility:hidden}
+@media(prefers-reduced-motion:no-preference){.next{transition:background-color .3s,opacity .35s,visibility .35s}}
+@media print{.next{display:none}}
