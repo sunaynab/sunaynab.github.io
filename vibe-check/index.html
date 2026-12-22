@@ -276,11 +276,11 @@
     };
   }
   var S = fresh();
-  var loadTimer = null, toastTimer = null;
+  var loadTimer = null, toastTimer = null, lastScreen = "";
 
   function rounds() {
     var intent = INTENTS.filter(function (i) { return i.id === S.intentId; })[0];
-    var n = intent && intent.utility ? 4 : 6;
+    var n = intent && intent.utility ? 3 : 4;
     return PAIRS.slice(0, n);
   }
   function totalSteps() { return rounds().length + 2; }
@@ -425,7 +425,7 @@
         '<h1 style="font-size:30px;line-height:1.08;">What\'s your<br><span style="color:var(--accent-text)">vibe?</span></h1>' +
         '<p class="lede">Pick between two posts. Every tap builds your result &mdash; and tunes a feed to match. No sign-up, no right answers.</p>' +
         '<div class="choice-grid" style="margin-top:4px;">' +
-          '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">1</span><div class="grow"><div class="name">Answer 6 to 8 quick questions</div><div class="why">This or that, no typing</div></div></div>' +
+          '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">1</span><div class="grow"><div class="name">Answer 5 or 6 quick questions</div><div class="why">This or that, no typing</div></div></div>' +
           '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">2</span><div class="grow"><div class="name">Get your vibe</div><div class="why">A shareable result, built from your picks</div></div></div>' +
           '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">3</span><div class="grow"><div class="name">Unlock your starter feed</div><div class="why">Communities picked to match your result</div></div></div>' +
         '</div>' +
@@ -437,8 +437,8 @@
 
     else if (S.screen === "intent") {
       html = '<div style="display:flex;flex-direction:column;gap:16px;flex:1;">' +
-        progressBar("Question 1 of " + totalSteps()) +
-        '<span class="eyebrow">Question 1</span><h2 style="font-size:23px;">What\'s calling to you right now?</h2>' +
+        progressBar("First question") +
+        '<span class="eyebrow">About you</span><h2 style="font-size:23px;">What\'s calling to you right now?</h2>' +
         '<div class="choice-grid">' + INTENTS.map(function (i) {
           return '<button class="chip" type="button" onclick="App.pickIntent(\'' + i.id + '\')"><span class="ico" aria-hidden="true">' + i.ico + '</span><span><b>' + esc(i.label) + '</b><span class="d">' + esc(i.d) + '</span></span></button>';
         }).join("") + '</div></div>';
@@ -547,6 +547,9 @@
     }
 
     el.innerHTML = html;
+    // Start each new screen at the top.
+    var at = S.screen + S.roundIdx;
+    if (at !== lastScreen) { el.scrollTop = 0; lastScreen = at; }
   }
 
   window.App = App;

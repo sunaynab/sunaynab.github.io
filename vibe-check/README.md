@@ -28,7 +28,7 @@ Vibe Check replaces the topic picker with a short game. Every answer teaches the
 | Step | What the user does | What the recommender learns |
 | --- | --- | --- |
 | 1. Intent | Says what brought them here | Whether to use a shorter, focused path |
-| 2. This or that | Picks which of two posts they'd open first (4 or 6 rounds) | What they like, and what they don't |
+| 2. This or that | Picks which of two posts they'd open first (3 or 4 rounds) | What they like, and what they don't |
 | 3. Humor | Picks the post that made them laugh | Tone: wholesome, chaotic, nerdy or deadpan |
 | 4. Result | Gets a persona and a starter pack of communities | One-tap joins, the strongest signal of all |
 | 5. First feed | Sees a tuned feed with first-week quests | Likes, saves and comments |
@@ -88,7 +88,7 @@ The goal is retention, not quiz completion. A fun quiz that leads to a bad feed 
 | --- | --- |
 | Sharing exposes personal interests | Opt-in, and shows only the persona |
 | Sensitive interests (health, politics, identity, adult content) | Never used in quiz pairs or results |
-| Quiz fatigue | Capped at 8 questions, with progress shown and skip available |
+| Quiz fatigue | Capped at 6 questions, with progress shown and skip available |
 | People pick what sounds good, not what they'll use | Quiz answers are a starting guess that should fade as real behavior comes in |
 | Quiet users dislike gamification | Quests are optional |
 | Filter bubbles | An exploration slot in the feed (planned) |
