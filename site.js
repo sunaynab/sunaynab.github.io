@@ -3,6 +3,7 @@
   var glass = document.querySelector(".hourglass");
   if (!glass || !glass.getAnimations) return;
   var card = glass.closest(".card");
+  if (!card) return;
   function speed(rate) { glass.getAnimations({ subtree: true }).forEach(function (a) { a.updatePlaybackRate(rate); }); }
   ["pointerenter", "focus"].forEach(function (e) { card.addEventListener(e, function () { speed(2.4); }); });
   ["pointerleave", "blur"].forEach(function (e) { card.addEventListener(e, function () { speed(1); }); });
