@@ -22,8 +22,6 @@ img,video{display:block;max-width:100%}
 .ask h2{font-size:clamp(1.45rem,4vw,2.5rem);line-height:1.2}
 .follows .sand,.follows .sand-top,.follows .sand-low{animation:none!important}
 .home #projects{scroll-margin-top:3.5rem}
-.home .work{padding-bottom:3rem}
-.home footer{background:linear-gradient(rgba(16,53,61,0),rgba(16,53,61,.28) 5rem,rgba(16,53,61,.75) 10rem,var(--navy) 14rem);padding-top:16rem}
 .down{display:grid;place-items:center;width:3.25rem;height:3.25rem;margin:1.1rem auto 0;border:1px solid var(--line);border-radius:50%;color:var(--navy)}
 .down:hover{background:var(--navy);color:#fff}
 .down svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -41,7 +39,7 @@ img,video{display:block;max-width:100%}
 .card strong{font:italic 500 clamp(2rem,4vw,2.75rem)/1.15 "Noto Serif Display",Didot,serif;letter-spacing:-.02em;color:var(--navy);margin:.35rem 0 .6rem}
 .tag{margin-top:1.6rem;font-size:1rem;font-weight:700;color:var(--indigo)}
 .open{margin-top:1rem;font-size:1.125rem}
-.what{max-width:27ch}
+.what{max-width:23rem}
 .card .go{margin-top:1.1rem;font-weight:700;color:var(--indigo);text-decoration:underline;text-underline-offset:.2em}
 .or{font:italic 500 clamp(1.75rem,3.5vw,2.75rem)/1 "Noto Serif Display",Didot,serif;color:var(--navy)}
 .needle,.spark{transform-box:view-box}

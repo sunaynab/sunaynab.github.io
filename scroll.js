@@ -22,9 +22,6 @@
     if (Math.abs(want - level) > 0.001) queue(); else level = want;
     top.style.transform = "translate(" + mix(0, -70, level) + "px," + mix(-22, 24, level) + "px)";
     low.style.transform = "translateY(" + mix(34, -10, level) + "px)";
-    // 3. The background deepens on the way to the footer.
-    var d = clamp((y - max * 0.35) / (max * 0.65));
-    document.body.style.backgroundColor = "rgb(" + [mix(244, 211, d), mix(248, 229, d), mix(248, 231, d)].map(Math.round) + ")";
   }
   function queue() { if (!busy) { busy = true; requestAnimationFrame(draw); } }
   addEventListener("scroll", queue, { passive: true });
