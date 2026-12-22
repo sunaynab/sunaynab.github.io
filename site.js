@@ -16,7 +16,7 @@
     dot.style.setProperty("--i", i);
     runs.appendChild(dot);
   }
-  var items = [].slice.call(document.querySelectorAll(".card,figure,.part h2,.part .wrap>p,.three>div,footer h2,.links"));
+  var items = [].slice.call(document.querySelectorAll(".card,figure,.part h2,.part .wrap>p,.three>div,footer h2,footer .open,.links"));
   items.forEach(function (e) { e.classList.add("reveal"); });
   if (runs) items.push(runs);
   if (!("IntersectionObserver" in window)) { items.forEach(function (e) { e.classList.add("in"); }); return; }
