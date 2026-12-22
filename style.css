@@ -82,8 +82,8 @@ footer a:focus-visible{outline-color:#fff}
  .choice:has(.card:hover) .card:not(:hover){opacity:.4}
  .choice:has(.card:hover) .card:not(:hover) .shot{transform:scale(.88)}
  .js .card.reveal{transform:none;transition:opacity .9s ease}
- .js .card.in .needle{animation:sweep-in 1.8s .25s cubic-bezier(.3,1.5,.5,1) both,sway 3.6s 2.3s ease-in-out infinite}
- .card:hover .needle,.card:focus-visible .needle{animation:rev 1.3s ease-in-out infinite!important}
+ .js .card.in .needle{animation:sweep-in 2.8s .25s cubic-bezier(.3,1.5,.5,1) both,sway 6.5s 3.1s ease-in-out infinite}
+ .card:hover .needle,.card:focus-visible .needle{animation:rev 2.8s ease-in-out infinite!important}
  .sand{animation:refill 14s linear infinite}
  .sand-top{animation:drain 14s linear infinite}
  .sand-low{animation:pile 14s linear infinite}
