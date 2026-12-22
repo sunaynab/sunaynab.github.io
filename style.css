@@ -84,11 +84,12 @@ footer a:focus-visible{outline-color:#fff}
  .js .card.reveal{transform:none;transition:opacity .9s ease}
  .js .card.in .needle{animation:sweep-in 2.8s .25s cubic-bezier(.3,1.5,.5,1) both,sway 6.5s 3.1s ease-in-out infinite}
  .card:hover .needle,.card:focus-visible .needle{animation:rev 2.8s ease-in-out infinite!important}
- .sand{animation:refill 14s linear infinite}
- .sand-top{animation:drain 14s linear infinite}
- .sand-low{animation:pile 14s linear infinite}
- .stream{animation:flow .9s linear infinite}
+ .sand{animation:refill 30s linear infinite}
+ .sand-top{animation:drain 30s linear infinite}
+ .sand-low{animation:pile 30s linear infinite}
+ .stream{animation:flow 2.2s linear infinite}
  .spark{animation:twinkle 2.8s ease-in-out infinite}
+ .hourglass .spark{animation-duration:6s}
  .spark.two{animation-delay:-1.3s}
  .spark.three{animation-delay:-2.1s}
  .js .line>span{animation:rise 1.1s var(--ease) both}

@@ -1,3 +1,12 @@
+/* The hourglass runs slowly, and speeds up without a jump while its card is hovered or focused. */
+(function () {
+  var glass = document.querySelector(".hourglass");
+  if (!glass || !glass.getAnimations) return;
+  var card = glass.closest(".card");
+  function speed(rate) { glass.getAnimations({ subtree: true }).forEach(function (a) { a.updatePlaybackRate(rate); }); }
+  ["pointerenter", "focus"].forEach(function (e) { card.addEventListener(e, function () { speed(2.4); }); });
+  ["pointerleave", "blur"].forEach(function (e) { card.addEventListener(e, function () { speed(1); }); });
+})();
 (function () {
   var runs = document.getElementById("runs");
   if (runs) for (var i = 0; i < 48; i++) {
