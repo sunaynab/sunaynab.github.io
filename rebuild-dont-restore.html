@@ -35,7 +35,12 @@
 .panel.after b{color:var(--mint)}
 .panel.after li{border-color:rgba(255,255,255,.2)}
 .panel.after li span{color:rgba(255,255,255,.8)}
-.match-demo figcaption{text-align:center}
+.match-demo>p{font-size:1.25rem}
+.match-demo>.scene{font-size:1rem;font-weight:400;color:var(--soft);margin-top:-.6rem}
+.panel b{margin-bottom:.1rem}
+.panel i{display:block;font-style:normal;font-size:.9375rem;color:var(--soft);margin-bottom:.6rem}
+.panel.after i{color:rgba(255,255,255,.8)}
+.match-demo figcaption{text-align:left;margin-top:0;text-wrap:balance}
 </style>
 </head>
 <body>
@@ -48,10 +53,11 @@
  <p class="lede late">I cut a feature to ship an upgrade, then rebuilt it better.</p>
  <p class="small late">From my work on recommendations. Details are generalized to protect confidentiality.</p>
  </div>
- <figure class="match-demo"><p>Recipes for a beginner cook</p>
- <div class="panel"><b>Without skill level</b><ul><li>Buttered toast<span>Too easy</span></li><li>Handmade puff pastry<span>Too hard</span></li><li>Tomato pasta<span>Right level</span></li></ul></div>
- <div class="panel after"><b>With skill level</b><ul><li>Tomato pasta<span>Right level</span></li><li>Veggie stir-fry<span>Right level</span></li><li>Homemade naan<span>Next step</span></li></ul></div>
- <figcaption>The idea, shown with recipes. This isn't the real product.</figcaption></figure>
+ <figure class="match-demo"><p>What users would see</p>
+ <p class="scene">Imagine a recipe app suggesting dishes to a beginner cook.</p>
+ <div class="panel"><b>While the feature was gone</b><i>Recommended for you</i><ul><li>Buttered toast<span>Too easy</span></li><li>Handmade puff pastry<span>Too hard</span></li><li>Tomato pasta<span>Right level</span></li></ul></div>
+ <div class="panel after"><b>After the rebuild</b><i>Recommended for you</i><ul><li>Tomato pasta<span>Right level</span></li><li>Veggie stir-fry<span>Right level</span></li><li>Homemade naan<span>Next step</span></li></ul></div>
+ <figcaption>The feature matched each suggestion to the person's level. Recipes stand in for the real product.</figcaption></figure>
 </section>
 <section class="part" id="more"><div class="wrap">
  <h2>The problem</h2>
