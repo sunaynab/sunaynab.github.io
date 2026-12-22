@@ -49,6 +49,7 @@ video{width:100%;height:auto;border-radius:6px;background:var(--line)}
 figcaption,.small{font-size:.9375rem;line-height:1.55;color:var(--soft);margin-top:.9rem}
 .photo{border-radius:6px;width:100%;height:auto}
 .me-split{display:grid;gap:2.5rem}
+.chat-video video{border:1px solid var(--line);border-radius:1.25rem;background:#fff}
 .chat-video{max-width:27rem;margin:3rem auto 0}
 .part{padding:clamp(3.5rem,8vw,6.5rem) 0;border-top:1px solid var(--line)}
 .ts-video{padding-bottom:clamp(4rem,8vw,6.5rem)}
