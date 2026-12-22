@@ -83,12 +83,15 @@ footer a:focus-visible{outline-color:#fff}
  .choice:has(.card:hover) .card:not(:hover){opacity:.4}
  .choice:has(.card:hover) .card:not(:hover) .shot{transform:scale(.88)}
  .js .card.reveal{transform:none;transition:opacity .9s ease}
- .js .card.in .glass{animation:turn-in 1.5s var(--ease) both}
  .js .card.in .needle{animation:sweep-in 1.8s .25s cubic-bezier(.3,1.5,.5,1) both,sway 3.6s 2.3s ease-in-out infinite}
- .card:hover .glass,.card:focus-visible .glass{animation:turn 1.1s var(--ease)!important}
  .card:hover .needle,.card:focus-visible .needle{animation:rev 1.3s ease-in-out infinite!important}
+ .sand{animation:refill 14s linear infinite}
+ .sand-top{animation:drain 14s linear infinite}
+ .sand-low{animation:pile 14s linear infinite}
+ .stream{animation:flow .9s linear infinite}
  .spark{animation:twinkle 2.8s ease-in-out infinite}
- .spark.two{animation-delay:1.3s}
+ .spark.two{animation-delay:-1.3s}
+ .spark.three{animation-delay:-2.1s}
  .js .line>span{animation:rise 1.1s var(--ease) both}
  .js .line:nth-child(2)>span{animation-delay:.13s}
  .js .line:nth-child(3)>span{animation-delay:.26s}
@@ -99,12 +102,14 @@ footer a:focus-visible{outline-color:#fff}
  .js .runs.in i{opacity:1;transform:none}
  .js .runs.in i.miss{transition-delay:1.7s}
 }
-@keyframes turn-in{from{transform:translateX(-35vw) rotate(-360deg)}}
-@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes drain{0%{transform:translate(0,-22px)}92%,100%{transform:translate(-80px,30px)}}
+@keyframes pile{0%{transform:translateY(34px)}92%,100%{transform:translateY(-14px)}}
+@keyframes flow{to{stroke-dashoffset:-14}}
+@keyframes refill{0%,100%{opacity:0}6%,92%{opacity:1}}
 @keyframes sweep-in{from{transform:rotate(-112deg)}}
 @keyframes sway{50%{transform:rotate(-14deg)}}
 @keyframes rev{0%,100%{transform:rotate(0)}50%{transform:rotate(-95deg)}}
-@keyframes twinkle{50%{transform:scale(.45);opacity:.5}}
+@keyframes twinkle{50%{transform:translate(3px,-5px) scale(.6);opacity:.55}}
 @keyframes rise{from{transform:translateY(115%)}}
 @keyframes appear{from{opacity:0}}
 @media print{.js .reveal,.js .runs i{opacity:1!important;transform:none!important}}
