@@ -182,3 +182,22 @@ figcaption{text-align:center;text-wrap:balance}
 @keyframes rise{from{transform:translateY(115%)}}
 @keyframes appear{from{opacity:0}}
 @media print{.js .reveal,.js .runs i{opacity:1!important;transform:none!important}}
+/* Phones and small tablets: the two projects stay side by side, so both logos form together. */
+@media(max-width:47.99rem){
+ .choice{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;gap:.6rem}
+ .shot{width:min(100%,15rem)}
+ .choice .card{width:100%}
+ .or{font-size:1.35rem;margin-top:calc((min(50vw - 2.75rem,15rem))/2 - .6em)}
+ .card strong{font-size:min(5.7vw,2.2rem);white-space:nowrap}
+ .tag{margin-top:1.1rem;font-size:.9rem}
+ .what{font-size:1rem;line-height:1.45}
+}
+.ask h2{width:fit-content;margin-inline:auto}
+@media(max-width:22.5rem){
+ .ask h2{font-size:1.3rem}
+ .card .go{font-size:.82rem}
+ .home .top{font-size:.88rem}
+ .home .top .name{font-size:1.05rem}
+ .home .top a{font-size:.88rem;margin-left:.7rem}
+ footer h2{font-size:1.5rem}
+}
