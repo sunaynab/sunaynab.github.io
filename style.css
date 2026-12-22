@@ -231,3 +231,6 @@ figcaption{text-align:center;text-wrap:balance}
 .words .full{max-width:42rem;margin:1.25rem auto 0;text-align:left}
 .words .full p{margin-top:1rem;line-height:1.65}
 .words .from{margin-top:1.25rem;font-size:.9375rem;color:var(--soft)}
+.words .when-open,.words [open] .when-shut{display:none}
+.words [open] .when-open{display:inline}
+.words mark{background:rgba(235,165,140,.42);color:var(--navy);padding:.12em .2em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
