@@ -17,15 +17,19 @@ img,video{display:block;max-width:100%}
 .top a:hover{color:var(--indigo);text-decoration:underline}
 .top span{display:flex;gap:1.25rem}
 
-.intro{padding:clamp(3rem,8vw,6.5rem) 0 clamp(4rem,8vw,6.5rem)}
+.intro{min-height:calc(100vh - 8.1rem);min-height:calc(100svh - 8.1rem);display:flex;flex-direction:column;padding-bottom:1.75rem}
+.pitch{margin:auto 0;padding:2rem 0}
+.ask h2{font-size:clamp(1.45rem,4vw,2.5rem);line-height:1.2}
+.down{display:grid;place-items:center;width:3.25rem;height:3.25rem;margin:1.1rem auto 0;border:1px solid var(--line);border-radius:50%;color:var(--navy)}
+.down:hover{background:var(--navy);color:#fff}
+.down svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .intro h1{font-size:clamp(1.4rem,7.5vw,4.25rem);line-height:1.12}
 .intro{text-align:center}
 .intro p{margin-inline:auto;max-width:32ch;text-wrap:balance;font-size:1.25rem;line-height:1.5;margin-top:clamp(1.5rem,3vw,2.25rem)}
 .line{display:block;overflow:hidden;padding:.1em .12em .22em;margin:-.1em -.12em -.22em}
 .line>span{display:block}
 
-.work{padding-bottom:clamp(6rem,12vw,10rem)}
-.work>h2{text-wrap:balance;font-size:clamp(1.45rem,4vw,3rem);line-height:1.2;text-align:center;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.work{padding-top:clamp(3rem,8vh,5.5rem);padding-bottom:clamp(6rem,12vw,10rem)}
 .choice{display:grid;justify-items:center;gap:1.75rem}
 .card{display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--ink);text-decoration:none}
 .shot{display:block;width:clamp(15rem,31vw,23rem);aspect-ratio:1}
@@ -81,6 +85,7 @@ footer a:focus-visible{outline-color:#fff}
 .links{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;margin-top:2rem}
 
 @media(min-width:48rem){
+ .intro{min-height:calc(100vh - 6.3rem);min-height:calc(100svh - 6.3rem);padding-bottom:2.25rem}
  .intro p{max-width:none;white-space:nowrap}
  .choice{grid-template-columns:1fr auto 1fr;align-items:start;gap:1.5rem}
  .or{margin-top:calc(clamp(15rem,31vw,23rem)/2 - .6em)}
@@ -95,13 +100,18 @@ footer a:focus-visible{outline-color:#fff}
  .bleed .lede{max-width:min(22ch,26vw)}
 }
 @media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .down{transition:background-color .3s,color .3s}
+ .down svg{animation:nudge 2.4s ease-in-out infinite}
  @view-transition{navigation:auto}
  .main{transition:background-color .3s}
  .shot{transition:transform .7s var(--ease)}
  .card{transition:opacity .5s}
  .card:hover .shot,.card:focus-visible .shot{transform:scale(1.06)}
+ @media(hover:hover){
  .choice:has(.card:hover) .card:not(:hover){opacity:.4}
  .choice:has(.card:hover) .card:not(:hover) .shot{transform:scale(.88)}
+ }
  .js .card.reveal{transform:none;transition:opacity .9s ease}
  .js .card.in .needle{animation:sweep-in 2.8s .25s cubic-bezier(.3,1.5,.5,1) both,sway 6.5s 3.1s ease-in-out infinite}
  .card:hover .needle,.card:focus-visible .needle{animation:rev 2.8s ease-in-out infinite!important}
@@ -134,6 +144,7 @@ footer a:focus-visible{outline-color:#fff}
 @keyframes sway{50%{transform:rotate(-14deg)}}
 @keyframes rev{0%,100%{transform:rotate(0)}50%{transform:rotate(-95deg)}}
 @keyframes twinkle{50%{transform:translate(3px,-5px) scale(.6);opacity:.55}}
+@keyframes nudge{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
 @keyframes rise{from{transform:translateY(115%)}}
 @keyframes appear{from{opacity:0}}
 @media print{.js .reveal,.js .runs i{opacity:1!important;transform:none!important}}
