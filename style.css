@@ -231,3 +231,4 @@ figcaption{text-align:center;text-wrap:balance}
 .words [open] .when-open{display:inline}
 .words mark{background:rgba(235,165,140,.42);color:var(--navy);padding:.12em .2em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 @media(max-width:47.99rem){.ask h2{font-size:min(5.3vw,1.9rem);white-space:nowrap}}
+.fact{display:block;text-wrap:balance}
