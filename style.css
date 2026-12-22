@@ -47,6 +47,9 @@ img,video{display:block;max-width:100%}
 .main:hover{background:var(--navy)}
 video{width:100%;height:auto;border-radius:6px;background:var(--line)}
 figcaption,.small{font-size:.9375rem;line-height:1.55;color:var(--soft);margin-top:.9rem}
+.photo{border-radius:6px;width:100%;height:auto}
+.me-split{display:grid;gap:2.5rem}
+.chat-video{max-width:27rem;margin:3rem auto 0}
 .part{padding:clamp(3.5rem,8vw,6.5rem) 0;border-top:1px solid var(--line)}
 .ts-video{padding-bottom:clamp(4rem,8vw,6.5rem)}
 .part h2{font-size:clamp(2rem,4.5vw,3.25rem);line-height:1.15}
@@ -56,6 +59,8 @@ figcaption,.small{font-size:.9375rem;line-height:1.55;color:var(--soft);margin-t
 .three{display:grid;gap:2.25rem 3rem;margin-top:2.75rem}
 .icon{display:block;width:6.5rem;height:6.5rem;margin-bottom:1.25rem}
 .beam{transform-box:view-box;transform-origin:200px 138px}
+.centered{text-align:center}
+.centered .icon,.centered p{margin-inline:auto}
 .three p{margin-top:.5rem;max-width:34ch}
 .runs{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;max-width:34rem;margin-top:2.25rem}
 .runs i{aspect-ratio:1;background:var(--good);border-radius:2px}
@@ -75,7 +80,9 @@ footer a:focus-visible{outline-color:#fff}
  .or{margin-top:calc(clamp(15rem,31vw,23rem)/2 - .6em)}
  .three{grid-template-columns:repeat(3,1fr)}
  .split{display:grid;grid-template-columns:1fr 19rem;gap:5rem;align-items:center}
- .phone{margin:0}
+ .phone,.chat-video{margin:0}
+ .chat-split{grid-template-columns:1fr minmax(0,26rem)}
+ .me-split{grid-template-columns:1fr 1.45fr;gap:4rem;align-items:center}
 }
 @media(prefers-reduced-motion:no-preference){
  @view-transition{navigation:auto}
