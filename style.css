@@ -50,9 +50,7 @@ figcaption,.small{font-size:.9375rem;line-height:1.55;color:var(--soft);margin-t
 .part h2{font-size:clamp(2rem,4.5vw,3.25rem);line-height:1.15}
 .part>.wrap>p{max-width:46ch;margin-top:1.25rem;font-size:1.1875rem}
 .part>.wrap>p.small{font-size:.9375rem}
-.about .wrap>p{max-width:56ch}
-.outside{margin-top:clamp(3rem,6vw,4.5rem)}
-.part.about .hobbies{margin-top:.5rem;font-size:1.0625rem}
+.lede.wide{max-width:38ch}
 .three{display:grid;gap:2.25rem 3rem;margin-top:2.75rem}
 .three p{margin-top:.5rem;max-width:34ch}
 .runs{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;max-width:34rem;margin-top:2.25rem}
