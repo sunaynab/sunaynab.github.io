@@ -281,9 +281,8 @@ figcaption{text-align:center;text-wrap:balance}
  .home .choice .card .shot{width:clamp(9.5rem,16vw,12.5rem)}
 }
 @media(min-width:60rem){
- .hello{grid-template-columns:auto auto;justify-content:center;gap:clamp(4.5rem,9vw,8rem);align-items:center;text-align:left}
- .face{order:2;width:min(22vw,38svh,18.5rem)}
- .intro .hello p{margin-inline:0}
+ .face{width:clamp(8.5rem,23svh,15rem)}
+ .intro .hello h1{font-size:clamp(2.5rem,3.4vw,3rem)}
 }
 .home .proof{max-width:20rem}
 .home .card strong{white-space:nowrap}
@@ -294,3 +293,18 @@ figcaption{text-align:center;text-wrap:balance}
 .home #ask{width:fit-content;margin-inline:auto}
 .home .said{width:fit-content;max-width:calc(100% - 2.5rem);padding:0;margin:clamp(4.5rem,12vh,7rem) auto clamp(6rem,16vh,9rem)}
 @media print{.waves{display:none}}
+.face{position:relative;z-index:1}
+.top a[aria-current]{color:var(--indigo);text-decoration:underline;text-underline-offset:.35em}
+@media(max-width:47.99rem){.top .name,.home .top .name{font-size:1.125rem}.top span a,.home .top a:not(.name){font-size:.9375rem}}
+@media(max-width:22.5rem){.top .name,.home .top .name{font-size:.95rem!important}.top{gap:.5rem}.top span{gap:.7rem}.top span a,.home .top a:not(.name){font-size:.8125rem;margin-left:0}}
+/* Projects page */
+.lead{text-align:center;padding:clamp(3rem,9vh,6rem) 0 clamp(3.5rem,9vh,5.5rem)}
+.lead h1{font-size:clamp(2.25rem,5vw,3.25rem);line-height:1.15}
+.lead p{margin:1.25rem auto 0;max-width:34ch;font-size:1.0625rem;color:var(--soft);text-wrap:balance}
+.project .logo{display:block;width:8.5rem;margin:0 auto 1.75rem}
+.project h2{font-size:clamp(1.6rem,3vw,2.125rem)}
+.project h2 a{color:var(--navy);text-decoration:none}
+.project h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.project .wrap>p{font-size:1.0625rem;max-width:36ch}
+.project .wrap>.proof{margin-top:.6rem;font-size:1rem}
+.go-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 2rem;margin-top:1.75rem;font-weight:700}
