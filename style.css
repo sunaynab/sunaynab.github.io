@@ -324,4 +324,3 @@ figcaption{text-align:center;text-wrap:balance}
  .projects-page .project h2{font-size:clamp(1.5rem,2.3vw,2.5rem);white-space:nowrap}
  .projects-page .project .wrap>p{max-width:min(100%,32ch)}
 }
-@media(min-width:48rem){.projects-page .lead p{max-width:none;white-space:nowrap}}
