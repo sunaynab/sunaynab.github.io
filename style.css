@@ -313,3 +313,14 @@ figcaption{text-align:center;text-wrap:balance}
 @media(min-width:60rem) and (max-height:50rem){.hello{gap:1.5rem;padding:0}.meet{margin-top:1.25rem}.home .intro{padding-bottom:1.25rem}}
 /* One menu: same size and place on every page, and it holds still while pages change */
 .top{view-transition-name:menu}
+/* Projects on computers: three across, as wide as the menu */
+@media(min-width:60rem){
+ .projects-page main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto repeat(5,auto);column-gap:clamp(2rem,4vw,5rem);margin-inline:6.25vw;padding-bottom:clamp(4rem,10vh,7rem)}
+ .projects-page .lead{grid-column:1/-1;width:auto;padding:clamp(1.25rem,4.5vh,4.5rem) 0 clamp(2rem,5.5vh,5rem)}
+ .projects-page .project{display:grid;grid-row:2/span 5;grid-template-rows:subgrid;padding:0;border:0}
+ .projects-page .project .wrap{display:grid;grid-row:1/-1;grid-template-rows:subgrid;justify-items:center;width:100%}
+ .projects-page .project .logo{width:clamp(9rem,min(16vw,24svh),17rem);margin-bottom:1.5rem}
+ .projects-page .disc{overflow:visible}
+ .projects-page .project h2{font-size:clamp(1.5rem,2.3vw,2.5rem);white-space:nowrap}
+ .projects-page .project .wrap>p{max-width:min(100%,32ch)}
+}
