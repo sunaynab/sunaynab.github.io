@@ -308,3 +308,7 @@ figcaption{text-align:center;text-wrap:balance}
 .project .wrap>p{font-size:1.0625rem;max-width:36ch}
 .project .wrap>.proof{margin-top:.6rem;font-size:1rem}
 .go-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 2rem;margin-top:1.75rem;font-weight:700}
+/* Label in front of each project's outcome */
+.kind{color:var(--indigo)}
+.home .proof{margin-top:.6rem}
+@media(min-width:48rem) and (max-width:63.99rem){.home .card{box-shadow:0 0 1.1rem .2rem var(--page)}}
