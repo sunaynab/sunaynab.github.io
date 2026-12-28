@@ -248,3 +248,49 @@ figcaption{text-align:center;text-wrap:balance}
 .proof{margin-top:.6rem;font-weight:700;color:var(--navy);max-width:23rem;text-wrap:balance}
 @media(max-width:47.99rem){.proof{font-size:1rem;line-height:1.4}}
 @media(max-width:22.5rem){main form,main .wrap>*{min-width:0}main form input{min-width:0;width:100%}}
+/* Homepage: few elements, small type, plenty of space */
+.home .top .name{font-size:1.125rem}
+.home .top a{font-size:.9375rem}
+.home .intro{padding-bottom:2rem}
+.hello{display:grid;justify-items:center;gap:2.25rem;width:100%;padding:1rem 0}
+.face{width:clamp(7.5rem,20svh,10rem);height:auto;aspect-ratio:1;border-radius:50%;display:block}
+.intro .hello p{font-size:1rem;line-height:1.65;margin:1.25rem auto 0;color:var(--soft)}
+.intro .hello .hi{margin:0 0 .75rem;font-weight:600;color:var(--indigo)}
+.intro .hello h1{font-size:clamp(1.15rem,6vw,2.5rem);line-height:1.2}
+.meet{display:inline-block;margin-top:1.75rem;font-size:1rem;font-weight:700}
+.home .down{width:2.75rem;height:2.75rem;margin-top:0}
+.home .work{padding:clamp(5rem,14vh,8rem) 0 clamp(6rem,14vh,9rem)}
+.home #ask{text-align:center;font-size:clamp(1.35rem,2.4vw,1.875rem);line-height:1.25;margin-bottom:clamp(3.5rem,9vh,5.5rem);text-wrap:balance}
+.home .choice{grid-template-columns:1fr;gap:4.5rem}
+.home .card:first-child{grid-column:auto}
+.home .choice .card .shot{width:9.5rem}
+.home .card strong{font-size:1.5rem;margin-top:1.5rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em;text-decoration-color:rgba(27,102,117,.4)}
+.home .card:hover strong,.home .card:focus-visible strong{text-decoration-color:currentColor}
+.home .what,.home .proof{font-size:.9375rem;line-height:1.6;max-width:17rem}
+.home .what{margin-top:.9rem;color:var(--soft)}
+.home .proof{margin-top:.15rem;font-weight:600}
+.said{text-align:center;padding:clamp(4.5rem,12vh,7rem) 0 clamp(6rem,16vh,9rem)}
+.said blockquote{margin:0 auto;font:italic 500 clamp(1.2rem,2vw,1.5rem)/1.5 "Noto Serif Display",Didot,serif;color:var(--navy);max-width:26em;text-wrap:balance}
+.said p{margin-top:1.25rem;font-size:.9375rem;color:var(--soft)}
+.home footer h2{font-size:clamp(1.35rem,2.4vw,1.75rem)}
+.home footer .open,.home footer .links{font-size:.9375rem}
+.home .follows .needle,.home .follows .spark{animation:none!important}
+.bar{stroke-dasharray:100 300}
+@media(min-width:48rem){
+ .home .choice{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem}
+ .home .choice .card .shot{width:clamp(9.5rem,16vw,12.5rem)}
+}
+@media(min-width:60rem){
+ .hello{grid-template-columns:auto auto;justify-content:center;gap:clamp(4.5rem,9vw,8rem);align-items:center;text-align:left}
+ .face{order:2;width:min(22vw,38svh,18.5rem)}
+ .intro .hello p{margin-inline:0}
+}
+.home .proof{max-width:20rem}
+.home .card strong{white-space:nowrap}
+@media(min-width:48rem) and (max-width:59.99rem){.home .card strong{font-size:1.25rem}.home .choice{gap:2rem}}
+/* Homepage background lines, fading out around the words */
+.waves{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hello>div,.home #ask,.home .card,.said{background:var(--page);box-shadow:0 0 4rem 2.4rem var(--page)}
+.home #ask{width:fit-content;margin-inline:auto}
+.home .said{width:fit-content;max-width:calc(100% - 2.5rem);padding:0;margin:clamp(4.5rem,12vh,7rem) auto clamp(6rem,16vh,9rem)}
+@media print{.waves{display:none}}
