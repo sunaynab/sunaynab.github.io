@@ -70,7 +70,16 @@ Adding keyword search and re-ranking are standard advice, and both made this ste
 
 **What limits it:** search. It found the matching question for 23 of the 40, and when it didn't, the reply was usually "I don't know" (11 of 17) rather than a made-up answer.
 
-**Limits of the test:** it's small, and the same model wrote and graded the answers.
+**Human check.** I rated 10 of the 25 answers without seeing the AI's grades. The sample deliberately included 3 of the 4 answers it had marked down.
+
+| | Me | AI grader |
+|---|---|---|
+| Statements backed by their source | 30 of 31 | 28 of 31 |
+| Answers rated helpful | 10 of 10 | 4 of 10 (the other 6 "partly") |
+
+We agreed on 27 of 31 statements. In one disagreement the grader was plainly wrong: it said a figure wasn't in the source, and it was. In another, I caught a statement it had passed, which made a multi-step setup sound like one step. Ratings: [human-check.json](human-check.json).
+
+**Limits of the test:** it's small, the same model wrote and graded the answers, and the human check was one person, who also built the project.
 
 **What the first round taught me.** It scored 83% on backed statements and exposed two mistakes. The instructions asked it to point out disagreement while citing one source per sentence, so it wrote things like "several members say" that no single source supports. And the grader wasn't shown the whole reply, so its "helpful" scores didn't count. I fixed both and tested again on 40 new questions.
 
