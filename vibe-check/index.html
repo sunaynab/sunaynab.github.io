@@ -60,6 +60,11 @@
   .post .sr{font-size:12px;font-weight:700;color:var(--muted);display:flex;gap:6px;align-items:center;}
   .dot{width:16px;height:16px;border-radius:50%;flex:none;display:inline-block;}
   .post .t{font-weight:600;font-size:14.5px;line-height:1.35;color:var(--ink);}
+  .post .body{font-size:13px;line-height:1.45;color:var(--muted);}
+  .why-line{font-size:12px;line-height:1.4;color:var(--accent-text);}
+  .why-line.new{font-weight:700;background:var(--accent-soft);border-radius:999px;padding:3px 10px;width:fit-content;}
+  a.act{color:inherit;text-decoration:none;}
+  .post .meta a{color:inherit;}
   .post .meta{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;}
   .vs{text-align:center;font-family:var(--display);font-weight:700;color:var(--accent-text);font-size:12.5px;letter-spacing:.08em;}
   .pair-actions{display:flex;gap:8px;}
@@ -92,7 +97,7 @@
   .tag{font-size:11.5px;font-weight:600;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.14);}
   .rarity{font-size:12.5px;font-weight:700;color:var(--accent-text);background:var(--accent-soft);border-radius:999px;padding:7px 13px;width:fit-content;}
   .bars{display:flex;flex-direction:column;gap:9px;}
-  .bar-row{display:grid;grid-template-columns:84px 1fr 32px;gap:10px;align-items:center;font-size:12.5px;}
+  .bar-row{display:grid;grid-template-columns:84px 1fr 40px;gap:10px;align-items:center;font-size:12.5px;}
   .bar-row .label{font-weight:600;}
   .bar-track{height:9px;background:var(--bg-soft);border-radius:999px;overflow:hidden;}
   .bar-fill{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .5s ease;}
@@ -121,7 +126,7 @@
   .quest.done .qlabel{text-decoration:line-through;color:var(--muted);}
   .qcount{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;}
   .banner{font-size:12.5px;border-radius:13px;padding:11px 13px;background:var(--accent-soft);color:var(--ink);display:flex;flex-direction:column;gap:4px;}
-  .toast{position:absolute;left:18px;right:18px;bottom:20px;background:var(--ink);color:#fff;border-radius:14px;padding:13px 16px;font-weight:600;font-size:13.5px;transform:translateY(calc(100% + 40px));transition:transform .32s cubic-bezier(.3,.9,.4,1);z-index:9;box-shadow:0 14px 30px -14px rgba(0,0,0,.45);}
+  .toast{pointer-events:none;position:absolute;left:18px;right:18px;bottom:20px;background:var(--ink);color:#fff;border-radius:14px;padding:13px 16px;font-weight:600;font-size:13.5px;transform:translateY(calc(100% + 40px));transition:transform .32s cubic-bezier(.3,.9,.4,1);z-index:9;box-shadow:0 14px 30px -14px rgba(0,0,0,.45);}
   .toast.show{transform:translateY(0);}
   .modal{position:absolute;inset:0;background:rgba(16,14,13,.58);display:flex;align-items:center;justify-content:center;padding:20px;z-index:10;opacity:0;pointer-events:none;transition:opacity .2s ease;}
   .modal.show{opacity:1;pointer-events:auto;}
@@ -135,7 +140,7 @@
   .page-foot{max-width:390px;margin:18px auto 0;font-size:11.5px;color:#8A8D8F;text-align:center;}
   .page-foot a{color:#8A8D8F;text-decoration:underline;}
   @media (prefers-reduced-motion: reduce){ *{animation:none !important;transition:none !important;} }
-  @media (max-width:460px){ .phone-shell{border-radius:30px;padding:6px;} .phone-shell::before,.phone-shell::after,.phone-notch,.phone-home{display:none;} .root{border-radius:26px;height:100vh;min-height:680px;} body{padding:16px 0;display:block;} }
+  @media (max-width:460px){ .phone-shell{border-radius:30px;padding:6px;} .phone-shell::before,.phone-shell::after,.phone-notch,.phone-home{display:none;} .root{border-radius:26px;height:calc(100svh - 100px);min-height:600px;} body{padding:16px 0;display:block;} }
 </style>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -145,7 +150,7 @@
 <div class="page">
   <div class="page-head">
     <h1>What's your vibe?</h1>
-    <p>Click through the quiz below — it's a fully working prototype, not a video.</p>
+    <p>Take the quiz and get a feed of real posts, matched to your picks.</p>
   </div>
   <div class="phone-shell">
     <div class="phone-notch" aria-hidden="true"></div>
@@ -156,24 +161,25 @@
     </div>
     <div class="phone-home" aria-hidden="true"></div>
   </div>
-  <p class="page-foot">Concept prototype for a fictional community app. All communities, posts and stats are made up.</p>
+  <p class="page-foot">A concept for a fictional app. Posts are real questions from <a href="https://stackexchange.com">Stack Exchange</a>, shortened and used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>. Not affiliated with Stack Exchange.</p>
 </div>
 
+<script src="posts.js?v=1"></script>
 <script>
 (function () {
   "use strict";
 
   var CLUSTERS = {
-    diy:     { label: "DIY & Home",  noun: "Tinkerer",      color: "#C6925F", comms: ["Weekend DIY", "Home Projects", "Woodworkers"] },
-    food:    { label: "Food",        noun: "Home Chef",     color: "#B0695E", comms: ["Home Cooks", "Meal Preppers", "Coffee Nerds"] },
-    tech:    { label: "Tech",        noun: "Builder",       color: "#7C8DB5", comms: ["PC Builders", "Home Servers", "Coders"] },
-    science: { label: "Science",     noun: "Stargazer",     color: "#8A7DAD", comms: ["Night Sky", "Ask a Scientist", "Data Stories"] },
-    gaming:  { label: "Games",       noun: "Strategist",    color: "#5F929B", comms: ["Tabletop Night", "Indie Games", "Game Talk"] },
-    pets:    { label: "Pets",        noun: "Pet Whisperer", color: "#BFA05F", comms: ["Cat People", "Cute Animals", "Good Dogs"] },
-    money:   { label: "Money",       noun: "Optimizer",     color: "#5F8D70", comms: ["Money Basics", "Built to Last", "Spend Less"] },
-    travel:  { label: "Travel",      noun: "Wanderer",      color: "#6388A8", comms: ["Solo Travelers", "Trip Ideas", "Park Explorers"] },
-    fitness: { label: "Fitness",     noun: "Mover",         color: "#B57466", comms: ["Runners", "No-Gym Fitness", "Trail Talk"] },
-    books:   { label: "Books",       noun: "Bookworm",      color: "#86708F", comms: ["Fantasy Readers", "Book Club", "Story Starters"] }
+    diy:     { label: "DIY & Home",  noun: "Tinkerer",      color: "#C6925F" },
+    food:    { label: "Food",        noun: "Home Chef",     color: "#B0695E" },
+    tech:    { label: "Tech",        noun: "Builder",       color: "#7C8DB5" },
+    science: { label: "Science",     noun: "Stargazer",     color: "#8A7DAD" },
+    gaming:  { label: "Games",       noun: "Strategist",    color: "#5F929B" },
+    pets:    { label: "Pets",        noun: "Pet Whisperer", color: "#BFA05F" },
+    money:   { label: "Money",       noun: "Optimizer",     color: "#5F8D70" },
+    travel:  { label: "Travel",      noun: "Wanderer",      color: "#6388A8" },
+    fitness: { label: "Fitness",     noun: "Mover",         color: "#B57466" },
+    books:   { label: "Books",       noun: "Bookworm",      color: "#86708F" }
   };
 
   var ICONS = {
@@ -190,80 +196,34 @@
   };
 
   var INTENTS = [
-    { id: "research", ico: "R", label: "Research a purchase", d: "Find honest reviews from real owners", utility: true, extra: "Built to Last" },
-    { id: "advice",   ico: "A", label: "Get advice",          d: "Ask people who have actually been there", utility: true, extra: "Ask Anything" },
-    { id: "laugh",    ico: "L", label: "Laugh and unwind",    d: "Something fun to scroll", utility: false, extra: "Good News Only" },
-    { id: "hobby",    ico: "H", label: "Go deep on a hobby",  d: "Find my people", utility: false, extra: null },
-    { id: "learn",    ico: "?", label: "Learn something new", d: "Explanations, facts, rabbit holes", utility: false, extra: "Explain It Simply" }
+    { id: "research", ico: "R", label: "Research a purchase", d: "Find honest answers from real owners", utility: true },
+    { id: "advice",   ico: "A", label: "Get advice",          d: "Ask people who have actually been there", utility: true },
+    { id: "laugh",    ico: "L", label: "Unwind",              d: "Something fun to scroll", utility: false },
+    { id: "hobby",    ico: "H", label: "Go deep on a hobby",  d: "Find my people", utility: false },
+    { id: "learn",    ico: "?", label: "Learn something new", d: "Explanations, facts, rabbit holes", utility: false }
   ];
 
-  var PAIRS = [
-    [ { c: "diy",     sr: "Weekend DIY",            text: "Turned a $20 thrift dresser into a bathroom vanity", up: "14k", cm: 612 },
-      { c: "tech",    sr: "Home Servers",        text: "My first homelab: three old laptops and a lot of patience", up: "3.1k", cm: 288 } ],
-    [ { c: "food",    sr: "Meal Preppers", text: "One-pan lemon garlic chicken that survived a full week of prep", up: "5.6k", cm: 341 },
-      { c: "fitness", sr: "Runners",        text: "Ran my first 10K after starting from zero in March", up: "9.8k", cm: 517 } ],
-    [ { c: "science", sr: "Night Sky",          text: "The newest deep-field image, explained for normal people", up: "22k", cm: 904 },
-      { c: "gaming",  sr: "Tabletop Night",     text: "Our group finally beat the hardest scenario after 11 tries", up: "4.4k", cm: 376 } ],
-    [ { c: "pets",    sr: "Cat People",           text: "My cat learned to open the fridge. Please send advice.", up: "31k", cm: 1450 },
-      { c: "money",   sr: "Money Basics", text: "The simple spreadsheet that stopped my takeout overspending", up: "6.2k", cm: 733 } ],
-    [ { c: "travel",  sr: "Solo Travelers",     text: "Two weeks solo in Japan on a mid budget: what worked", up: "7.7k", cm: 655 },
-      { c: "books",   sr: "Fantasy Readers",        text: "Fantasy series with magic systems that actually make sense?", up: "2.9k", cm: 1102 } ],
-    [ { c: "tech",    sr: "PC Builders",       text: "Built my first PC. It booted on the first try.", up: "11k", cm: 420 },
-      { c: "diy",     sr: "Woodworkers",    text: "Hand-cut dovetails, attempt number 14", up: "6.9k", cm: 298 } ]
-  ];
+  // Real Stack Exchange posts, prepared by search/export_demo.py.
+  var DATA = window.VIBE_POSTS, POSTS = DATA.posts;
+  var COMMUNITIES = {
+    diy: "Home Improvement", woodworking: "Woodworking", cooking: "Cooking", coffee: "Coffee", raspberrypi: "Raspberry Pi",
+    astronomy: "Astronomy", boardgames: "Board Games", pets: "Pets", money: "Personal Finance", travel: "Travel",
+    outdoors: "The Great Outdoors", fitness: "Fitness", literature: "Literature", scifi: "Sci-Fi & Fantasy"
+  };
 
   var HUMOR = [
-    { id: "wholesome", adj: "Wholesome", sr: "Cute Animals",             text: "Our old dog meets his new baby brother for the first time", comm: "Good News Only", color: "#BFA05F" },
-    { id: "chaotic",   adj: "Chaotic",   sr: "Laugh Break",           text: "Asked my smart speaker for relaxing music. It played whale sounds for three hours.", comm: "Laugh Break", color: "#B0695E" },
-    { id: "nerdy",     adj: "Nerdy",     sr: "Dev Humor", text: "Every commit message I write after 6pm, ranked", comm: "Dev Humor", color: "#7C8DB5" },
-    { id: "dry",       adj: "Deadpan",   sr: "Dad Jokes",        text: "The procrastinators' club meeting has been moved to next week. Again.", comm: "Dad Jokes", color: "#86708F" }
+    { id: "wholesome", adj: "Wholesome", sr: "Cute Animals",             text: "Our old dog meets his new baby brother for the first time" },
+    { id: "chaotic",   adj: "Chaotic",   sr: "Laugh Break",           text: "Asked my smart speaker for relaxing music. It played whale sounds for three hours." },
+    { id: "nerdy",     adj: "Nerdy",     sr: "Dev Humor", text: "Every commit message I write after 6pm, ranked" },
+    { id: "dry",       adj: "Deadpan",   sr: "Dad Jokes",        text: "The procrastinators' club meeting has been moved to next week. Again." }
   ];
 
-  var FEED_COPY = {
-    "Weekend DIY": "Replaced my own garbage disposal with zero experience. Here's the guide I wish I had.",
-    "Home Projects": "What's one upgrade under $100 that changed how your home feels?",
-    "Woodworkers": "First workbench is done. Every joint is slightly wrong and I love it.",
-    "Home Cooks": "The 15-minute weeknight dal I make three times a week",
-    "Meal Preppers": "High-protein lunches for the week, total cost $31",
-    "Coffee Nerds": "Six months in: what I'd tell my beginner self about grinders",
-    "PC Builders": "Is it worth waiting for next-gen GPUs or buying now?",
-    "Home Servers": "Self-hosted photo backup finally replaced my cloud subscription",
-    "Coders": "The most useful debugging habit nobody taught me",
-    "Night Sky": "Tonight you can see two planets close together after sunset",
-    "Ask a Scientist": "Why does ice float when most solids sink in their own liquid?",
-    "Data Stories": "Every flight over the Atlantic in one day, animated",
-    "Tabletop Night": "Best two-player games for couples who get competitive?",
-    "Indie Games": "Solo dev here: my cozy farming game just hit 1.0",
-    "Game Talk": "Which game had the best tutorial you've ever played?",
-    "Cat People": "She refuses every bed I buy and sleeps in the box it came in",
-    "Cute Animals": "This duckling follows the farm dog everywhere",
-    "Good Dogs": "Very good boy attempts his first snow day",
-    "Money Basics": "Paid off my car loan two years early. Here's what I changed.",
-    "Built to Last": "Cast iron I inherited from my grandmother, still going",
-    "Spend Less": "Cheapest meals that still feel like a treat?",
-    "Solo Travelers": "First solo trip next month. What do you wish you'd packed?",
-    "Trip Ideas": "Underrated cities that were better than the famous ones",
-    "Park Explorers": "Sunrise in the canyon was worth the 4am alarm",
-    "Runners": "Couch to 5K graduate. Next goal: a half marathon.",
-    "No-Gym Fitness": "A 20-minute routine you can do in a hotel room",
-    "Trail Talk": "Trail etiquette I learned the hard way",
-    "Fantasy Readers": "Finished the series last night and I need to talk about the ending",
-    "Book Club": "What book made you miss your stop on the train?",
-    "Story Starters": "Story prompt: Your houseplant has been quietly judging you for years",
-    "Ask Anything": "How do people decide which mattress to buy without trying it for weeks?",
-    "Good News Only": "My grandma learned to send memes and now I get one every morning",
-    "Laugh Break": "My GPS said ‘recalculating’ in a tone I did not appreciate",
-    "Dev Humor": "It works on my machine. Ship my machine.",
-    "Dad Jokes": "I only know 25 letters of the alphabet. I don't know y.",
-    "Explain It Simply": "Simple version: why do we get goosebumps?"
-  };
-  var POPULAR = ["Cute Animals", "Laugh Break", "Game Talk", "Night Sky", "Home Cooks", "Money Basics", "Runners"];
-  var LOADING_MSGS = ["Reading your taps…", "Weighing your votes…", "Cross-referencing your taste…", "Finding your people…"];
-  var QUEST_NAMES = { join: "Community Starter", upvote: "Good Taste", save: "Collector", comment: "First Words" };
+  var LOADING_MSGS = ["Reading your picks…", "Searching real posts…", "Merging the best matches…", "Adding something new…"];
+  var QUEST_NAMES = { join: "Community Starter", upvote: "Good Taste", save: "Collector", open: "Down the Rabbit Hole" };
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]; }); }
-  function clusterOf(sr) { var k = Object.keys(CLUSTERS); for (var i = 0; i < k.length; i++) { if (CLUSTERS[k[i]].comms.indexOf(sr) !== -1) return k[i]; } return null; }
-  function colorOf(sr) { var c = clusterOf(sr); return c ? CLUSTERS[c].color : "#9AA1BB"; }
+  function colorOf(site) { return CLUSTERS[topicOf(site)].color; }
+  function topicOf(site) { for (var id in POSTS) if (POSTS[id].site === site) return POSTS[id].topic; }
   function iconSvg(key, color) {
     var def = ICONS[key]; if (!def) return "";
     var fill = def.dark ? "#1A1A1B" : "#fff";
@@ -273,8 +233,8 @@
   function fresh() {
     var weights = {}; Object.keys(CLUSTERS).forEach(function (k) { weights[k] = 0; });
     return {
-      screen: "welcome", intentId: null, roundIdx: 0, weights: weights, commBoost: {},
-      humor: null, pack: [], joined: [], upvoted: [], saved: [], commented: [], questsDone: [],
+      screen: "welcome", intentId: null, roundIdx: 0, weights: weights, picks: [], favorite: null, feed: [],
+      humor: null, pack: [], joined: [], upvoted: [], saved: [], opened: [], questsDone: [],
       skipped: false, loadingStep: 0
     };
   }
@@ -283,22 +243,22 @@
 
   function rounds() {
     var intent = INTENTS.filter(function (i) { return i.id === S.intentId; })[0];
-    var n = intent && intent.utility ? 3 : 4;
-    return PAIRS.slice(0, n);
+    return intent && intent.utility ? DATA.pairs.slice(0, DATA.short) : DATA.pairs;
   }
-  function totalSteps() { return rounds().length + 2; }
+  function totalSteps() { return rounds().length + 3; }
   function stepIndex() {
     if (S.screen === "intent") return 1;
     if (S.screen === "pair") return 2 + S.roundIdx;
+    if (S.screen === "favorite") return totalSteps() - 1;
     if (S.screen === "humor") return totalSteps();
     return 0;
   }
-  function bump(c, n, sr) {
+  function bump(id, n) {
+    var c = POSTS[id].topic;
     S.weights[c] = Math.round((S.weights[c] + n) * 10) / 10;
-    if (sr) S.commBoost[sr] = (S.commBoost[sr] || 0) + n;
   }
   function topClusters(n) {
-    return Object.keys(S.weights).sort(function (a, b) { return S.weights[b] - S.weights[a]; }).slice(0, n);
+    return Object.keys(S.weights).filter(function (k) { return S.weights[k] > 0; }).sort(function (a, b) { return S.weights[b] - S.weights[a]; }).slice(0, n);
   }
   function rarityPct() {
     var vals = Object.keys(CLUSTERS).map(function (k) { return S.weights[k]; });
@@ -306,31 +266,69 @@
     var top = sorted[0] || 0, second = sorted[1] || 0;
     return Math.min(96, Math.max(58, Math.round(58 + Math.max(0, top - second) * 5 + top * 1.5)));
   }
-  function buildPack() {
-    var top = topClusters(3), pack = [], seen = {};
-    function add(sr, why) { if (!sr || seen[sr] || pack.length >= 6) return; seen[sr] = true; pack.push({ sr: sr, why: why }); }
-    top.forEach(function (c, i) {
-      var comms = CLUSTERS[c].comms.slice().sort(function (a, b) { return (S.commBoost[b] || 0) - (S.commBoost[a] || 0); });
-      comms.slice(0, i === 0 ? 3 : 1).forEach(function (sr) {
-        add(sr, S.commBoost[sr] > 0 ? "You picked this" : "Popular with " + CLUSTERS[c].label.toLowerCase() + " fans");
+  /** Merge the ranking for each pick, the same way search/recommend.py does. */
+  function matches(picks) {
+    var scores = {}, best = {};
+    picks.forEach(function (pick) {
+      Object.keys(DATA.ranks[pick]).forEach(function (id) {
+        var rank = DATA.ranks[pick][id];
+        scores[id] = (scores[id] || 0) + 1 / (60 + rank);
+        if (!best[id] || rank < best[id].rank) best[id] = { rank: rank, pick: pick };
       });
     });
-    if (S.humor) add(S.humor.comm, "Matches your " + S.humor.adj.toLowerCase() + " humor");
-    var intent = INTENTS.filter(function (i) { return i.id === S.intentId; })[0];
-    if (intent && intent.extra) add(intent.extra, "Good for “" + intent.label.toLowerCase() + "”");
-    S.pack = pack; S.joined = pack.map(function (p) { return p.sr; });
+    return Object.keys(scores).map(function (id) {
+      return { id: id, score: scores[id] * (1 + DATA.popularity * Math.log(1 + POSTS[id].votes)), because: best[id].pick };
+    }).sort(function (a, b) { return b.score - a.score; });
   }
-  function rankFeed() {
-    var all = []; Object.keys(CLUSTERS).forEach(function (c) { all = all.concat(CLUSTERS[c].comms); });
-    function score(sr) { var c = clusterOf(sr); return (S.joined.indexOf(sr) !== -1 ? 5 : 0) + (c ? (S.weights[c] || 0) : 0) + (S.commBoost[sr] || 0); }
-    var pool = []; S.joined.concat(all).forEach(function (sr) { if (pool.indexOf(sr) === -1) pool.push(sr); });
-    return pool.sort(function (a, b) { return score(b) - score(a); }).slice(0, 7);
+  /** If a pick led to nothing in the feed, give it the last spot that can be spared. */
+  function includeEveryPick(feed, picks) {
+    function has(list, pick) { return list.some(function (f) { return f.id in DATA.ranks[pick]; }); }
+    picks.forEach(function (pick) {
+      if (has(feed, pick)) return;
+      for (var i = feed.length - 1; i >= 0; i--) {
+        var rest = feed.filter(function (_, n) { return n !== i; });
+        var spare = picks.every(function (other) { return !(feed[i].id in DATA.ranks[other]) || has(rest, other); });
+        if (spare) { feed = rest.concat(matches([pick])[0]); return; }
+      }
+    });
+    return feed;
   }
-  function computeQuests() {
-    var rules = { join: S.joined.length >= 3, upvote: S.upvoted.length >= 5, save: S.saved.length >= 1, comment: S.commented.length >= 1 };
+  /** Give the last slots to well-liked posts from communities the visitor hasn't seen. */
+  function buildFeed(picks) {
+    var found = includeEveryPick(matches(picks).slice(0, DATA.feed - DATA.explore), picks), seen = {}, fresh = [];
+    picks.concat(found.map(function (m) { return m.id; })).forEach(function (id) { seen[POSTS[id].site] = true; });
+    DATA.popular.forEach(function (id) {
+      if (fresh.length < DATA.explore && !seen[POSTS[id].site]) { seen[POSTS[id].site] = true; fresh.push({ id: id, isNew: true }); }
+    });
+    return found.concat(fresh);
+  }
+  /** Same posts, with the new ones spread through the feed instead of at the bottom. */
+  function spread(feed) {
+    var out = feed.filter(function (f) { return !f.isNew; });
+    // Open with a post for the pick they said was most them.
+    var first = out.filter(function (f) { return f.because === S.favorite; })[0];
+    if (first) out = [first].concat(out.filter(function (f) { return f !== first; }));
+    feed.filter(function (f) { return f.isNew; }).forEach(function (f, i) { out.splice(3 + i * 4, 0, f); });
+    return out;
+  }
+  function popularFeed() { return DATA.popular.slice(0, DATA.feed).map(function (id) { return { id: id }; }); }
+  function buildPack() {
+    S.feed = S.picks.length ? spread(buildFeed(S.picks)) : popularFeed();
+    var pack = {};
+    S.feed.forEach(function (f) {
+      var site = POSTS[f.id].site;
+      pack[site] = pack[site] || { site: site, n: 0, isNew: f.isNew };
+      pack[site].n++;
+    });
+    S.pack = Object.keys(pack).map(function (k) { return pack[k]; })
+      .sort(function (a, b) { return (a.isNew ? 1 : 0) - (b.isNew ? 1 : 0) || b.n - a.n; }).slice(0, 7);
+    S.joined = S.pack.filter(function (p) { return !p.isNew; }).map(function (p) { return p.site; });
+  }
+  function computeQuests(quiet) {
+    var rules = { join: S.joined.length >= 3, upvote: S.upvoted.length >= 3, save: S.saved.length >= 1, open: S.opened.length >= 1 };
     var newMsg = null;
     Object.keys(rules).forEach(function (k) { if (rules[k] && S.questsDone.indexOf(k) === -1) { S.questsDone.push(k); newMsg = QUEST_NAMES[k]; } });
-    if (newMsg) showToast("Quest complete: " + newMsg);
+    if (newMsg && !quiet) showToast("Quest complete: " + newMsg);
   }
   function showToast(msg) {
     var t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show");
@@ -339,19 +337,20 @@
 
   var App = {
     start: function () { S.screen = "intent"; render(); },
-    skip: function () { S.screen = "feed"; S.skipped = true; render(); },
+    skip: function () { S.screen = "feed"; S.skipped = true; S.feed = popularFeed(); render(); },
     retake: function () { App.restart(); S.screen = "intent"; render(); },
     restart: function () { clearTimeout(loadTimer); clearTimeout(toastTimer); S = fresh(); render(); },
     pickIntent: function (id) { S.intentId = id; S.screen = "pair"; S.roundIdx = 0; render(); },
     pickPair: function (side) {
       var pair = rounds()[S.roundIdx];
-      if (side === "both") { bump(pair[0].c, 1.5, pair[0].sr); bump(pair[1].c, 1.5, pair[1].sr); }
-      else if (side === "neither") { bump(pair[0].c, -1, null); bump(pair[1].c, -1, null); }
-      else { var win = pair[side], lose = pair[1 - side]; bump(win.c, 3, win.sr); bump(lose.c, -0.5, null); }
+      if (side === "both") { bump(pair[0], 1.5); bump(pair[1], 1.5); S.picks.push(pair[0], pair[1]); }
+      else if (side === "neither") { bump(pair[0], -1); bump(pair[1], -1); }
+      else { bump(pair[side], 3); bump(pair[1 - side], -0.5); S.picks.push(pair[side]); }
       S.roundIdx++;
-      if (S.roundIdx >= rounds().length) S.screen = "humor";
+      if (S.roundIdx >= rounds().length) S.screen = S.picks.length > 1 ? "favorite" : "humor";
       render();
     },
+    pickFavorite: function (id) { S.favorite = id; bump(id, 2); S.screen = "humor"; render(); },
     pickHumor: function (idx) {
       S.humor = HUMOR[idx]; S.screen = "loading"; S.loadingStep = 0; render();
       var step = function (i) {
@@ -365,11 +364,10 @@
       var i = S.joined.indexOf(sr); if (i === -1) S.joined.push(sr); else S.joined.splice(i, 1);
       computeQuests(); render();
     },
-    joinFromFeed: function (sr) { if (S.joined.indexOf(sr) === -1) S.joined.push(sr); computeQuests(); render(); },
     toggleUpvote: function (sr) { var i = S.upvoted.indexOf(sr); if (i === -1) S.upvoted.push(sr); else S.upvoted.splice(i, 1); computeQuests(); render(); },
     toggleSave: function (sr) { var i = S.saved.indexOf(sr); if (i === -1) S.saved.push(sr); else S.saved.splice(i, 1); computeQuests(); render(); },
-    addComment: function (sr) { if (S.commented.indexOf(sr) !== -1) return; S.commented.push(sr); showToast("Comment posted to " + sr); computeQuests(); render(); },
-    toFeed: function () { S.screen = "feed"; render(); },
+    opened: function (id) { if (S.opened.indexOf(id) === -1) S.opened.push(id); computeQuests(); render(); },
+    toFeed: function () { S.screen = "feed"; computeQuests(true); render(); },
     openShare: function () {
       var top3 = topClusters(3), topKey = top3[0], humor = S.humor || HUMOR[0];
       var personaTitle = humor.adj + " " + (CLUSTERS[topKey] ? CLUSTERS[topKey].noun : "Explorer");
@@ -410,12 +408,16 @@
     return '<div class="qhead"><div class="qhead-row"><span class="qstep">' + label + '</span><button class="linkbtn" type="button" onclick="App.skip()">Skip</button></div>' +
       '<div class="track"><span class="fill" style="width:' + pct + '%"></span></div></div>';
   }
-  function postCard(p, idx, pickAttr) {
+  function postCard(name, color, text, meta, pickAttr) {
     return '<button class="post" type="button" ' + pickAttr + '>' +
-      '<span class="sr"><span class="dot" style="background:' + colorOf(p.sr) + '"></span>' + esc(p.sr) + '</span>' +
-      '<span class="t">' + esc(p.text) + '</span>' +
-      (p.up ? '<span class="meta">' + esc(p.up) + ' likes &middot; ' + p.cm + ' comments</span>' : "") +
+      '<span class="sr"><span class="dot" style="background:' + color + '"></span>' + esc(name) + '</span>' +
+      '<span class="t">' + esc(text) + '</span>' +
+      (meta ? '<span class="meta">' + esc(meta) + '</span>' : "") +
       '</button>';
+  }
+  function pairCard(id, side) {
+    var p = POSTS[id];
+    return postCard(COMMUNITIES[p.site], colorOf(p.site), p.title, p.votes + " votes", 'onclick="App.pickPair(' + side + ')"');
   }
 
   function render() {
@@ -426,9 +428,9 @@
       html = '<div style="display:flex;flex-direction:column;gap:16px;flex:1;">' +
         '<span class="pill">60-second quiz</span>' +
         '<h1 style="font-size:30px;line-height:1.08;">What\'s your<br><span style="color:var(--accent-text)">vibe?</span></h1>' +
-        '<p class="lede">Pick between two posts. Every tap builds your result &mdash; and tunes a feed to match. No sign-up, no right answers.</p>' +
+        '<p class="lede">Pick between two posts. Your picks shape a feed drawn from 58,360 real posts. No sign-up, no right answers.</p>' +
         '<div class="choice-grid" style="margin-top:4px;">' +
-          '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">1</span><div class="grow"><div class="name">Answer 5 or 6 quick questions</div><div class="why">This or that, no typing</div></div></div>' +
+          '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">1</span><div class="grow"><div class="name">Answer 6 to 8 quick questions</div><div class="why">This or that, no typing</div></div></div>' +
           '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">2</span><div class="grow"><div class="name">Get your vibe</div><div class="why">A shareable result, built from your picks</div></div></div>' +
           '<div class="comm" style="border-style:dashed;"><span class="ico" aria-hidden="true">3</span><div class="grow"><div class="name">Unlock your starter feed</div><div class="why">Communities picked to match your result</div></div></div>' +
         '</div>' +
@@ -452,37 +454,45 @@
       html = '<div style="display:flex;flex-direction:column;gap:14px;flex:1;">' +
         progressBar("Question " + (2 + S.roundIdx) + " of " + totalSteps()) +
         '<span class="eyebrow">This or that</span><h2 style="font-size:21px;">Which would you open first?</h2>' +
-        postCard(pair[0], 0, 'onclick="App.pickPair(0)"') +
+        pairCard(pair[0], 0) +
         '<div class="vs">OR</div>' +
-        postCard(pair[1], 1, 'onclick="App.pickPair(1)"') +
+        pairCard(pair[1], 1) +
         '<div class="pair-actions"><button class="btn ghost small" type="button" onclick="App.pickPair(\'both\')">Both</button><button class="btn ghost small" type="button" onclick="App.pickPair(\'neither\')">Neither</button></div>' +
         '</div>';
+    }
+
+    else if (S.screen === "favorite") {
+      html = '<div style="display:flex;flex-direction:column;gap:14px;flex:1;">' +
+        progressBar("Question " + stepIndex() + " of " + totalSteps()) +
+        '<h2 style="font-size:22px;">Which one is most you?</h2>' +
+        '<div class="choice-grid">' + S.picks.map(function (id) { return postCard(COMMUNITIES[POSTS[id].site], colorOf(POSTS[id].site), POSTS[id].title, "", 'onclick="App.pickFavorite(\'' + id + '\')"'); }).join("") + '</div></div>';
     }
 
     else if (S.screen === "humor") {
       html = '<div style="display:flex;flex-direction:column;gap:16px;flex:1;">' +
         progressBar("Question " + totalSteps() + " of " + totalSteps()) +
         '<span class="eyebrow">Last question</span><h2 style="font-size:22px;">Which one actually made you laugh?</h2>' +
-        '<p class="lede">This sets the tone of your feed, not just the topics.</p>' +
-        '<div class="choice-grid">' + HUMOR.map(function (h, idx) { return postCard({ sr: h.sr, text: h.text }, idx, 'onclick="App.pickHumor(' + idx + ')"'); }).join("") + '</div></div>';
+        '<p class="lede">This sets the tone of your result. These four are made up.</p>' +
+        '<div class="choice-grid">' + HUMOR.map(function (h, idx) { return postCard(h.sr, "#9AA1BB", h.text, "", 'onclick="App.pickHumor(' + idx + ')"'); }).join("") + '</div></div>';
     }
 
     else if (S.screen === "loading") {
       var msg = LOADING_MSGS[Math.min(S.loadingStep, LOADING_MSGS.length - 1)];
       var pct = Math.round(((S.loadingStep + 1) / LOADING_MSGS.length) * 100);
       html = '<div class="center"><div class="ringwrap"><div class="ring" aria-hidden="true"></div><span class="ring-label">' + pct + '%</span></div>' +
-        '<div><p class="loading-msg">' + esc(msg) + '</p><p class="loading-sub">Building your result from ' + (rounds().length + 2) + ' taps</p></div></div>';
+        '<div><p class="loading-msg">' + esc(msg) + '</p><p class="loading-sub">Building your result from ' + totalSteps() + ' taps</p></div></div>';
     }
 
     else if (S.screen === "result") {
       var top3 = topClusters(3), topKey = top3[0], humor = S.humor || HUMOR[0];
       var personaTitle = humor.adj + " " + (CLUSTERS[topKey] ? CLUSTERS[topKey].noun : "Explorer");
-      var personaLine = "You lean " + (CLUSTERS[topKey] ? CLUSTERS[topKey].label.toLowerCase() : "curious") + " and " + (CLUSTERS[top3[1]] ? CLUSTERS[top3[1]].label.toLowerCase() : "open-minded") + ", with a " + humor.adj.toLowerCase() + " sense of humor.";
+      var personaLine = !topKey ? "You're keeping your options open, with a " + humor.adj.toLowerCase() + " sense of humor."
+        : "You lean " + top3.slice(0, 2).map(function (c) { return CLUSTERS[c].label.replace("DIY & Home", "DIY").replace(/^[A-Z](?=[a-z])/, function (x) { return x.toLowerCase(); }); }).join(" and ") + ", with a " + humor.adj.toLowerCase() + " sense of humor.";
       var tags = [CLUSTERS[topKey] ? CLUSTERS[topKey].label : "", CLUSTERS[top3[1]] ? CLUSTERS[top3[1]].label : "", humor.adj + " humor"].filter(Boolean);
       var pct = rarityPct();
       var tier = pct >= 90 ? "Legendary" : pct >= 75 ? "Rare" : pct >= 60 ? "Uncommon" : "Common";
       var color = CLUSTERS[topKey] ? CLUSTERS[topKey].color : "#9AA1BB";
-      var keys = Object.keys(CLUSTERS), cardIdx = keys.indexOf(topKey) + 1;
+      var keys = Object.keys(CLUSTERS), cardIdx = Math.max(0, keys.indexOf(topKey)) + 1;
       var cardNumText = "No. " + (cardIdx < 10 ? "0" + cardIdx : cardIdx) + " / " + keys.length;
       var maxAbs = Math.max(3, Math.max.apply(null, Object.keys(S.weights).map(function (k) { return Math.abs(S.weights[k]); })));
       var traitBars = top3.concat(topClusters(4).slice(3)).slice(0, 4).map(function (c) {
@@ -490,8 +500,8 @@
         return '<div class="bar-row"><span class="label">' + CLUSTERS[c].label + '</span><span class="bar-track"><span class="bar-fill" style="width:' + p + '%"></span></span><span class="bar-v">' + p + '%</span></div>';
       }).join("");
       var packHtml = S.pack.map(function (p) {
-        var isJoined = S.joined.indexOf(p.sr) !== -1;
-        return '<div class="comm"><span class="dot" style="width:28px;height:28px;background:' + colorOf(p.sr) + '"></span><div class="grow"><div class="name">' + esc(p.sr) + '</div><div class="why">' + esc(p.why) + '</div></div><button class="join ' + (isJoined ? "" : "off") + '" type="button" onclick="App.toggleJoinPack(\'' + p.sr + '\')">' + (isJoined ? "Joined" : "Join") + '</button></div>';
+        var isJoined = S.joined.indexOf(p.site) !== -1;
+        return '<div class="comm"><span class="dot" style="width:28px;height:28px;background:' + colorOf(p.site) + '"></span><div class="grow"><div class="name">' + esc(COMMUNITIES[p.site]) + '</div><div class="why">' + (p.isNew ? "Something new to try" : p.n + (p.n === 1 ? " post matches" : " posts match") + " your picks") + '</div></div><button class="join ' + (isJoined ? "" : "off") + '" type="button" onclick="App.toggleJoinPack(\'' + p.site + '\')">' + (isJoined ? "Joined" : "Join") + '</button></div>';
       }).join("");
       html = '<div style="display:flex;flex-direction:column;gap:18px;">' +
         '<div class="card-frame" style="border-color:' + color + '">' +
@@ -503,7 +513,7 @@
             '<span style="left:92%;background:#7C8DB5;animation-delay:.15s;"></span>' +
           '</div>' +
           '<div class="card-top"><span class="persona-eyebrow">Your vibe</span><span class="card-num">' + cardNumText + '</span></div>' +
-          '<div class="card-badge-wrap"><div class="card-badge" style="background:' + color + '">' + iconSvg(topKey, color) + '</div></div>' +
+          '<div class="card-badge-wrap"><div class="card-badge" style="background:' + color + '">' + iconSvg(topKey || "science", color) + '</div></div>' +
           '<span class="tier-badge tier-' + tier.toLowerCase() + '">' + tier + '</span>' +
           '<h2 class="persona-title">' + esc(personaTitle) + '</h2>' +
           '<div class="tags">' + tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join("") + '</div>' +
@@ -519,31 +529,36 @@
     }
 
     else if (S.screen === "feed") {
-      var list = S.skipped ? POPULAR : rankFeed();
+      var list = S.feed;
       var quests = [
         { key: "join", label: "Join 3 communities", n: Math.min(S.joined.length, 3), goal: 3 },
-        { key: "upvote", label: "Like 5 posts", n: Math.min(S.upvoted.length, 5), goal: 5 },
+        { key: "upvote", label: "Like 3 posts", n: Math.min(S.upvoted.length, 3), goal: 3 },
         { key: "save", label: "Save a post for later", n: Math.min(S.saved.length, 1), goal: 1 },
-        { key: "comment", label: "Leave your first comment", n: Math.min(S.commented.length, 1), goal: 1 }
+        { key: "open", label: "Read a full post", n: Math.min(S.opened.length, 1), goal: 1 }
       ];
       var questHtml = quests.map(function (q) {
         var done = S.questsDone.indexOf(q.key) !== -1;
         return '<div class="quest ' + (done ? "done" : "") + '"><span class="qbox" aria-hidden="true">' + (done ? '<svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 11.5L13 4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' : "") + '</span><span class="qlabel">' + q.label + '</span><span class="qcount">' + q.n + '/' + q.goal + '</span></div>';
       }).join("");
-      var feedHtml = list.map(function (sr) {
-        var isUp = S.upvoted.indexOf(sr) !== -1, isSaved = S.saved.indexOf(sr) !== -1, isCommented = S.commented.indexOf(sr) !== -1, isJoined = S.joined.indexOf(sr) !== -1;
-        return '<div class="post"><span class="sr"><span class="dot" style="background:' + colorOf(sr) + '"></span>' + esc(sr) + (isJoined ? ' <span style="color:var(--muted);font-weight:500;">&middot; joined</span>' : "") + '</span>' +
-          '<span class="t">' + esc(FEED_COPY[sr] || "Trending today across all communities") + '</span>' +
+      var feedHtml = list.map(function (f) {
+        var p = POSTS[f.id], isUp = S.upvoted.indexOf(f.id) !== -1, isSaved = S.saved.indexOf(f.id) !== -1, isJoined = S.joined.indexOf(p.site) !== -1;
+        var why = f.isNew ? '<span class="why-line new">Something new</span>'
+          : f.because ? '<span class="why-line">Because you picked &ldquo;' + esc(POSTS[f.because].title) + '&rdquo;</span>' : "";
+        var author = p.authorUrl ? '<a href="' + esc(p.authorUrl) + '" target="_blank" rel="noopener">' + esc(p.author) + '</a>' : esc(p.author || "a former member");
+        return '<div class="post"><span class="sr"><span class="dot" style="background:' + colorOf(p.site) + '"></span>' + esc(COMMUNITIES[p.site]) + (isJoined ? ' <span style="color:var(--muted);font-weight:500;">&middot; joined</span>' : "") + '</span>' +
+          why +
+          '<span class="t">' + esc(p.title) + '</span><span class="body">' + esc(p.body) + '</span>' +
+          '<span class="meta">' + p.votes + ' votes &middot; by ' + author + '</span>' +
           '<div class="post-actions">' +
-            '<button class="act ' + (isUp ? "on" : "") + '" type="button" onclick="App.toggleUpvote(\'' + sr + '\')"><svg aria-hidden="true" viewBox="0 0 12 12" width="11" height="11" fill="none"><path d="M6 10.5L1.6 6.2A2.6 2.6 0 0 1 5.3 2.5L6 3.2l.7-.7a2.6 2.6 0 0 1 3.7 3.7Z" fill="currentColor"/></svg> Like</button>' +
-            '<button class="act ' + (isSaved ? "on" : "") + '" type="button" onclick="App.toggleSave(\'' + sr + '\')">' + (isSaved ? "Saved" : "Save") + '</button>' +
-            '<button class="act ' + (isCommented ? "on good" : "") + '" type="button" onclick="App.addComment(\'' + sr + '\')">' + (isCommented ? "Commented" : "Comment") + '</button>' +
-            (isJoined ? "" : '<button class="act" type="button" onclick="App.joinFromFeed(\'' + sr + '\')">+ Join</button>') +
+            '<button class="act ' + (isUp ? "on" : "") + '" type="button" aria-pressed="' + isUp + '" onclick="App.toggleUpvote(\'' + f.id + '\')"><svg aria-hidden="true" viewBox="0 0 12 12" width="11" height="11" fill="none"><path d="M6 10.5L1.6 6.2A2.6 2.6 0 0 1 5.3 2.5L6 3.2l.7-.7a2.6 2.6 0 0 1 3.7 3.7Z" fill="currentColor"/></svg> Like</button>' +
+            '<button class="act ' + (isSaved ? "on" : "") + '" type="button" aria-pressed="' + isSaved + '" onclick="App.toggleSave(\'' + f.id + '\')">' + (isSaved ? "Saved" : "Save") + '</button>' +
+            '<a class="act" href="' + esc(p.url) + '" target="_blank" rel="noopener" onclick="App.opened(\'' + f.id + '\')">Read post</a>' +
           '</div></div>';
       }).join("");
       html = '<div style="display:flex;flex-direction:column;gap:16px;">' +
         '<div style="display:flex;justify-content:space-between;align-items:baseline;"><h2 style="font-size:22px;">Home</h2><button class="linkbtn" type="button" onclick="App.restart()">Retake quiz</button></div>' +
         (S.skipped ? '<div class="banner"><span>You skipped the quiz, so this is the popular feed.</span><button class="linkbtn" type="button" style="padding:0" onclick="App.retake()">Take the 60-second quiz instead</button></div>' : "") +
+        (!S.skipped && S.picks.length ? '<p class="lede" style="font-size:13px;">Matched to your ' + S.picks.length + (S.picks.length === 1 ? " pick" : " picks") + ', plus two posts from outside them on purpose.</p>' : "") +
         '<div class="quests"><div class="quests-head"><b>Week-one quests</b><span class="qcount">' + S.questsDone.length + ' of 4</span></div>' + questHtml + '</div>' +
         '<div class="feed-list">' + feedHtml + '</div>' +
         '</div>';
