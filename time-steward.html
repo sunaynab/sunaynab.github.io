@@ -53,6 +53,16 @@
  <p class="small">16 cases, three runs each, on Claude Haiku 5.5.</p>
 </div></section>
 <section class="part"><div class="wrap">
+ <h2>Same agent, two frameworks</h2>
+ <p>I built it in Mastra, then rebuilt it in LangChain and gave both the same 18 tests.</p>
+ <div class="three">
+  <div><h3>Quality tied</h3><p>Both passed all 54 runs in the final round, including every safety check.</p></div>
+  <div><h3>Cost didn't</h3><p>My LangChain version used 30% fewer tokens, partly from lighter memory.</p></div>
+  <div><h3>My pick: LangChain</h3><p>With quality tied, cost decides. For&nbsp;a&nbsp;quick first version, I'd still start with Mastra.</p></div>
+ </div>
+ <p class="small" style="margin-top:2.5rem">Earlier, three Mastra plans overlapped events on the test calendar. That&nbsp;was&nbsp;too few to count as a difference. <a href="https://github.com/sunaynab/time-steward/blob/main/agent/evals/results/mastra-vs-langchain.md">See&nbsp;the&nbsp;results</a></p>
+</div></section>
+<section class="part"><div class="wrap">
  <h2>What I learned</h2>
  <p>Some early test failures weren't the agent's fault. My&nbsp;instructions&nbsp;and my tests disagreed about what good looked like.</p>
 </div></section>
