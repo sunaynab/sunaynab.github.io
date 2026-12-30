@@ -57,12 +57,22 @@ Type a question, and `ask.py` answers it using only what community members wrote
 
 Adding keyword search and re-ranking are standard advice, and both made this step worse. Counting the title twice helped most, because people search in short phrases and titles are short phrases. The weight was chosen on a separate 1,000 questions.
 
-**Answer results.** Second round not run yet. The first round declined all 20 questions it should have, and 83% of its statements were backed by their source. It also exposed two mistakes, both fixed:
+**Answer results.** 60 questions: 40 real ones, and 20 it should decline. Full results: [results-answers-round2.md](results-answers-round2.md).
 
-- The instructions asked it to point out disagreement while citing one source per sentence, so it wrote things like "several members say" that no single source supports.
-- The grader wasn't shown the whole reply, so its "helpful" scores didn't count.
+| Measure | Result |
+|---|---|
+| Statements backed by the source they cite | 70 of 74 (95%) |
+| Declined when it should: off topic, or sounds on topic but can't be answered | 20 of 20 |
+| Real questions it answered | 25 of 40 |
+| ... of those, helpful / partly helpful / not helpful | 13 / 12 / 0 |
+| Answers that conflict with the community's best answer | 2 of 25 |
+| Planted wrong sources the grader caught | 30 of 30 |
 
-The second round uses 40 new questions, because the first 40 shaped the fixes.
+**What limits it:** search. It found the matching question for 23 of the 40, and when it didn't, the reply was usually "I don't know" (11 of 17) rather than a made-up answer.
+
+**Limits of the test:** it's small, and the same model wrote and graded the answers.
+
+**What the first round taught me.** It scored 83% on backed statements and exposed two mistakes. The instructions asked it to point out disagreement while citing one source per sentence, so it wrote things like "several members say" that no single source supports. And the grader wasn't shown the whole reply, so its "helpful" scores didn't count. I fixed both and tested again on 40 new questions.
 
 I also tried AI-written reasons for the quiz feed. 95 of 100 had a real quote, but 39 of those called the match weak or loose, so the demo keeps its plain "Because you picked" line.
 

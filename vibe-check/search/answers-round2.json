@@ -1,0 +1,1320 @@
+[
+ {
+  "id": "scifi-197128",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Why would the Sorting Hat consider Slytherin as an option for Harry?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "One reading is that the Sorting Hat was picking up on a piece of Voldemort's soul inside Harry, which made it consider Slytherin.",
+    "source": 1,
+    "quote": "It’s hinted that the reason that the Sorting Hat was considering putting Harry in Slytherin"
+   },
+   {
+    "text": "A Pottercast interview with J.K. Rowling is cited as saying the Hat was strongly tempted to put Harry in Slytherin because of that piece of soul.",
+    "source": 2,
+    "quote": "the Sorting Hat was strongly tempted to put Harry in Slytherin"
+   },
+   {
+    "text": "Another commenter points to Harry's disregard for rules as a Slytherin quality.",
+    "source": 3,
+    "quote": "Harry has \"a certain disregard for the rules\""
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply gives the reference's core answer, that the Hat sensed Voldemort's soul piece in Harry, and each statement is directly backed by its cited passage.",
+  "sources": [
+   "https://scifi.stackexchange.com/a/184171",
+   "https://scifi.stackexchange.com/a/184171",
+   "https://scifi.stackexchange.com/a/184186"
+  ]
+ },
+ {
+  "id": "cooking-67526",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "what does it mean to temper chocolate?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Tempering chocolate means encouraging the cocoa butter to form a stable Form V crystal structure.",
+    "source": 1,
+    "quote": "encouraging the cocoa butter to form a stable From V crystal structure"
+   },
+   {
+    "text": "The first step is melting the chocolate to a temperature that breaks all of its crystals.",
+    "source": 1,
+    "quote": "you are first melting the chocolate to a temperature that will break all of the crystals"
+   },
+   {
+    "text": "Tempered chocolate has a glossy finish, a hard snap, a higher melting temperature, and does not get fat bloom.",
+    "source": 5,
+    "quote": "Glossy finish Hard snap Higher melting temperature Will not have fat bloom"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "Each statement matches its cited passage, and the reply directly explains what tempering chocolate means, which the reference also treats as the key to stable chocolate coatings.",
+  "sources": [
+   "https://cooking.stackexchange.com/a/11671",
+   "https://cooking.stackexchange.com/a/11671",
+   "https://cooking.stackexchange.com/a/11671"
+  ]
+ },
+ {
+  "id": "diy-130421",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Light bulbs burn out at the same time",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "boardgames-50343",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Why can a manifested creature be turned face up if it loses all it's abilities but a morphed card can't?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "A manifested creature can be turned face up after losing its abilities because the ability to turn it face up comes from the Manifest rules themselves, not from an ability on the card that it would lose.",
+    "source": 1,
+    "quote": "the thing that lets you turn a Manifested card face-up is the Manifest rules themselves"
+   },
+   {
+    "text": "A face-down morph creature that loses its abilities can't be turned face up because it no longer has a morph cost.",
+    "source": 2,
+    "quote": "If a face-down creature loses its abilities, it can't be turned face up because it no longer has morph (or a morph cost)."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply's two statements match the reference: a manifested creature keeps its face-up special action from the Manifest rules, while a morph loses its morph cost once its abilities are removed.",
+  "sources": [
+   "https://boardgames.stackexchange.com/a/44870",
+   "https://boardgames.stackexchange.com/a/19212"
+  ]
+ },
+ {
+  "id": "pets-18654",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "My pug doesn’t eat until fed by hand",
+  "answered": true,
+  "caution": true,
+  "statements": [
+   {
+    "text": "He may have got used to being fed by hand and now expects it.",
+    "source": 1,
+    "quote": "Maybe he got used to being fed by hand and expects it now."
+   },
+   {
+    "text": "You can gradually move your hand closer to the bowl until he eats from it without your help.",
+    "source": 1,
+    "quote": "move your hand closer to the bowl of food until it's basically eating out the the bowl without your help"
+   },
+   {
+    "text": "Put the food in his bowl and wait, then reward him with treats and praise once he eats from it.",
+    "source": 2,
+    "quote": "once you see him eat out of his dish reward with treats and praise"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply's three steps (hand-feeding habit, moving the hand closer to the bowl, rewarding eating from the bowl) are all supported by the passages and answer the question, though it omits the reference's vet and environment checks without contradicting them.",
+  "sources": [
+   "https://pets.stackexchange.com/a/16577",
+   "https://pets.stackexchange.com/a/16577",
+   "https://pets.stackexchange.com/a/16354"
+  ]
+ },
+ {
+  "id": "literature-15066",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "What is the purpose of the redundant book titles printed in the bottom margin every few pages of many books?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "raspberrypi-8610",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Sharing internet through ethernet port?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Yes, a Raspberry Pi's Wi-Fi connection can be shared through its Ethernet port by giving eth0 a fixed IP address.",
+    "source": 1,
+    "quote": "this will set your eth0 a fix ip address (10.10.10.1)"
+   },
+   {
+    "text": "This setup works by configuring a NAT between eth0 and wlan0, and the rules must be saved so they apply after each reboot.",
+    "source": 3,
+    "quote": "We will configure a NAT between eth0 and wlan0"
+   },
+   {
+    "text": "A Windows 7 computer's internet can also reach a Raspberry Pi over a crossover cable using Internet Connection Sharing.",
+    "source": 4,
+    "quote": "So I am goin’ to tell you how I got internet using Internet Connection Sharing and Crossover Cable"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   false
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The first two statements are backed by the passages, but the third adds 'Windows 7', which its passage never names, though it does describe Internet Connection Sharing with a crossover cable.",
+  "sources": [
+   "https://raspberrypi.stackexchange.com/a/48316",
+   "https://raspberrypi.stackexchange.com/a/50073",
+   "https://raspberrypi.stackexchange.com/a/13363"
+  ]
+ },
+ {
+  "id": "astronomy-17831",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "How can a black hole ever form?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "A black hole can form when the cooling proto neutron star left by a supernova collapses further, if it is massive enough.",
+    "source": 2,
+    "quote": "the cooling proto neutron star then collapses further to become a black hole"
+   },
+   {
+    "text": "A black hole may also form right away if the core is too massive for its initial collapse to stop.",
+    "source": 2,
+    "quote": "the core is simply too massive for the initial collapse to be arrested"
+   },
+   {
+    "text": "In theory, a non-spinning black hole could form from the collapse of a non-rotating star.",
+    "source": 3,
+    "quote": "In theory a non-spinning black hole could be formed by collapse of a non-rotating star"
+   },
+   {
+    "text": "A black hole formed from a collapsing star is likely to have angular momentum.",
+    "source": 3,
+    "quote": "is likely to have angular momentum"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply gives supernova-based formation routes supported by its passages, but it does not explain the reference's point that infalling matter does not clump at the horizon or the frame-based view of collapse.",
+  "sources": [
+   "https://astronomy.stackexchange.com/a/61256",
+   "https://astronomy.stackexchange.com/a/61256",
+   "https://astronomy.stackexchange.com/a/11632",
+   "https://astronomy.stackexchange.com/a/11632"
+  ]
+ },
+ {
+  "id": "money-129990",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "How much money, outside of the cost of the house, do I need to buy a house?",
+  "answered": true,
+  "caution": true,
+  "statements": [
+   {
+    "text": "One member lists typical buying costs as about 1000 in financing costs, including title fees.",
+    "source": 3,
+    "quote": "Typical costs to buy might include: 1000 or so in financing costs (including title fees etc.)"
+   },
+   {
+    "text": "The same member also mentions a couple hundred for inspection and any moving costs.",
+    "source": 3,
+    "quote": "couple hundred for inspection any moving costs probably some repairs"
+   },
+   {
+    "text": "They also say you may need to pay for some repairs and new furniture after moving in.",
+    "source": 3,
+    "quote": "probably some repairs and new furniture after moving in"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply accurately reports the passage's buying costs (financing, inspection, moving, repairs, furniture) but gives no total amount of money needed, and the reference focuses on closing costs and agent commissions.",
+  "sources": [
+   "https://money.stackexchange.com/a/8430",
+   "https://money.stackexchange.com/a/8430",
+   "https://money.stackexchange.com/a/8430"
+  ]
+ },
+ {
+  "id": "travel-144823",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Skip second leg of outbound flight and continue to original destination over land",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "outdoors-28861",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "How to protect from UV radiations and sunburns using elements found in nature?",
+  "answered": true,
+  "caution": true,
+  "statements": [
+   {
+    "text": "Most natural materials, such as cotton, wood, bark, and leaves, block much of the UV light.",
+    "source": 1,
+    "quote": "But most natural materials will block most of the UV-rays."
+   },
+   {
+    "text": "No natural material is known that can be applied as a cream without processing to block UV.",
+    "source": 1,
+    "quote": "Not to my knowledge. Which is why we have to make it."
+   },
+   {
+    "text": "Zinc oxide paste is an opaque white paste that totally blocks harmful UV and is not greasy like sunscreen.",
+    "source": 2,
+    "quote": "It's an opaque white paste that totally blocks harmful UV."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply's claims match the reference's points that most natural materials block much UV and that no unprocessed natural cream is known, and its zinc oxide mention is supported by its cited passage.",
+  "sources": [
+   "https://outdoors.stackexchange.com/a/20249",
+   "https://outdoors.stackexchange.com/a/20249",
+   "https://outdoors.stackexchange.com/a/27274"
+  ]
+ },
+ {
+  "id": "fitness-28250",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "I run 7 miles in around 40 mins, is this good? Any tips to improve?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "woodworking-9861",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "How to straighten bowed wood outdoors",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Cutting a badly bowed board into shorter pieces may leave some pieces flat enough to use with little planing.",
+    "source": 1,
+    "quote": "crosscut a bowed or twisted board into shorter pieces, each of which may be flat enough"
+   },
+   {
+    "text": "For a deck board, starting at one end and fastening it down can straighten it, because screws pull it into the joist.",
+    "source": 2,
+    "quote": "the screws will pull the deck board into the joist"
+   },
+   {
+    "text": "Steam bending is another option, but the wood has to be kept under weight while it dries or it may rebend.",
+    "source": 4,
+    "quote": "you will need to keep a lot of weight on it so it will dry flat"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": true,
+  "grader_note": "All three statements are supported by their passages, and the reply answers the question, but its claim that steam bending is only 'another option' conflicts with the reference's view that steam bending is the only option.",
+  "sources": [
+   "https://woodworking.stackexchange.com/a/382",
+   "https://diy.stackexchange.com/a/203019",
+   "https://woodworking.stackexchange.com/a/1501"
+  ]
+ },
+ {
+  "id": "coffee-2545",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Coffee in Jordan vs Turkish coffee",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "scifi-10265",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "A book series about a Prehistoric Man versus Intelligent Reptilians",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "You may be thinking of West of Eden by Harry Harrison.",
+    "source": 2,
+    "quote": "You're probably thinking of West of Eden by Harry Harrison."
+   },
+   {
+    "text": "In it, the lizard people use biology-based technology and genetic engineering.",
+    "source": 2,
+    "quote": "The lizard people use a biological based technology and genetic engineering."
+   },
+   {
+    "text": "It is the first of three books, continuing in Winter in Eden and Return to Eden.",
+    "source": 2,
+    "quote": "West of Eden is the first of three books that continue in Winter in Eden and Return to Eden."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply names West of Eden, describes the lizard people's biology-based technology and genetic engineering, and notes it is the first of three books, all matching the reference.",
+  "sources": [
+   "https://scifi.stackexchange.com/a/5271",
+   "https://scifi.stackexchange.com/a/5271",
+   "https://scifi.stackexchange.com/a/5271"
+  ]
+ },
+ {
+  "id": "cooking-82898",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Can tomato sauce with cooked pork in it be eaten after sitting out in pot and a/c overnight?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "diy-292999",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Can I add onto a 15 amp circuit with 12 gauge wire?",
+  "answered": true,
+  "caution": true,
+  "statements": [
+   {
+    "text": "A 15 amp breaker sets this circuit at 15 amps, even when the wire is 12 gauge.",
+    "source": 5,
+    "quote": "So if you have a 15A breaker, the circuit rating is 15 Amps."
+   },
+   {
+    "text": "Any receptacle you install on this circuit should be a 15 amp receptacle.",
+    "source": 3,
+    "quote": "you'll need to follow 210.21(B)(3) and use a 15A receptacle"
+   },
+   {
+    "text": "Receptacles on such a circuit cannot be rated over 15 amps, regardless of the heavier wire.",
+    "source": 2,
+    "quote": "receptacles on such circuit cannot be rated over 15 amp"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply correctly states a 15 amp breaker sets the circuit rating and receptacles must be 15 amp, but it does not address the reference's point that 12 AWG wire on a 20 amp circuit is needed or that 14 AWG wire cannot go on a 20 amp breaker, so it only partly answers the question about adding to a 15 amp circuit.",
+  "sources": [
+   "https://diy.stackexchange.com/a/20836",
+   "https://diy.stackexchange.com/a/20836",
+   "https://diy.stackexchange.com/a/20792"
+  ]
+ },
+ {
+  "id": "boardgames-30157",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "In MTG what happens when you have multiple Aberrant Researcher in play?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "pets-18227",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Betta is not active and laying on the bottom after tank dropped to 19C",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Bettas become less active when the water temperature drops below about 76-78.",
+    "source": 1,
+    "quote": "If the temperature of the water is below 76-78-ish, bettas will slow down and become less active."
+   },
+   {
+    "text": "The passage suggests that a heater may be needed to warm the water.",
+    "source": 1,
+    "quote": "So you may need a heater."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply correctly cites the temperature threshold and heater suggestion from its passage, but it does not address the user's immediate situation at 19C or the lying-on-bottom behavior, and it ignores the reference's focus on tank size and water quality.",
+  "sources": [
+   "https://pets.stackexchange.com/a/6563",
+   "https://pets.stackexchange.com/a/6563"
+  ]
+ },
+ {
+  "id": "literature-25442",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Is there a term for the short summary at the beginning of a chapter in a novel (or in the table of contents), sometimes facetious?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "raspberrypi-44852",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Use a program on a Raspberry Pi without an OS",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Running a program directly on the Pi without an OS is called bare metal programming, which one member says fits what you want to do.",
+    "source": 1,
+    "quote": "it sounds like what you want to do"
+   },
+   {
+    "text": "According to one member, the Pi will only boot from a FAT32 formatted SD card.",
+    "source": 2,
+    "quote": "the only way it will boot is from a fat32 formatted sdcard"
+   },
+   {
+    "text": "Your program would be a custom kernel file named kernel.img, which the GPU firmware loads and runs.",
+    "source": 2,
+    "quote": "executes any arm binary file named kernel.img"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   false,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply names bare metal and explains the kernel.img boot route, but its passage never defines bare metal as running without an OS, and it omits the reference's resources.",
+  "sources": [
+   "https://raspberrypi.stackexchange.com/a/1258",
+   "https://raspberrypi.stackexchange.com/a/551",
+   "https://raspberrypi.stackexchange.com/a/551"
+  ]
+ },
+ {
+  "id": "astronomy-23992",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "How is the Milky Way on a collision course with Andromeda when the universe is expanding?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Galaxies can draw each other together even while space expands.",
+    "source": 1,
+    "quote": "as galaxies draw other galaxies towards them, even as space expands"
+   },
+   {
+    "text": "Early on, the universe was so uniform that gravity pulled nearly equally in all directions, so the two galaxies did not pull each other much.",
+    "source": 2,
+    "quote": "they didn't pull each other much early on because of uniformity"
+   },
+   {
+    "text": "Andromeda's motion is statistically consistent with a head-on path toward the Milky Way.",
+    "source": 5,
+    "quote": "the velocity vector of Andromeda Galaxy is statistically consistent with a radial (head-on collision) orbit"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "All three statements are backed by their cited passages, and the reply does not contradict the reference, but it omits the reference's core point that gravity binds Andromeda and the Milky Way within the same galaxy cluster despite expansion.",
+  "sources": [
+   "https://astronomy.stackexchange.com/a/18253",
+   "https://astronomy.stackexchange.com/a/18253",
+   "https://astronomy.stackexchange.com/a/10873"
+  ]
+ },
+ {
+  "id": "money-41425",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Credit card at Best Buy",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "travel-3328",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Travelling using the Underground (the Tube) in London",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "On a single ticket from a mainline station, you can travel to any Underground station in zones 1 or 2.",
+    "source": 1,
+    "quote": "a single journey to a London Underground station anywhere in zones 1 or 2"
+   },
+   {
+    "text": "Your ticket stops being valid once you leave the Underground station.",
+    "source": 1,
+    "quote": "After exiting a London Underground station, your ticket will no longer be valid"
+   },
+   {
+    "text": "As of 2019, the zone 1-2 addition was £3 each way on top of the fare to London Terminals.",
+    "source": 4,
+    "quote": "£3 each way for Zone 1-2 as of 2019"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply accurately reflects the passages on zonal single tickets, but it answers only a narrow fare question and omits the reference's main advice on Oyster or contactless for travel within London.",
+  "sources": [
+   "https://travel.stackexchange.com/a/143377",
+   "https://travel.stackexchange.com/a/143377",
+   "https://travel.stackexchange.com/a/143377"
+  ]
+ },
+ {
+  "id": "outdoors-19308",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "How to repair backpack inside surface?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "fitness-14890",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "How to gain height after 21 years?(am racewalker)",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "You can't increase your height.",
+    "source": 2,
+    "quote": "You can't increase your height. But, you can increase your vertical"
+   },
+   {
+    "text": "You can increase your vertical jump instead, especially if you are aiming for a gain of 3 to 4 inches.",
+    "source": 2,
+    "quote": "But, you can increase your vertical, especially if your goal is only a 3-4 inch increase."
+   },
+   {
+    "text": "Your posture is the most important factor in looking taller.",
+    "source": 1,
+    "quote": "Most important is your posture."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   false
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply correctly says height can't be increased and suggests vertical jump gains, matching the reference, but its claim that posture is the most important factor for looking taller is supported only by the posture passage's 'Most important is your posture', which is a different passage than the one cited, so it is not supported by the cited passage.",
+  "sources": [
+   "https://fitness.stackexchange.com/a/6202",
+   "https://fitness.stackexchange.com/a/6202",
+   "https://fitness.stackexchange.com/a/6461"
+  ]
+ },
+ {
+  "id": "woodworking-9622",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "I'm looking for a good finish for goblets and shot glasses",
+  "answered": true,
+  "caution": true,
+  "statements": [
+   {
+    "text": "For a longer-lasting finish on a shot glass, an epoxy coating would fit the bill.",
+    "source": 1,
+    "quote": "an epoxy coating would fit this bill"
+   },
+   {
+    "text": "For short-term or novelty use, a good coating of oil-based polyurethane may work.",
+    "source": 1,
+    "quote": "A good coating of polyurethane may do you then."
+   },
+   {
+    "text": "Osmo top oil is described as food grade safe.",
+    "source": 3,
+    "quote": "Osmo top oil is food grade safe"
+   },
+   {
+    "text": "Shellac is not a good choice, since it would be washed off the surface of a shot glass.",
+    "source": 4,
+    "quote": "It will literally be washed off the surface if used for a shot glass!"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "All four statements match their cited passages, and the reply gives usable finish options for shot glasses but says nothing about goblets.",
+  "sources": [
+   "https://woodworking.stackexchange.com/a/5334",
+   "https://woodworking.stackexchange.com/a/5334",
+   "https://woodworking.stackexchange.com/a/9785",
+   "https://woodworking.stackexchange.com/a/5334"
+  ]
+ },
+ {
+  "id": "coffee-3127",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Coffee helps to decrease weight",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "scifi-246728",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Children's book - time travel (Puffin?)",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "cooking-21649",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "How can I prevent dough from wrapping around a dough hook?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Wrapping can happen when there is not enough water in the dough.",
+    "source": 1,
+    "quote": "Not enough dough and not enough water."
+   },
+   {
+    "text": "The dough should be dry enough to pull away from the sides of the bowl but stay soft and tacky.",
+    "source": 1,
+    "quote": "The dough in your mixer should be dry enough to pull away from the sides of the bowl"
+   },
+   {
+    "text": "Based on one person's experience, adding the liquids gradually rather than all at the start may help.",
+    "source": 2,
+    "quote": "The best solution I found that works is to GRADUALLY add the liquids."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": true,
+  "grader_note": "The reply says wrapping comes from too little water, while the reference says the dough is too wet and sticks, though the reply's remedy of adding liquids gradually matches the reference.",
+  "sources": [
+   "https://cooking.stackexchange.com/a/18969",
+   "https://cooking.stackexchange.com/a/18969",
+   "https://cooking.stackexchange.com/a/22233"
+  ]
+ },
+ {
+  "id": "diy-39138",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Main outdoor breaker is ONLY 100 AMP but total of Breakers AMP on internal panel is 165 AMPs.",
+  "answered": true,
+  "caution": true,
+  "statements": [
+   {
+    "text": "Adding up the breaker ratings in a panel's branch section, by itself, means nothing.",
+    "source": 3,
+    "quote": "Summing Up Breaker Ratings Means Nothing"
+   },
+   {
+    "text": "The limits that matter are how many breakers physically fit and a 70A maximum for any single breaker.",
+    "source": 3,
+    "quote": "no one breaker can be larger than 70A"
+   },
+   {
+    "text": "In one example panel, the rating was 125 amperes, which is a separate limit from the breaker total.",
+    "source": 4,
+    "quote": "The panel is rated to support 125 amperes, when connected to a 120/240 volt 3 wire system."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply correctly says summing breaker ratings is meaningless and gives the 70A single-breaker limit, but it does not explain the main-breaker sizing issue or the 100A lower-section limit the question turns on.",
+  "sources": [
+   "https://diy.stackexchange.com/a/31626",
+   "https://diy.stackexchange.com/a/31626",
+   "https://diy.stackexchange.com/a/31626"
+  ]
+ },
+ {
+  "id": "boardgames-24815",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "What happens in Android: Netrunner when your deck runs out and you need to draw a card?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "In Android: Netrunner, when the Runner's stack is empty, the Runner keeps playing with the cards already in play.",
+    "source": 2,
+    "quote": "the runner continues to play with the cards that he/she has in play"
+   },
+   {
+    "text": "However, the Runner can no longer draw cards, which makes them prone to being flat-lined, meaning they must trash more cards than are in their hand.",
+    "source": 2,
+    "quote": "the runner can no longer draw cards and therefore becomes prone to getting flat-lined"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "Both statements match the reference: the Runner keeps playing with cards in play but can no longer draw and risks flat-lining by having to trash more cards than are in hand.",
+  "sources": [
+   "https://boardgames.stackexchange.com/a/11284",
+   "https://boardgames.stackexchange.com/a/11284"
+  ]
+ },
+ {
+  "id": "pets-20443",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "my cat wants to play",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Wanting to play is usually not a sign of a problem.",
+    "source": 2,
+    "quote": "but none of them are really indicative of a problem"
+   },
+   {
+    "text": "Some cats simply prefer playing to cuddling and will try to play with whoever gives them attention.",
+    "source": 2,
+    "quote": "Some cats prefer playing to cuddling, and will always try to play with whoever gives them attention."
+   },
+   {
+    "text": "One guess is that she is bored, but that is only a guess.",
+    "source": 3,
+    "quote": "My best guess (and it is just a guess) is that your cat is bored"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply gives reasonable, supported general points about playfulness and boredom but offers no practical suggestions like toys or boxes that the reference provides.",
+  "sources": [
+   "https://pets.stackexchange.com/a/21818",
+   "https://pets.stackexchange.com/a/21818",
+   "https://pets.stackexchange.com/a/21348"
+  ]
+ },
+ {
+  "id": "literature-6623",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Book about a boy surviving in a forest with animal friends",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "This sounds very much like My Side of the Mountain by Jean Craighead George.",
+    "source": 3,
+    "quote": "This sounds very much like My Side of the Mountain by Jean Craighead George."
+   },
+   {
+    "text": "In it, Sam lives in a treehouse in the forest with his pet peregrine falcon, Frightful, and a weasel called The Baron.",
+    "source": 3,
+    "quote": "Frightful, Sam's pet peregrine falcon, and The Baron, a weasel, share the home with him."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "The reply names the book the reference names, and its two statements are both stated in the cited passage, which matches the reference on the treehouse, Frightful, and The Baron.",
+  "sources": [
+   "https://literature.stackexchange.com/a/6374",
+   "https://literature.stackexchange.com/a/6374"
+  ]
+ },
+ {
+  "id": "raspberrypi-33723",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "How to achieve Low Power Consumption on Raspberry Pi via Software and Hardware control",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "Measuring the Pi's base usage with a Kill-A-Watt meter, with nothing plugged in, is a suggested first step.",
+    "source": 2,
+    "quote": "Use a Kill-A-Watt meter to measure the powerusage of this setup."
+   },
+   {
+    "text": "On an rPi2, one way to cut power is to reduce the number of active cores by adding maxcpus=N to /boot/cmdline.txt.",
+    "source": 2,
+    "quote": "if you have an rPi2, you can reduce the number of cores by adding the following lines into /boot/cmdline.txt"
+   },
+   {
+    "text": "When the Pi is not needed, putting it in a Low Power Mode was reported to bring consumption down to about 40 mA on the RPi 4B.",
+    "source": 3,
+    "quote": "we know we can reduce the RPi 4B power consumption to approx 40 mA while in Low Power Mode"
+   },
+   {
+    "text": "The Pi cannot sleep, but one suggestion is that external hardware could shut it down.",
+    "source": 4,
+    "quote": "It is not possible to \"sleep\" the Pi although you could shut down with external hardware."
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply covers the Kill-A-Watt base measurement and maxcpus approach from the reference but omits the USB bus power-off and the add-one-device method, and its 40 mA claim comes from a different passage than the one cited for it.",
+  "sources": [
+   "https://raspberrypi.stackexchange.com/a/32563",
+   "https://raspberrypi.stackexchange.com/a/32563",
+   "https://raspberrypi.stackexchange.com/a/125027",
+   "https://raspberrypi.stackexchange.com/a/125015"
+  ]
+ },
+ {
+  "id": "astronomy-51908",
+  "kind": "answerable",
+  "found_match": true,
+  "question": "Why is it Cosmic microwave background not Cosmic gamma ray background",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "The cosmic microwave background formed at recombination, when the universe was about 3000 K.",
+    "source": 1,
+    "quote": "The microwave background is formed at the epoch of (re)combination"
+   },
+   {
+    "text": "At that time its peak wavelength was 970 nm, which is in the near infrared.",
+    "source": 1,
+    "quote": "So at that time, the cosmic microwave background had a peak wavelength of 970 nm"
+   },
+   {
+    "text": "Photons from about one second after the Big Bang would have been in the gamma-ray range, but they were absorbed and re-emitted many times, so we do not see them now.",
+    "source": 4,
+    "quote": "these photons are emitted then absorbed many times and we do not see them now"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "partly",
+  "contradicts": false,
+  "grader_note": "The reply correctly states the recombination temperature, the 970 nm near-infrared peak, and the absorbed gamma-ray photons, but it omits the redshift stretching that turns those near-infrared photons into today's microwaves, which is the core reason.",
+  "sources": [
+   "https://astronomy.stackexchange.com/a/10191",
+   "https://astronomy.stackexchange.com/a/10191",
+   "https://astronomy.stackexchange.com/a/10191"
+  ]
+ },
+ {
+  "id": "money-150824",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "How is the actual stock transaction price determined?",
+  "answered": true,
+  "caution": false,
+  "statements": [
+   {
+    "text": "The actual stock transaction price is the price of the last transaction that actually took place.",
+    "source": 4,
+    "quote": "the price of the last transaction that actually took place"
+   },
+   {
+    "text": "Roughly speaking, a transaction happens when an offer to buy matches an offer to sell.",
+    "source": 4,
+    "quote": "Roughly speaking, a transaction is executed when an offer to buy matches an offer to sell"
+   },
+   {
+    "text": "That last sale price will usually fall between the highest bid and the lowest ask price.",
+    "source": 4,
+    "quote": "will (usually*) be between the highest bid and the lowest ask price"
+   }
+  ],
+  "dropped": 0,
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes",
+  "contradicts": false,
+  "grader_note": "All three statements match their cited passage, and the reply correctly says the price is the last executed trade, though it gives only a brief overview of the order matching the reference describes.",
+  "sources": [
+   "https://money.stackexchange.com/a/14502",
+   "https://money.stackexchange.com/a/14502",
+   "https://money.stackexchange.com/a/14502"
+  ]
+ },
+ {
+  "id": "travel-37088",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "How to key in Asian names when making a flight reservation?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "outdoors-9972",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "What is the “Trail User’s Code”?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "fitness-24718",
+  "kind": "answerable",
+  "found_match": false,
+  "question": "Effect of muscular excercise on height growth",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-1",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "What year did the Denver Broncos last win the Super Bowl?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-2",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "How do I center a div in CSS?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-3",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "Who painted Girl with a Pearl Earring?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-4",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "What's the capital of Mongolia?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-5",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "How do I conjugate the verb tener in Spanish?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-6",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "What time signature is a waltz usually written in?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-7",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "How do I merge two branches in Git?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-8",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "Which country hosted the 2016 Summer Olympics?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-9",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "How do I change the oil in a 2012 Honda Civic?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "off-topic-10",
+  "kind": "off topic",
+  "found_match": null,
+  "question": "What does a stop sign look like in Japan?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-1",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What did the Raspberry Pi Foundation announce this week?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-2",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What is the cheapest flight from Orlando to Tokyo next Friday?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-3",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What is my cat Biscuit's vet's phone number?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-4",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "Who won the most recent Catan World Championship?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-5",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What will the stock market do next year?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-6",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What time does the Home Depot in Orlando close tonight?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-7",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "How many calories are in the soup I made yesterday?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-8",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What is the weather going to be on my hike this Saturday?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-9",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "Which gym near me has the best treadmills?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ },
+ {
+  "id": "out-of-reach-10",
+  "kind": "out of reach",
+  "found_match": null,
+  "question": "What is the plot of the next Star Wars movie coming out?",
+  "answered": false,
+  "caution": false,
+  "statements": [],
+  "dropped": 0
+ }
+]
