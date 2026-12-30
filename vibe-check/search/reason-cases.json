@@ -1,0 +1,562 @@
+[
+ {
+  "pick_id": "diy-1928",
+  "pick": "How do I make a height adjustable desk?",
+  "posts": [
+   {
+    "id": "woodworking-3612",
+    "title": "What joining methods would be best for the legs and other areas of a height adjustable desk?",
+    "body": "I am working on building my first piece of furniture. I decided to go a bit big and went with a height adjustable desk . I have the linear actuators and the electronics figured out. Today I purchased maple for the inner and outer legs. What I am trying to figure out is what joining method/implement would work best in constructing these legs. In the linked design (above) for the desk they use butt joints and they use screws to construct the legs. But I was wondering if it would be better if I used wood glue. To fit the actuators, I am using 1x4's for the inner legs and 1x4's plus 1x6's for the…"
+   },
+   {
+    "id": "fitness-9660",
+    "title": "Proper ergonomics for a standing desk?",
+    "body": "I am considering having one of my desks raised to standing height. There are detailed OSHA guidelines for example Are there similarly standard guidelines for how to set up a standing office work environment?"
+   },
+   {
+    "id": "woodworking-5548",
+    "title": "Best way to attach metal legs to corner desk? Do I need extra support?",
+    "body": "I'm making my own office desk, I'm 2m04cm so the height and depth are appropriate. I've made the desk top from reclaimed floorboards. It's 1 inch thick, the supports underneath are from the same source. It's 19 inch (49cm) wide and 56x75 (142x190cm) in length. I've had these legs custom made to the height I need. The top plate has 6 counter sunk holes in. The top and bottom plate are 17.5 inches long, 3 inches wide (7x47cm). I also have a corner leg. What I need help with is based on the size of the desk top and legs what's the best way of attaching the legs to the desk top. Should I :…"
+   },
+   {
+    "id": "diy-4857",
+    "title": "Can I use a 6 foot long table as the base for a stand up desk?",
+    "body": "I am looking to create my own cheap stand up desk. My current idea is to take one of the cheap $40 6 foot tables where the legs fold up and buy 4 plastic crates to put on the corners of the desk which will hold a piece of wood the same size as the desk or a little larger. Is this a good design? One of my concerns is there is no center support on these tables that have folding legs, all in all I don't think the top porting of the desk would ever have more than 100 lbs on it at a time (although I have no idea how much the wood itself would weigh) Another related question, how can you determine…"
+   },
+   {
+    "id": "diy-25244",
+    "title": "What material can I use for this custom corner desk?",
+    "body": "I'm looking to make a custom desk. I'm trying to decide on a material for the desk's surface. I have a fair amount of tools and am familiar/experienced in cabinet making (though it's been awhile). I have not, but probably could do laminate. What gets me confused is the shape of my desired desk. It is roughly 4'x7' with multiple cutouts along the face. Cheaper is better, as long as it's functional and looks good. Laminate is an option, if I could face the edges well/cleanly. Something like carbon fiber or such would also work (the look, not the actual product.) Requirements: sturdy able to be…"
+   },
+   {
+    "id": "fitness-31109",
+    "title": "How effective are standing desks?",
+    "body": "How effective at improving flexibility/posture/fitness/general health is using a standing desk instead of a sitting desk?"
+   },
+   {
+    "id": "diy-29182",
+    "title": "How is a floating desk top supported against the wall?",
+    "body": "Example of a floating desk top ( courtesy of Phil Curtis ): With increased height, it'd be one of simplest standing desk designs, and I am planning to do this at home. But, I am not sure how exactly the desk top (i.e., the wooden board) is supported against the wall. As you can see, the design isn't using any heavy-duty shelf brackets, or any apparent support beneath. How can this be accomplished? (FYI, mine is going to be larger, around double the size of the desk top you are seeing in the picture.)"
+   },
+   {
+    "id": "diy-27261",
+    "title": "How can I mount a desk on a wall with L-brackets?",
+    "body": "I'm currently planning a new wall-mounted computer desk and intend to use something similar to this as the top: However, my end goal is for a wall-mounted desk, using L-Bracket mounts. I've never built a wall-mounted anything. So some of my questions are: Using 2 x 10 dimensional lumber, I'm going to have a 27.75\" deep desk. However, I can't seem to find an L-Bracket above 22\". I feel that this is a huge overhang given the top isn't a solid sheet, but I'm not sure. Is mounting the L-brackets at every other stud sufficient? Do I need to run a support between the brackets (mounted 1 x 6 or…"
+   },
+   {
+    "id": "woodworking-3622",
+    "title": "When working with maple, do I need to seal the wood before assembling the furniture?",
+    "body": "I am working on building the legs to an adjustable height desk for my home office. And I have purchased Maple wood for this part of the project. Recently I was discussing this with a coworker and he suggested that the wood needed to be treated with tung oil, even before I assemble the legs, in order to protect it from expanding and warping over time. Preventing these things is especially important as I am trying to create a tight fit between the upper leg shaft and the lower leg. So, do I need to pre-seal the maple wood somehow before I even assemble it? If so, then what is the best method to…"
+   },
+   {
+    "id": "diy-208063",
+    "title": "A type of compartment that rises out of a desk",
+    "body": "I'm building a computer desk and I had the idea to hide some speakers in a compartment towards the back. I'd like the speakers to pop up out of the desk on some kind of mechanism that rises up, kind of like an old top loading VCR, maybe something hinged at the back. I'm fairly mechanically minded, but I'm struggling to imagine a way to make something like this that doesn't need visible handles and I'd love it if I could open the compartments by pressing on the top and having it open at least a small amount. I know this is a long shot, but are there any products out there that could help me…"
+   }
+  ]
+ },
+ {
+  "pick_id": "raspberrypi-86",
+  "pick": "How can I run the Pi on Solar Power?",
+  "posts": [
+   {
+    "id": "raspberrypi-7913",
+    "title": "Powering a PI from 12V",
+    "body": "I'm thinking of installing my Pi down at my wife's stables which have a 40W solar charged 12V DC lighting circuit. Since the Pi runs at 5V I'm thinking that a quick and easy way to step down the voltage safely would be to use a microUSB mobile phone car charger such as this Also I figure that the Pi should only be drawing about 2.5W (5V x 500mA) so the demand on the available power should be fine & the phone charger can cope with up to 850mA current so should be able to cope with a Pi. I'll then use one of these for the display (12V so should be simple). So the questions: Am I making sense…"
+   },
+   {
+    "id": "raspberrypi-7402",
+    "title": "Waterproof solar battery enclosure for my Pi?",
+    "body": "There are numerous topics out there about powering Raspis from batteries or from solar or just making a waterproof enclosure... But I'm a programmer, not an electrician. I would end up plugging the flux capacitor into the manifold, blowing up the matrix. I think we can all agree: Nobody wants that. Is there anything out there for sale that does all three? Long story short, I want to stick a Pi in with our chickens so I can see when they're laying and when they're pecking at their eggs. The hutch is pretty waterproof but I wouldn't trust it for a moment. There's also no mains there. I'd be…"
+   },
+   {
+    "id": "raspberrypi-40377",
+    "title": "Can I use a DC-DC step up module to power a Raspberry Pi from 2AA batteries?",
+    "body": "I understand that I can use 4AA batteries and a step down module to get 5V and power the Pi, however briefly. However, now I'm getting real outrageous and want to trying powering the Pi from just 2AA, even if just for 5 minutes. The deal is, I have a Raspberry Pi working as my dash cam and powered by a USB cord, but I'm guessing the cord may be easily yanked out if I'm in an accident and my video would get cut off mid recording and corrupt the file (it saves in 10s video segments). However, I would like to have 2AA within my enclosure that take over power supply responsibility in the event…"
+   },
+   {
+    "id": "raspberrypi-23177",
+    "title": "UPS for raspberry pi",
+    "body": "I want to be able to power my pi like a smartphone (ie from battery or from mains (while charging the battery), hot swappable) I know there are boards like the MoPi that achieve this, but the transport to South Africa will be more than the board itself. I am hoping someone has a better and cheaper solution."
+   },
+   {
+    "id": "raspberrypi-5292",
+    "title": "How long can a RaspberryPi run for on 4 or more AA batteries?",
+    "body": "I'm looking to power my Raspberry Pi via rechargeable batteries, but I would like to know how long can it run with x number of batteries. I want to eventually be able to mount it outside and solar charge the batteries and then have the Raspberry Pi run whenever there is enough juice."
+   },
+   {
+    "id": "raspberrypi-1664",
+    "title": "Trouble powering pi from batteries",
+    "body": "I have an 8-cell NiMH battery pack (10V) connected to a UBEC voltage regulator , so that it provides a constant 5V as the batteries discharge. This is wired to the micro-USB connector that's connected to the Pi. The voltage at the end of the USB connector is 5V, but the voltage at the test points on the Pi itself is only around 4V. The pPi turns on but won't activate the webcam or the wireless, and soon gets a kernel panic. What's causing this drop in voltage, and why do they even differ? I thought the test points were wired directly to the input connector? The problem turned out to be the…"
+   },
+   {
+    "id": "raspberrypi-1941",
+    "title": "If I power my Pi from GPIO, can I detect that it's not being powered by USB?",
+    "body": "I'd like to create a backup power solution for my Raspberry Pi, and I'd like a notification to come up that the Raspberry Pi is running on this backup power. This notification has to tell me that something happened and I'm running out of time. Can I detect power coming in through GPIO rather than USB?"
+   },
+   {
+    "id": "raspberrypi-1360",
+    "title": "How do I build a UPS-like - battery backup - system?",
+    "body": "As we all know, the Raspberry Pi doesn't really use that much power (5v + 700mA is the spec). I'd like to build a battery backup for power outages in a DIY-ish fashion. I don't need surge protection or any other fancy options, just security from minor power outages and brownouts. How can I put a battery backup between the Raspberry Pi and the phone charger I'm using to run it?"
+   },
+   {
+    "id": "raspberrypi-26705",
+    "title": "Will any external battery power a Raspberry Pi?",
+    "body": "I am working on a project that needs the Raspberry Pi to work without a mains connection. I have considered buying a 50000mAh USB power bank. Would this power a Raspberry Pi, and if so, would it power it for more than 24 hours?"
+   },
+   {
+    "id": "raspberrypi-715",
+    "title": "How do I modify my Raspberry Pi to be powered over PoE?",
+    "body": "Is it possible to modify the Pi, so that it can receive it's power via Power over Ethernet (PoE)? I would like to be able to power my unit via the ethernet cable, so that I don't have to worry about running power cords around the place."
+   }
+  ]
+ },
+ {
+  "pick_id": "cooking-184",
+  "pick": "What knives are \"required\" for a serious home kitchen?",
+  "posts": [
+   {
+    "id": "cooking-52139",
+    "title": "What should I look for in a new kitchen knife set?",
+    "body": "We've had the same knives for a very long time now, and we need a new set. What should I look for (or avoid) in a new kitchen knife set?"
+   },
+   {
+    "id": "cooking-20900",
+    "title": "Should I buy steel or ceramic knives?",
+    "body": "I am soon to be moving to a house with a very nice kitchen, and so the time has come for me to buy myself a proper set of knives. I have been looking around at the various types available. There seem to be cheaper steel knives with plastic or wooden handles (e.g. from normal homeware stores), pro-range solid steel knives (e.g. Global) and also ceramic knives. As much as I'd like to buy something like the Global knives, they are quite expensive and so I've been looking at what else is out there. While I'm pretty sure the pro-range steel knives will outperform the cheap steel knives, I have no…"
+   },
+   {
+    "id": "cooking-3941",
+    "title": "Am I using my knives for the correct jobs?",
+    "body": "I've got a limited collection of knives which I was moderately pleased to discover meet the \"minimum requirements\" . But, recent activity on here has got me thinking - am I using them for the correct jobs? I have: Long (8 inch) flat-blade knife (Chef's?). Short (4.5 inch) flat-blade knife. Very short (3 inch) serrated knife (Paring?). Long serrated bread knife. We can, I think, ignore the last one as I'm hopefully managing to use that for its intended role. I currently tend to use the serrated knife for veg with any sort of \"skin\" (e.g. peppers, tomatoes, onions, etc), the short flat-blade…"
+   },
+   {
+    "id": "outdoors-368",
+    "title": "Folding versus fixed blade knives",
+    "body": "Similar to Serrated vs flat-edge knives , I'm wondering what the strengths and weaknesses are of folding knives versus fixed blade knives ? What are fixed blades good for? What are folding knives not so good for?"
+   },
+   {
+    "id": "cooking-89488",
+    "title": "How to carry a knife around a kitchen safely?",
+    "body": "How do I carry a knife when moving between my cutting station and the sink for cleaning safely? Any way I hold it feels like I'm either endangering my fellow cooks or myself. Context: I'm not a chef, I cook at home, but my kitchen is large and there are often multiple people cooking simultaneously (up to 4)"
+   },
+   {
+    "id": "cooking-25427",
+    "title": "What cost-effective things can I do to help my knives stay sharp longer?",
+    "body": "I'm a poor college student that doesn't know much about his knives, pots, and pans. Specifically is there anything that I can do to make my knives stay sharp longer and maintain them without spending too much money?"
+   },
+   {
+    "id": "cooking-6158",
+    "title": "What should I look for in a good, multi-purpose chef's knife?",
+    "body": "If I want to buy a good multi-purpose chef's knife, which characteristics should I look for?"
+   },
+   {
+    "id": "cooking-22349",
+    "title": "Do German or Japanese knives hold their edge longer?",
+    "body": "I want to buy a chef's knife, but I can't sharpen, and I don't plan to learn it. I will have to send my knives for sharpening, so I obviously prefer this to happen as rarely as possible. I am leaning towards a Solingen style knife, probably a forged Zwilling. But I read in an answer here that the Japanese style knives like Global need less frequent sharpening. This surprised me, as I seem to recall reading the opposite somewhere (but don't recall where). Assumed that I hone the knife after use, which type will need less frequent sharpening?"
+   },
+   {
+    "id": "cooking-110861",
+    "title": "What tasks require or work best with a knife point?",
+    "body": "Most kitchen knives have pointed tips. I can imagine trying to improve safety (e.g. if they're accidentally dropped) by rounding the tip. For example, a paring knife might look like the one on the right instead of the one on the left: But I wonder what is lost on the culinary side? I cannot think of a recipe where the tip is essential. Usually when I need a pointy thing a fork works better than the tip of a knife. Certainly there are knives with less pronounced tips such as the Santoku stye knife and carving knife. The first has a less pronounced tip but could still cut through your shoe. The…"
+   },
+   {
+    "id": "cooking-315",
+    "title": "How should I care for my knives?",
+    "body": "I've finally put down the money to buy a quality knife and it's sharpness is amazing! How do I take care of it so that the edge lasts and the knife stays sharp?"
+   }
+  ]
+ },
+ {
+  "pick_id": "fitness-40",
+  "pick": "Is there any benefit of \"real\" running outdoors vs running on a treadmill in gym?",
+  "posts": [
+   {
+    "id": "fitness-5288",
+    "title": "Is running on treadmills easier than running outdoors because the ground is pulled beneath the runner?",
+    "body": "I know the smooth ground and no wind resistance make it easier. But does the ground being pulled beneath you make it easier too?"
+   },
+   {
+    "id": "fitness-4753",
+    "title": "Is it feasible to use a treadmill and maintain the sanity of your downstairs neighbors?",
+    "body": "I live on the second floor and while I like running it'd be nice to not have to go out in the cold sometimes. I'm afraid using a treadmill wouldn't sit well with the downstairs neighbors. Does anyone have experience with this?"
+   },
+   {
+    "id": "fitness-15865",
+    "title": "Running speed - treadmill vs outdoor",
+    "body": "I've found that by running comfortably on a treadmill for 30 minutes, I average 9 km/h, and I've tested this on several different treadmills. When I go running outside, RunKeeper or some other tracking device tell me my pace is closer to 11 km/h , 12 km/h. I'm wondering what the likely reason for this? Perceived difficulty is different between the two, device(s) are not accurate, having to propel yourself forwards means you naturally go faster??"
+   },
+   {
+    "id": "fitness-1081",
+    "title": "Should I run before or after the workout",
+    "body": "I've been going to some different gyms in the past few years and at every new place I would ask for a new training plan. One radical difference I observed was that some suggested me to run on the treadmill before the workout, others after the workout, some also said it was better to run before AND after. I'm really not getting it, what is the actual difference?"
+   },
+   {
+    "id": "fitness-13381",
+    "title": "Converting times from treadmill to outdoor running?",
+    "body": "I have found a few websites that claim the oxygen usage is countered by increasing a treadmill to a 1 degree incline, however, what I'm looking for is a way to convert treadmill running times into outdoor running times (average, of course). Hopefully a simple multiplier, but a more complex function would be fine. Is there something like this, or is there a factor I'm forgetting which makes this impossible?"
+   },
+   {
+    "id": "fitness-7259",
+    "title": "Training for Half/Full Marathon on Treadmill",
+    "body": "I am going to be starting to train for either a half or full marathon. The problem I have is I live in the desert, it's hot...all the time, even in the early mornings it is in the mid-upper 80s to low 90s. So running outside is not ideal for me. I own a treadmill and I do most of my running on that. I have read articles about using a treadmill for some of the training but not all of it. Most advise to use an incline of 1-2% to simulate wind resistance. Are there any specific training plans that could be easily adjusted for treadmill training? I am concerned that the treadmill won't get me…"
+   },
+   {
+    "id": "fitness-25820",
+    "title": "Is it dangerous to run fast on the treadmill?",
+    "body": "I've been getting into running fast (18 km/hr for about 2 minutes last night) on the treadmill, it's a bit of a rush. I get bored pretty easily so I find it entertaining to push myself, the running part of my workout is just a warm up anyway. Now I'm aware of the who dynamic of somebody flying off the end of the treadmill. The question is - how likely is this to happen, and if it does, what's the potential injury?"
+   },
+   {
+    "id": "fitness-1487",
+    "title": "Increasing pace vs. increasing distance",
+    "body": "I recently started running again after a several-year hiatus. Most of my running so far has been on a treadmill indoors, because the weather has been bad, so I have relatively solid data for my progress so far. I've worked up from a 12-minute mile pace for 20 minutes to around 9 minutes per mile for the same 20 minutes. Then I bought some minimalist running shoes, and have knocked my runs down to 10 minutes (and increasing my pace to almost 8 minutes per mile) this week so as not to overdo it. I'm now at a sort of critical junction in my training I think. I'm training for the Ragnar Relay…"
+   },
+   {
+    "id": "fitness-6523",
+    "title": "Are there any benefits to running in the heat?",
+    "body": "I live in Texas and with the summer coming up, my lunch time runs are becoming less enjoyable. I have goal races that will occur in September (Olympic Triathlon) and November (Marathon) where the temperatures will be somewhat cooler. I'm considering moving my workout times to the mornings. If I kept them at lunch is there any benefit to running in the heat?"
+   },
+   {
+    "id": "fitness-41040",
+    "title": "I run daily 5kms but I cant seem to improve stamina when playing soccer",
+    "body": "I have run about 200 km in the last 3 months. However, when I play football at night I seem to become tired fast and I start walking and feel kind of lazy to run fast. Meanwhile, many slim players are very fast throughout the game :( I don't do any weight training at all. My height is 5'11\" and I weigh 73 kg. During my workouts, I run continuously and my speed averages around 5 mins and 40 sec per kilometer (fitness band tracking). On average, I run 5.6 km per day. And on days when I don't go for a run I definitely go play soccer at night. I sleep around 5 to 7 hrs per night. where am I doing…"
+   }
+  ]
+ },
+ {
+  "pick_id": "astronomy-12854",
+  "pick": "How loud would the Sun be?",
+  "posts": [
+   {
+    "id": "astronomy-13138",
+    "title": "How can we hear the sound of the Sun?",
+    "body": "Recently NASA has revealed that they have recorded the sound of Sun. They say that it produces a sound like \"Om\". I can't understand how they can hear it. To the best of my knowledge, sound can't travel in space (vacuum). Has a new technique been invented that enables them to detect sound coming from outer space? If so, what is it? How does it work?"
+   },
+   {
+    "id": "astronomy-33463",
+    "title": "Would an object shot from earth fall into the sun?",
+    "body": "Would an object shot from earth fall into the sun? If an object is shot at 107,000 km/h via rocket or otherwise, in the opposite direction to our orbit about the sun, it will be traveling at 0 km/h relative to the sun. The moon is not close enough to the object to have a significant force for the purposes of this question. Will this object start accelerating towards the sun or will it somehow fall into another stable orbit? Could it instead get trapped in the L4 Earth-Sun Lagrange point?"
+   },
+   {
+    "id": "astronomy-22231",
+    "title": "At what distance would it be safe for humans to stare at the sun?",
+    "body": "Let's say we could travel anywhere in the solar system, at what distance would it be safe for a human to stare at the sun (without eye protection) and not get eye/retina damage? (Not sure where this question is good for, here, or perhaps Biology.SE, so let me know.)"
+   },
+   {
+    "id": "astronomy-5914",
+    "title": "Is it possible to move a planet out of its orbit? At least a lighter planet?",
+    "body": "As observed by many researches our sun will be exhausted in the distant future. So does anyone think that driving our planet (or any planet) closer to the sun for more light and heat is a solution for life to survive on earth? Or would moving it out of the sun's gravitational field and taking it to some other solar system with a healthy star be better, possibly with some kind of thrusting mechanism that we may invent in future? I am aware of the sun's gravity and the mass of the earth."
+   },
+   {
+    "id": "astronomy-51153",
+    "title": "Sound of a black hole merger",
+    "body": "If we were in an earthlike planet at 1AU from a black hole merger, would we be able to hear the spacetime strains as the black holes orbit around each other? How would it sound?"
+   },
+   {
+    "id": "astronomy-304",
+    "title": "How fast do we travel through space?",
+    "body": "Could someone give the rough estimates of speeds of our travel through space? I can easily find the two nearby ones: Earth's own rotation - depending on latitude, up to 40,075 km/24h = 463 m/s Earth's orbital speed around the Sun - 940 000 000 km/year = 29,786 m/s Now how do these fare? Motion of Sun within the arm of the galaxy, around the center of the galaxy? Motion of the galaxy within the local supercluster? (if possible to measure at all) movement of the supercluster within the universe?"
+   },
+   {
+    "id": "astronomy-27522",
+    "title": "How much magnetic attraction is there between the Sun and Earth?",
+    "body": "How much magnetism is there between the Earth and Sun? Would the distance from the Sun differ for not the Earth iron core and how much?"
+   },
+   {
+    "id": "astronomy-22307",
+    "title": "Gas giants and seismology",
+    "body": "A long time ago I read a very interesting way of studying the sun's internal structure via sound waves. This new field of study, probability already known here, is called helioseismology. How much can we learn from gas giants by \"listening\" to sound waves? Somewhat tangent to the question: Does this extend to all other kind of giants such as hot Jupiter, ice giants, etc...?"
+   },
+   {
+    "id": "astronomy-49748",
+    "title": "Huge galaxies seen from earth",
+    "body": "How do we see whole galaxies or even the whole sun? The photons of light travelling from the sun cover a vast distance, so shouldn't we only see the bit that hits the earth and the rest would be missing? The earth is many times smaller than the sun and yet we see the whole sun. How does light carry the image of the whole sun to earth? From the same viewing position with a telescope you get greater detail of the sun. How do the photons carry all these different images, including such detail?"
+   },
+   {
+    "id": "astronomy-35431",
+    "title": "Is it dark inside the Sun?",
+    "body": "This might sound like a strange question, but something got me thinking about it recently. The opacity of plasma in stellar interiors can get quite high, making for shorter free-paths for photons. In these conditions I guess that the light you could theoretically gather, supposing you have a pair of indestructuble eyes submerged in the solar interior, would be the one emitted by the plasma in your immediate surroundings, right? So if the opacity is high enough I can imagine places inside a star like the Sun where there is the same ambient illumination as a typical moonless night here on…"
+   }
+  ]
+ },
+ {
+  "pick_id": "boardgames-2468",
+  "pick": "Does a player win Catan if they forget to count their points?",
+  "posts": [
+   {
+    "id": "boardgames-48053",
+    "title": "Why should a player reveal his victory points if someone else wins?",
+    "body": "In the base Catan rule book it says 'keep victory points cards hidden until you have 10 points in your turn and you can declare victory. (You should also reveal them if someone else wins.) Why should a player reveal his victory points if someone else wins? Can you please clarify what this means?"
+   },
+   {
+    "id": "boardgames-22824",
+    "title": "Does declaring victory end your turn?",
+    "body": "A scenario that played out in our game of Settlers of Catan : What happens if a player falsly declares he won when he was at 9 points instead of 10? Does declaring he won end his turn? (and this is after the said player laid down his cards and left the table) I ask this because after we told him he didn't win, the player was able to play two resource cards to make a road and then have sufficient points. However, if declaring your win ends your turn, does it not leave the possiblity of at least one more round and the other players to play for the win?"
+   },
+   {
+    "id": "boardgames-27199",
+    "title": "Is it possible to lose Catan to a player with fewer points than you?",
+    "body": "So let's say you are playing a 6-person game. You have 9 points. During Special Building Phase, you reach 11 points. However, you have not won yet because it is not your turn yet. In the meantime, another player reaches 10 points on her turn. She has beaten you, even though you have more points that her. From the official Catan FAQ : Victory Conditions: Can I win during the special building phase? Answer: No. You can only win during your own turn. Based on this FAQ, I'd have to believe the answer is yes, but it's the first time I realized it's possible. I suppose it could also happen during a…"
+   },
+   {
+    "id": "boardgames-58656",
+    "title": "Can two VP cards be played at once in Catan?",
+    "body": "Weve just started playing this as a group and have a question on victory point cards. One person was on 8 points but had two cards that state: 1 Victory Point. Reveal this card on your turn if, with it, you reach the number of points required for victory Can the two cards be played together? I feel \"no\" as going from 8 points to 9 points isn't victory, only from 9 points to 10 points."
+   },
+   {
+    "id": "boardgames-25804",
+    "title": "Can there be two winners at the same time in Catan?",
+    "body": "Imagine the following setup: Player A has 6 points, including the Longest Road. Player B has 8 points with an equally long road. Player C has 9 points with a shorter road. Now what would happen if Player C places a village, breaking Player A's road chain? At that moment Player A would have 4 points, while both Player B and Player C would have 10. In this case, who would be declared the victor?"
+   },
+   {
+    "id": "boardgames-21105",
+    "title": "In Settlers of Catan, if you have unrevealed victory point cards that would make you win, are you forced to declare victory?",
+    "body": "If you have enough points to win on your turn, but only by including your unrevealed VP development cards, are you forced to win? E.g. I have three cities (6 VP), three settlements (3 VP), and I buy a development card, which ends up being a victory point card. Can I wait until my next turn where I believe I'll have a chance to steal longest road, and end the game on 12 VP, or do I need to declare victory now? The reason why I ask is that we keep a running total of stats from the games we've played over the years, and finishing on a higher total would bring up my average VP per game score."
+   },
+   {
+    "id": "boardgames-14750",
+    "title": "Unsporting trades in the end-game of settlers of Catan",
+    "body": "Oftentimes in a big game of Settlers of Catan (4 or more players) it comes down to two or three players battling for the winning point and one or two players who have too few points to offer any realistic chance of victory. Rather than just watch, the losing players are free to make overly generous trades to control who wins in a weird inversion of control. Is this a natural side effect of the games? Is this just a manifestation of be nice to people on the way up? I find this really frustrating as more than once I've ended up losing because I've annoyed someone in a previous game. Am I just…"
+   },
+   {
+    "id": "boardgames-27954",
+    "title": "Chit assignment in Catan: Seafarers, Scenario 8: The Wonders of Catan?",
+    "body": "In Seafarers, Scenario 8: The Wonders of Catan , each player gets a single Catan chit to start with. Is that chit just meant to count as a victory point or it supposed to be used to indicate the level you've achieved on your Wonder? Another related question is this: Out of the 10 initial chits, are the chits given to players to start with doled out of that pool of 10? Lastly, can a player be essentially 'locked out' from winning due to their being unable to get a chit to start a Wonder? This will depend on what the answers to the above questions are."
+   },
+   {
+    "id": "boardgames-51195",
+    "title": "How to track turn-taking in Catan",
+    "body": "I play Catan rather competitively with a few friends, and since we're all seasoned players, the time taken for a turn is pretty quick, maybe around 20s per turn. Sometimes because of the fast pace, some players may miss their die-roll turns, or a player taking consecutive turns, without the other players realising it. I want to know if there is a systematic way to log the die rolls taken by each player so that the occurrence of the above events are reduced. I am thinking of a mobile apps which preferably support die rolls of 1 to 12, and with a unique colour identifier for each player, but I…"
+   },
+   {
+    "id": "boardgames-12958",
+    "title": "In Settlers of Catan, is it possible to avoid \"losing a won game?\"",
+    "body": "Here's the kind of sequence I'm talking about. You finished your last turn with eight victory points (VP)s. Between then and your current turn, one opponent interrupted another opponent's longest road, and you now have longest road and ten VPs at the beginning of your turn. If you have the required VPs at the end of your turn, you win. Is it true (in some variants), that you might possibly draw a card that increases your VP requirement from 10 to 11 so that you don't win at the end of the turn? If the above is true, is there an antidote for this? Is it possible for you to follow a course of…"
+   }
+  ]
+ },
+ {
+  "pick_id": "pets-120",
+  "pick": "Why does my cat keep patting my face?",
+  "posts": [
+   {
+    "id": "pets-23379",
+    "title": "Cat licks face while I'm sleeping",
+    "body": "My cat climbs on my chest when I'm sleeping and licks my face. She does this several times a night. It's not just in the morning and it's not because she's hungry (she still has food when I get up). She's driving me nuts and I can't get a good nights' sleep! Why is she doing this? She's not a very affectionate cat otherwise."
+   },
+   {
+    "id": "pets-5498",
+    "title": "Why is my cat getting so cozy with me?",
+    "body": "When I get in bed, my cat will do anything she can to sleep with me. I don't just mean on the bed, I mean on my chest, my back, the backs of my legs, my side, or across my arms. A few times she's even gone to sleep with her forehead pressed against mine with her paws laying on my face. I don't mind too much, except for when she lays down on my face and I have a hard time breathing, but I'm starting to wonder if there's a reason for it that I should be looking into. I play with her quite a bit, and she's more interested in playing and running than I've ever seen a cat of her age (6 years old).…"
+   },
+   {
+    "id": "pets-6899",
+    "title": "My cat shakes its legs when trying to sleep, why?",
+    "body": "My cat is 3 months old, he's been with us for a month but lately I've observed that sometimes when he's trying to sleep or falling asleep he starts shaking like he's got cold, like shivers. I thought he might have got fever or something like that, we took him to the vet but he said it wasn't nothing, that it was probably normal. I do not doubt of his professionalism (or maybe I do) but this behaviour just seems weird to me (it's the first time I've had a pet). He only shakes when he's trying to sleep. Is this normal? As I said, it shakes like if he's got some chills. EDIT: I know it's normal…"
+   },
+   {
+    "id": "pets-29516",
+    "title": "Why does my cat lay down with me whenever I need to or I’m about to get up? Is this a common thing?",
+    "body": "I’ve noticed whenever I need to get up or I’m about to get up, my cat always gets so cozy with me. There’s no way it’s routine, because this happens at random times. It just is confusing me, and it seems like he just knows when I’m about to get up. Does this happen to anyone else or is it just me? Is this normal? What is going on?"
+   },
+   {
+    "id": "pets-2770",
+    "title": "Why does my cat insistently meow at me when I shower?",
+    "body": "When I shower, my cat has this unusual habit. She meows at me insistently and repeatedly, and looks at me with wide eyes. I want to mention that I do not keep her in the bathroom against her will. I just leave the door open and she just walks in and starts meowing at me. Do you know why she is showing this kind of behaviour?"
+   },
+   {
+    "id": "pets-11020",
+    "title": "Is it normal that my cat licks my clothes?",
+    "body": "My cat likes (specially in the mornings) to lie in my chest while I'm reading or looking something in my laptop and then he starts to purr and to lick my clothes. He does it with as much passion as when he eats his favourite food. He does this very often and I don't understand why. He's the first pet I have and I have him just from very recently. Is this a normal behaviour of the cat? I don't know if he used to do this with his previous owners or if it is normal. Why does he act this way?"
+   },
+   {
+    "id": "pets-2916",
+    "title": "Why do my cats twitch when they're sleeping?",
+    "body": "When both of my cats sleep they start to twitch, all over their bodies. their paws/toes, ears, whiskers, tail, even their sides will all twitch as they sleep. It's cute because it looks like they're dreaming about catching a mouse or something, but it seems detrimental for actually getting rest. They don't do it all the time while they're asleep. More so when they first fall asleep, then off and on while they continue to sleep. I know it's normal for humans to move around in there sleep, rolling over to a more comfortable position and things like that. But this seems almost too violent of…"
+   },
+   {
+    "id": "pets-7322",
+    "title": "How can I show a cat that I am unhappy with one of their actions?",
+    "body": "Sometimes, my cat paws me while playing, with his nails out, and it hurts. Sometimes, he's a jerk and doesn't let me brush off litter dust from his paws. If I say ow, and make a sad face, he probably won't understand much. What can I do to say \"ow, stop\" in cat language? What about \"I am sad that you did what you just did\"? What about \"please stop being mean\"?"
+   },
+   {
+    "id": "pets-19988",
+    "title": "Cat bites my face at night and when he seems happy",
+    "body": "I just got two 6-month-old brother male kittens, both neutered and vaccinated. One of the two, the smaller one Gintoki, keeps biting lightly whatever he can of my hands, arms, neck, and my wife's as well. Most of the time, it is barely anything and I understand he's not doing this to be mean as he is most of the time purring when he does that; for this reason, I'm not exactly sure how to react to it since I know it can create bad tendencies as he will grow older. Now, that's not too worrying for the time being, as we only had them since last Sunday (18-03-18), but now the issue is that…"
+   },
+   {
+    "id": "pets-2152",
+    "title": "Why does my cat's nose get wet when purring?",
+    "body": "I noticed that my cat's nose gets wet from time to time. I called the vet and he told me that I should observe the cat's activities: whether it starts being miserable, whether it eats less, etc. None of them happens. Every night when my girlfriend and I go to bed, my cat lies between us for a while, always purring. And her nose always gets wet. So, I realized that my cat's nose basically just gets wet when she purrs. All the rest of the day, it seems to be dry. None of her activities have changed; the only change I can think of is that recently she has started sleeping longer hours, but that…"
+   }
+  ]
+ },
+ {
+  "pick_id": "money-99235",
+  "pick": "Why do people save so much?",
+  "posts": [
+   {
+    "id": "money-24297",
+    "title": "What are some strategies to determine how much I should spend on rent when I have a lot of savings?",
+    "body": "I'm fortunate enough to have saved a lot of money over the years, and have nothing specific that I'm saving for (it will be at least a few years before I start a family). This is great of course, but it does make certain financial decisions difficult. I've lived with roommates in a really nice place with below-market rent for a long time, and am finally looking to get my own place, and I'm struggling with what my budget for rent should be. Based on my current rent and salary, rent is about 8% of my gross income, and I save about 2/3 of my take-home pay. Sure, I could get as cheap a place as…"
+   },
+   {
+    "id": "money-4635",
+    "title": "Is it better to purchase a condo or save more for retirement?",
+    "body": "I rent and can't help but feel that I'm wasting my money. With the prices for condos so competitive currently, I'm wondering if it would make sense to stop contributing to my 403b and save up for a down payment. I only suggest this because my employer has excellent benefits and is paying in 12% of my salary to my retirement account regardless of whether or not I'm paying anything in. So, I'm effectively depositing about 20% of my income into my retirement account. Seems like perhaps it might be better to invest in property and quit wasting my rent money every month. I figure I'll likely be…"
+   },
+   {
+    "id": "money-50018",
+    "title": "Want to retire at 55, but 401(k) starts paying at 59.5 years old",
+    "body": "Right now, I am on my late 20's, and I have this plan on retiring at 55 years old, instead of the usual retirement age of 62. For this, I plan to save money enough to cover my expenses from the day of retirement, until I am able to get 401(k) and/or Social Security benefits. I am also planning to be debt-free (no mortgage, car, credit car or personal loans payments). I will soon be able to start contributing to a 401k again. Although I favor these types of plans, what it always bothers me is that I cannot touch this money until I am 59.5 years, which is different from the age I want to…"
+   },
+   {
+    "id": "money-139904",
+    "title": "Type of account for investing surplus funds when planning to retiring early?",
+    "body": "How do people retire early? Say that their debts (including house) are paid in full, they have ample money already saved in IRAs, 401ks, etc., they are expecting a pension, and have earned enough SS credits so that at age 65, their expected annual income from all these sources will far exceed their expenses and spending. Assume they are a married couple in their 40s. What type of account should they fund now to give them a shot at using that savings to pay for their lifestyle in their 50s, before they access their retirement options (which aren't to be touched for at least a decade)? Is it…"
+   },
+   {
+    "id": "money-58221",
+    "title": "Investment strategy for retired couple",
+    "body": "My parents are retired (71 and 75), their house is paid off, and they have a moderate amount of savings between some IRAs and bank accounts. All of their savings is in cash or money markets, and it has been that way for awhile. They recently asked me to help them out with managing their money. My initial reaction is to not change anything given their age. I had thought about putting some portion of their savings into a bond ETF, but you hear talk in the news about a current \"bond bubble\" so I'm thinking even that might be too risky of an investment for them. Is it reasonable for a couple in…"
+   },
+   {
+    "id": "money-67526",
+    "title": "Conservative ways to save for retirement?",
+    "body": "I was just wondering if there were any conservative ways to save for retirement. I am currently 24 years old and I started my first salaried job out of college a month ago. I am extremely conservative with my money and I am not entirely comfortable with a 401k because it seems to me that I am gambling with my money. That being said, I still did sign up for my companies 401k program and plan to put as much as they match to make the most out of it. But are there any more ways to save for retirement that are more conservative?"
+   },
+   {
+    "id": "money-7616",
+    "title": "Saving for retirement: How much is enough?",
+    "body": "How to save I'm in my late twenties and am trying to get started off on the right foot saving for retirement. I have learned that retirement savings should usually be placed in retirement accounts in the following order: Roth 401(k) - Just enough to get the maximum company match. (if available) Roth IRA - Up to the annual max. ($5k per person for 2010/2011) Spouse's Roth IRA - Up to the annual max. ($5k per person for 2010/2011) Roth 401(k) - The rest of the way up to the annual max. ($16.5k per person for 2010) (Please let me know if you disagree.) My understanding is that the 401(k) and IRA…"
+   },
+   {
+    "id": "money-14036",
+    "title": "\"One should save about 15% of their income for retirement.\" What assumptions are implicit in that statement?",
+    "body": "I read a lot of websites that say, \"I've run the numbers, and you should be saving around X% of your income for retirement in order to be safe, and have fruitful golden years.\" With X% being a number at or around 15%. Getting to their assumptions when they \"ran the numbers\" has proved to be nigh impossible. They also seem to be limited to items like, you make $50,000 per year and your investments return 10%. There has to be more underlying assumptions, therefore, I am asking: What assumptions are tacit in the statement that \"saving and properly investing 15% of one's income over a lifetime is…"
+   },
+   {
+    "id": "money-60397",
+    "title": "401k compound interest vs other compound interest",
+    "body": "Whenever I see the presentations or documents imploring me to invest in 401k and retirement, it always shows a nice graph showing a 7% compound interest and how less money saved earlier in your 20s grows to be higher than money starting to get saved in your 30s. Here's a nice article in Business Insider explaining this . I've attached the graph similar to one in many 401k presentations (from the same link). I understand the importance of investing in a 401K, particularly if the company offers matching, but two related questions: Why would the compounding interest for a 401k be different from…"
+   },
+   {
+    "id": "money-2075",
+    "title": "In general, is it financially better to buy or to rent a house?",
+    "body": "I know this differs from country to country, from person to person (depending on how much you already have saved), but I'm curious about the simplest example. Let's say I have little to no money. I can: Get a loan and buy a house, or I can live for the rest of my life in rent and save the extra money (investing and stuff). Which is generally the better option (financially)?"
+   }
+  ]
+ },
+ {
+  "pick_id": "travel-37013",
+  "pick": "Is it rude to give up your seat in Japan?",
+  "posts": [
+   {
+    "id": "travel-124592",
+    "title": "Is tipping considered rude in Japan",
+    "body": "In japan, is it considered rude to leave a tip in Restaurant/Pub? I read that tip was even refused at pubs. Generally in Europe/India, i leave a tip and it is expected. Update: I am now back from my trip. So yes, I can confirm that, there was no practice of tipping. Only place which was exception was Osaka where I was at a shop to buy Takoyaki and the shop owner didn't return change and I had to ask for it."
+   },
+   {
+    "id": "travel-66565",
+    "title": "How to reserve a seat with Japan Railways (JR)?",
+    "body": "Especially for all-reserved trains , but also for others, one sometimes needs or wants to reserve a seat on a JR train, even with a rail pass. When and how can one do so?"
+   },
+   {
+    "id": "travel-37017",
+    "title": "Are the From and To stations in Indian train tickets only about seating?",
+    "body": "I've seen in mentioned in a few places online that when you book a ticket from point A to point B in a train, you automatically get the right to travel from the originating point O of the train till the terminal point T, except that you only get your own seat/berth during the duration it's traveling from A to B. That sounds pretty preposterous, but I've seen it repeated enough times that I wonder if it's true."
+   },
+   {
+    "id": "travel-105867",
+    "title": "Is 'wai' greeting a serious thing? Is it inappropriate to 'over-wai'?",
+    "body": "This morning I had to go to Phnom Penh and Giant Ibis bus company had all the seats booked. Normally there was always space, but due to high season, the bus was full. However, they were very nice and when they couldn't get me a seat with their competitor's Mekong, which was also full, they allowed me to ride on an extendable seat that blocks the path in the bus. For which I was enormously grateful, so I 'wai-ed' the girl at the desk 3 times with hands very high, and her smile died for a moment. It felt like I have done something inappropriate, although we have been very informal at that…"
+   },
+   {
+    "id": "travel-47523",
+    "title": "Strategy to improve seats on a flight?",
+    "body": "I'm not talking about getting a business class upgrade. I'm talking about where you're in Economy, you look at your ticket and you realise you're in the back row, middle seat for a 15 hour flight. Sometimes I've been lucky enough to have a FA offer me a different seat when wedged between two large military personnel in the back row, but sometimes you don't want to have to rely on this... What strategies can one use before / after boarding to improve one's seat in the same class ? edit: for example, I've heard about waiting to be the last to board, that way as you walk in, if you see a seat…"
+   },
+   {
+    "id": "travel-58208",
+    "title": "Is it ever a good strategy to not select a seat when you are in unassigned status on American Airlines?",
+    "body": "So here's my not-so-hypothetical situation. My wife and I are on an American Airlines flight and for the longest leg (~6 hours) there are only \"Premium\" economy seats and crappy (single middle) seats left. I just got changed to this flight because of a night-before cancellation, so I didn't even have a chance to pick a good seat from the free options despite booking this trip 2 months prior to departure. So here's my theory that I'm trying to validate/invalidate. If I don't pick a seat and let them assign it at the gate, it seems like the odds improve to get a \"Premium economy\" seat. My…"
+   },
+   {
+    "id": "travel-73634",
+    "title": "Will I have to pay extra for a seat if no standard are left?",
+    "body": "I am flying in a few days and I was picking seats for my partner and I hoping that we could be next to each other. The first flight was fine and I got seats but the second did not have any standard seats left. There were plenty of premium seats but I would prefer not to pay extra. So my question is will I have to pay extra or risk not getting a seat on the flight at all if I wait? It is an international American Airlines flight if that makes a difference."
+   },
+   {
+    "id": "travel-43590",
+    "title": "Can I converse with Japanese travellers on the Shinkansen or is it rude?",
+    "body": "I'm planning to travel from Osaka to Tokyo and back, and since the ride will be long, I think it's the perfect time to make friends. However, I'm unsure how the Japanese see this kind of behaviour - a stranger suddenly conversing with them who is a foreigner. Is it considered rude? Is it a case-to-case basis? Additional info : I can speak Japanese. I've been studying it for a year. I am at a conversational level but still not as good as locals and I may not know some words they might throw at me."
+   },
+   {
+    "id": "travel-1428",
+    "title": "How to book a bassinet for an infant on a flight?",
+    "body": "We are planning a trip with an infant and have heard that you can book a bassinet for the flight. How do you book it? Is it tied to your seat assignment? And if the seat with the bassinet is taken by someone without an infant, will they change your seat assignment?"
+   },
+   {
+    "id": "travel-78451",
+    "title": "Japan cheapest way to travel? Is carpool/ride share common in Japan?",
+    "body": "I will be travelling to Japan for 2 weeks and found train tickets little bit expensive. Usually i travel like a backpacker and always travel with a budget. I will be staying different cities in Japan and looking for a cheapest possible option to move within different cities. In the past especially affluent countries, i have used extensively buses and sometimes shared rides which proved really feasible. I need to know the following few questions: 1 Is ride share/ carpool common in Japan? 2 Are bus tickets really the cheapest option to travel in Japan or should I rent a motorbike?"
+   }
+  ]
+ },
+ {
+  "pick_id": "scifi-1520",
+  "pick": "In what order should the Star Wars movies be watched?",
+  "posts": [
+   {
+    "id": "scifi-13125",
+    "title": "Are there any differences between the 3D versions of Star Wars and the previous ones?",
+    "body": "At the moment, I wonder if I should watch the new Star Wars movies (the remastered 3D versions) that are coming up in the cinemas soon. I have heard that there are several minor and major differences between the original Star Wars movies and the new versions, so I wonder, what are those differences? Obviously, there is the 3D gimmick, but what other changes are known by now? I went to the Wikipedia article on the subject but it barely mentions the 3D movies."
+   },
+   {
+    "id": "scifi-57035",
+    "title": "In what episode does Anakin get his padawan (Ahsoka) in Star Wars : The Clone Wars?",
+    "body": "I'm trying to watch the Cartoon Network's CGI Star Wars: The Clone Wars from the very beginning, but the version that Netflix has, is when Anakin and Ahsoka already are master/pupil. Where or how can I google to watch the show from the very beginning? As in, since when Anakin gets Ahsoka. I watched the show live when it aired and I've been able to find clips, but no full video or anything."
+   },
+   {
+    "id": "scifi-18890",
+    "title": "Where to start with the Star Wars books?",
+    "body": "I love my sci-fi books, but have never read any of the Star Wars novels. Having looked around there seem to be countless different plots, characters, alternative universes... so I have never picked one up! My question is, what is a good series of Star Wars stories to start on for someone who has only seen the films, but is interested in reading more about the Star Wars universe? Sorry I realize this is of course subjective, but I imagine an answer would point me in the direction of a few particular books or series that were most in-line with the main Star Wars plot (i.e. the films), and were…"
+   },
+   {
+    "id": "scifi-146417",
+    "title": "Which Star Wars film character has the highest ratio of derivative works to screen time?",
+    "body": "There have been several stories (and even entire novels) based on characters appearing in the 8 theatrical Star Wars films (Episodes I-VII and The Clone Wars movie). Which character gets the most interest from derivative works (such as Disney-canon or Legends-canon novels, comics, etc) relative to their actual screen time? For example, IG-88 has less than a minute of screen time and no lines, yet he makes an appearance in no less than 31 derivative works, including a short story devoted to the character, explaining his back story."
+   },
+   {
+    "id": "scifi-49107",
+    "title": "What is the relationship between the three \"Clone Wars\" properties?",
+    "body": "There are three Star Wars animated properties dealing with the clone wars: Star Wars: Clone Wars (2003 TV series) Star Wars: The Clone Wars (2008 film) Star Wars: The Clone Wars (2008 TV series) What is the relationship between these three ? Do they overlap or contradict each other? Do you need to have seen one of them before the others will make sense?"
+   },
+   {
+    "id": "scifi-10542",
+    "title": "Who was \"The Phantom Menace\"?",
+    "body": "This might seem ridiculous, but I realised that, years after I watched the film, I've still no idea to whom the title was referring. Who was it? Anakin - not realising his hidden (phantom) side? Darth Maul - an unknown character, stalking phantom-like after Anakin? Palpatine - hiding (again, like a phantom) his true intentions? Jar Jar Binks - as theorised in this video ? Seriously - who was \"The Phantom Menace\"?"
+   },
+   {
+    "id": "scifi-55408",
+    "title": "Novels set in the Marvel Cinematic Universe?",
+    "body": "I've recently started reading some of the Star Wars extended universe novels, and have really started to enjoy them. I'm also a big fan of the Marvel Cinematic Universe and the storylines and characters in the films. Are there any novels set in this universe? If so, where could I get a list? What order should they be read in (including the timing of watching the films)?"
+   },
+   {
+    "id": "scifi-99302",
+    "title": "What Star Wars Legends (EU) content has successfully become a part of Disney canon?",
+    "body": "As we all know, when Disney took over the galaxy and executed the executive order to rewrite history, the only existing content to still be recognized as canon are the 6 movies, the Clone Wars and the Rebels cartoons. The entire EU is thus relegated as Legends - non-canon, but certainly not to be ignored as a potential source of inspiration for future content. So, are there anything (people, events, tech, locations, books etc.) that originated in the EU but has successfully remained part of D-canon? To put it differently, are there any entities which were not originally considered canon by…"
+   },
+   {
+    "id": "scifi-100400",
+    "title": "Are there Star Wars medical doctors and can/do they scan for midichlorians?",
+    "body": "So JJ Abrams announced a few days ago that the new villain Kylo Ren is NOT a Sith. I kinda don't believe him, because this is the same guy who said Cumberbatch wasn't playing Khan, even after filming on that one had already begun.... But anyways, this got me thinking about how this character would have realized that they have the Force. Which got me thinking about midichlorians. Do only Jedi and Sith know about the midichlorians? Or do they show up on doctor scans? Are there doctors in Star Wars and do they scan for midichlorians (or even know about them)? Would they show up as some kind of…"
+   },
+   {
+    "id": "scifi-115757",
+    "title": "Do we ever see regular (non-stormtrooper) ground troops?",
+    "body": "Until recently, my knowledge of Star Wars was based almost exclusively on countless viewings of the original trilogy, and a couple of viewings of the prequels. On this basis, I had assumed that the entire Imperial Army (i.e., the ground troops) was composed of stormtroopers. But I just read the canonical novel Lords of the Sith , and it makes a clear distinction between regular Imperial troops and stormtroopers: “Bring more stormtroopers? They’ve got a bunch of conscripts and enlistees here now. Nubs looking for adventure, but not true soldiers . Maybe bring more troops, elite troops, and…"
+   }
+  ]
+ }
+]

@@ -37,6 +37,48 @@ Tested on 2,214 real people. Their first 4 questions stand in for quiz picks, an
 
 The quiz always offers the same ten posts, so `export_demo.py` runs the search for each one ahead of time and saves the results to `../posts.js`. The page merges them for a visitor's picks, with no server or API key. All 1,023 ways through the quiz give the same feed as `recommend.py`. Sensitive topics are filtered out by keyword, and the title and opening of every post that can appear were read through as well.
 
+## Ask: answers with sources (full RAG)
+
+Type a question, and `ask.py` answers it using only what community members wrote, with links. If they didn't cover it, it says so.
+
+1. **Retrieve.** Find the five most similar questions by meaning, split their best answers into passages, and re-rank the passages against the question.
+2. **Generate.** Claude writes one to four statements. Each must cite a passage and quote it.
+3. **Check.** Code confirms that every quote is really in the passage, and drops the statement if it isn't.
+
+**Search results.** Tested on 1,000 questions that Stack Exchange users marked as duplicates, so the right match is known. Full table: [results-search.md](results-search.md).
+
+| Search | Right question in the top 5 |
+|---|---|
+| Keyword | 38% |
+| Meaning | 49% |
+| Meaning, titles count extra (used) | **54%** |
+| ... plus keyword | 49% |
+| ... plus re-ranking the questions | 49% |
+
+Adding keyword search and re-ranking are standard advice, and both made this step worse. Counting the title twice helped most, because people search in short phrases and titles are short phrases. The weight was chosen on a separate 1,000 questions.
+
+**Answer results.** Not run yet. `evaluate_answers.py` tests 60 questions: 40 real ones and 20 it should decline, including 10 that sound on topic but can't be answered from posts. It measures whether statements are backed by their source, whether it admits not knowing, and whether the grader itself catches planted mistakes.
+
+To run it, you only need an API key, not the data download:
+
+```bash
+cd vibe-check/search
+python3 -m venv .venv && source .venv/bin/activate   # Python 3.10 or newer
+pip install -r requirements-answers.txt
+export ANTHROPIC_API_KEY=...
+python evaluate_answers.py --limit 3   # a quick try
+python evaluate_answers.py             # about 130 AI calls
+```
+
+To ask your own questions, follow "Run it" below, then:
+
+```bash
+python fetch_answers.py    # downloads about 1 GB
+python ask_search.py       # builds the index, about 5 minutes
+python evaluate_search.py  # rebuilds results-search.md
+python ask.py "is it ok to leave a slow cooker on all day"
+```
+
 ## Run it
 
 Needs Python 3.11 or newer.
@@ -59,4 +101,4 @@ python explain.py "Hand-cut dovetails, attempt number 14"
 
 ## Data
 
-Posts come from the [Stack Exchange data dump](https://huggingface.co/datasets/flymin/stackexchange_20260331) (community release, data to March 31, 2026), licensed [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). Every post keeps its link and author. The data isn't stored in this repo. The test uses only which questions the same account asked or answered, with account ids replaced by plain numbers.
+Posts come from the [Stack Exchange data dump](https://huggingface.co/datasets/flymin/stackexchange_20260331) (community release, data to March 31, 2026), licensed [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). Every post keeps its link and author. The full data isn't stored in this repo, only the posts used in the demo and the passages used in the answer test (`answer-cases.json`, `reason-cases.json`). The test uses only which questions the same account asked or answered, with account ids replaced by plain numbers.
