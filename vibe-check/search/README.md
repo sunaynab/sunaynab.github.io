@@ -63,7 +63,7 @@ To run it, you only need an API key, not the data download:
 
 ```bash
 cd vibe-check/search
-python3 -m venv .venv && source .venv/bin/activate   # Python 3.10 or newer
+python3 -m venv .venv && source .venv/bin/activate   # Python 3.11 or newer
 pip install -r requirements-answers.txt
 export ANTHROPIC_API_KEY=...
 python evaluate_answers.py --limit 3   # a quick try
