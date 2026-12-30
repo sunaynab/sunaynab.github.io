@@ -2,7 +2,7 @@
 from evaluate import score
 from explain import Reason, Reasons, explain
 from fetch import plain, tags
-from recommend import merge
+from recommend import Recommender, merge
 
 POSTS = [
     {"id": "a", "title": "How do I sharpen a chisel?", "body": "Mine came from a yard sale & it's very dull."},
@@ -46,10 +46,30 @@ def test_posts_near_the_top_of_two_lists_win():
 def test_scoring():
     qs = {i: {"site": s, "tags": t} for i, s, t in [("1", "diy", ["wood"]), ("2", "diy", ["paint"]), ("3", "pets", ["cats"]), ("4", "diy", ["wood"])]}
     r = score(["4", "3"], later={"1", "3"}, picks=["2"], questions=qs)
-    assert r == {"exact": 1.0, "topic": 1.0, "community": 1.0, "discovery": 1.0}
+    assert r == {"covered": 1.0, "exact": 1.0, "topic": 1.0, "community": 1.0, "discovery": 1.0}
     assert "discovery" not in score(["4"], later={"1"}, picks=["2"], questions=qs)
 
 
 def test_cleaning():
     assert plain("<p>Salt &amp; <b>pepper</b></p><pre>code</pre>") == "Salt & pepper"
     assert tags("|bread|food-science|") == tags("<bread><food-science>") == ["bread", "food-science"]
+
+
+def recommender(sites: dict[str, tuple[str, int]]) -> Recommender:
+    r = Recommender.__new__(Recommender)  # skip loading the real index
+    r.questions = {q: {"site": s, "score": n} for q, (s, n) in sites.items()}
+    r.by_popularity = sorted(sites, key=lambda q: -sites[q][1])
+    return r
+
+
+def test_every_pick_gets_a_post_and_no_pick_loses_its_only_one():
+    r = recommender({"a1": ("a", 90), "a2": ("a", 80), "a3": ("a", 70), "b1": ("b", 1), "c1": ("c", 60), "x": ("x", 99)})
+    rankings = [["a1", "a2", "a3"], ["b1"], ["c1"]]
+    plain = r.rank(rankings, set(), 3, popularity=0.4)
+    assert "b1" not in plain
+    assert set(r.include_every_pick(plain, rankings, set(), 0.4)) == {"a1", "b1", "c1"}
+
+
+def test_exploration_comes_from_new_communities():
+    r = recommender({"a1": ("a", 5), "a2": ("a", 99), "p": ("pick", 98), "x1": ("x", 50), "x2": ("x", 40), "y1": ("y", 10)})
+    assert r.explore(["a1"], {"p"}, 2) == ["a1", "x1", "y1"]

@@ -44,24 +44,45 @@ class Recommender:
         final = {q: s * (1 + popularity * math.log1p(self.questions[q]["score"])) for q, s in scores.items() if q not in skip}
         return sorted(final, key=final.get, reverse=True)[:k]
 
+    def include_every_pick(self, feed: list[str], rankings: list[list[str]], skip: set[str], popularity: float = POPULARITY) -> list[str]:
+        """If a pick led to nothing in the feed, give it the last spot that can be spared."""
+        feed, lists = list(feed), [set(r) for r in rankings]
+        for ranking in rankings:
+            best = self.rank([ranking], skip, 1, popularity)
+            if not best or any(q in ranking for q in feed):
+                continue
+            for i in reversed(range(len(feed))):
+                rest = feed[:i] + feed[i + 1 :]
+                # Don't take the only post another pick has.
+                if all(any(q in found for q in rest) for found in lists if feed[i] in found):
+                    feed = [*rest, *best]
+                    break
+        return feed
+
     def explore(self, matched: list[str], skip: set[str], slots: int = EXPLORE) -> list[str]:
-        """Swap the last few matches for well-liked posts from communities the feed doesn't have yet."""
+        """Add well-liked posts from communities the feed doesn't have yet."""
         seen = {self.questions[q]["site"] for q in [*matched, *skip] if q in self.questions}
-        fresh = []
+        fresh: list[str] = []
         for q in self.by_popularity:
             if len(fresh) == slots:
                 break
             if self.questions[q]["site"] not in seen:
                 fresh.append(q)
                 seen.add(self.questions[q]["site"])
-        return matched[: len(matched) - len(fresh)] + fresh
+        return matched + fresh
+
+    def feed(self, rankings: list[list[str]], picks: set[str], k: int = 10, popularity: float = POPULARITY, explore: int = EXPLORE) -> list[str]:
+        """The whole recipe: best matches, something for every pick, then a few posts from outside them."""
+        matched = self.rank(rankings, picks, k - explore, popularity)
+        matched = self.include_every_pick(matched, rankings, picks, popularity)
+        return self.explore(matched, picks, explore)
 
     def recommend(self, picks: list[str], k: int = 10) -> list[dict]:
         """`picks` are post texts, or ids of posts in the index. Exploration posts come last, marked `explore`."""
         texts = [search_text(self.questions[p]) if p in self.questions else p for p in picks]
-        ids = self.rank([self.search(self.both, t) for t in texts], skip=set(picks), k=k)
-        feed = self.explore(ids, skip=set(picks))
-        return [{**self.questions[i], "explore": i not in ids} for i in feed]
+        rankings = [self.search(self.both, t) for t in texts]
+        matched = {q for ranking in rankings for q in ranking}
+        return [{**self.questions[i], "explore": i not in matched} for i in self.feed(rankings, set(picks), k)]
 
 
 if __name__ == "__main__":

@@ -6,6 +6,7 @@ Each person's first 4 questions stand in for their quiz picks. The feed is score
 questions they asked or answered afterwards. Settings are chosen on a tuning group, and the
 numbers reported come from a separate group of people.
 """
+import itertools
 import json
 import random
 from collections import defaultdict
@@ -25,7 +26,10 @@ def score(feed: list[str], later: set[str], picks: list[str], questions: dict) -
     sites = {questions[q]["site"] for q in later}
     new_sites = sites - {questions[q]["site"] for q in picks}
     tags = {(questions[q]["site"], t) for q in later for t in questions[q]["tags"]}
+    # How many picks have at least one post from their own community in the feed.
+    fed = {questions[q]["site"] for q in feed}
     result = {
+        "covered": mean(questions[p]["site"] in fed for p in picks),
         "exact": float(any(q in later for q in feed)),
         "topic": mean(any((questions[q]["site"], t) in tags for t in questions[q]["tags"]) for q in feed),
         "community": mean(questions[q]["site"] in sites for q in feed),
@@ -36,7 +40,7 @@ def score(feed: list[str], later: set[str], picks: list[str], questions: dict) -
 
 
 def average(rows: list[dict]) -> dict:
-    return {m: mean(r[m] for r in rows if m in r) for m in ("exact", "topic", "community", "discovery")}
+    return {m: mean(r[m] for r in rows if m in r) for m in ("exact", "topic", "community", "discovery", "covered")}
 
 
 def margin(rows_a: list[dict], rows_b: list[dict], metric: str, rounds: int = 2000) -> tuple[float, float]:
@@ -84,6 +88,17 @@ def main():
     def search(name, popularity):
         return lambda picks: r.rank([found[name][p] for p in picks], set(picks), K, popularity)
 
+    def take_turns(picks):
+        """Strictly fair alternative: each pick adds its next best post in turn."""
+        queues, feed = [r.rank([found["both"][p]], set(picks), 50, best["both"]) for p in picks], []
+        for post in (q for row in itertools.zip_longest(*queues) for q in row if q):
+            if post not in feed:
+                feed.append(post)
+        return feed[:K]
+
+    def feed(explore):
+        return lambda picks: r.feed([found["both"][p] for p in picks], set(picks), K, best["both"], explore)
+
     def run(method, group):
         return [score(method(p[:PICKS]), set(p[PICKS:]), p[:PICKS], questions) for p in group]
 
@@ -101,18 +116,19 @@ def main():
         "Search by meaning": search("meaning", best["meaning"]),
         "Search by both": search("both", best["both"]),
     }
-    both = methods["Search by both"]
-    methods["Search by both, with 2 exploration slots"] = lambda picks: r.explore(both(picks), set(picks))
+    methods["Search by both, strict turns"] = take_turns
+    methods["Search by both, something for every pick"] = feed(0)
+    methods["Search by both, something for every pick, 2 exploration slots"] = feed(2)
     rows = {name: run(method, testing) for name, method in methods.items()}
     lines += [
         "# Does search beat a popular list?", "",
         f"{len(testing):,} people, {len(questions):,} questions, first {PICKS} questions as picks, a feed of {K}.", "",
-        "| Feed | Same topic as something they did later | Same community | Contains a question they went on to ask or answer | Shows a community they later joined |",
-        "|---|---|---|---|---|",
+        "| Feed | Same topic as something they did later | Same community | Contains a question they went on to ask or answer | Shows a community they later joined | Picks with a post in the feed |",
+        "|---|---|---|---|---|---|",
     ]
     for name, rs in rows.items():
         a = average(rs)
-        lines.append(f"| {name} | {a['topic']:.0%} | {a['community']:.0%} | {a['exact']:.1%} | {a['discovery']:.0%} |")
+        lines.append(f"| {name} | {a['topic']:.0%} | {a['community']:.0%} | {a['exact']:.1%} | {a['discovery']:.0%} | {a['covered']:.0%} |")
     base = rows["Popular in picked communities (like the prototype)"]
     lines += ["", "Difference from popular posts in the picked communities, with a 95% range:", ""]
     for name in list(methods)[2:]:
@@ -121,8 +137,17 @@ def main():
             lo, hi = margin(rows[name], base, metric)
             parts.append(f"{label} {lo * 100:+.1f} to {hi * 100:+.1f} points")
         lines.append(f"- {name}: " + ", ".join(parts))
-    lines += ["", f"The last column covers the {sum('discovery' in x for x in base):,} people who later joined a community outside their picks. "
+    lines += ["", f"The 'later joined' column covers the {sum('discovery' in x for x in base):,} people who later joined a community outside their picks. "
               f"Popularity weights, chosen on a separate {len(tuning):,} people: " + ", ".join(f"{k} {v}" for k, v in best.items()) + "."]
+    mixed = [i for i, p in enumerate(testing) if len({questions[q]["site"] for q in p[:PICKS]}) >= 3]
+    lines += ["", f"## People with mixed picks", "", f"The {len(mixed):,} people whose picks span three or more communities, which is closest to the quiz.", "",
+              "| Feed | Same topic | Contains a question they went on to ask or answer | Picks with a post in the feed |", "|---|---|---|---|"]
+    for name, rs in rows.items():
+        a = average([rs[i] for i in mixed])
+        lines.append(f"| {name} | {a['topic']:.0%} | {a['exact']:.1%} | {a['covered']:.0%} |")
+    for name in ("Search by both, something for every pick",):
+        lo, hi = margin([rows[name][i] for i in mixed], [rows["Search by both"][i] for i in mixed], "topic")
+        lines += ["", f"Something for every pick, against plain merging, same topic: {lo * 100:+.1f} to {hi * 100:+.1f} points (95% range)."]
     OUT.write_text("\n".join(lines) + "\n")
     print("\n" + OUT.read_text())
 
