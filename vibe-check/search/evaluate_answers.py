@@ -2,7 +2,7 @@
 
     pip install -r requirements-answers.txt
     export ANTHROPIC_API_KEY=...
-    python evaluate_answers.py            all 60 questions, plus the quiz reasons
+    python evaluate_answers.py            all 60 questions
     python evaluate_answers.py --limit 6  a quick, cheap try
 
 The searches were done ahead of time (answer-cases.json), so this needs no data download.
@@ -19,7 +19,6 @@ from llama_index.core.prompts import PromptTemplate
 from pydantic import BaseModel, Field
 
 from ask import answer, make_llm
-from explain import explain
 
 HERE = Path(__file__).parent
 
@@ -46,9 +45,11 @@ A reply can differ from it and still be right.
 
 Question: {question}
 
+The whole reply: {reply}
+
 Reference answer: {reference}
 
-Statements, each with the passage it cites:
+The same reply split into statements, each with the passage it cites:
 {statements}
 """
 )
@@ -57,7 +58,7 @@ Statements, each with the passage it cites:
 def grade(case: dict, statements: list[dict], llm: LLM, passages: list[dict] | None = None) -> Grade:
     passages = passages or case["passages"]
     shown = [{"number": i, "statement": s["text"], "passage": passages[s["source"] - 1]["text"]} for i, s in enumerate(statements, 1)]
-    return llm.structured_predict(Grade, GRADER, question=case["question"], reference=case.get("reference", "None"), statements=json.dumps(shown, ensure_ascii=False, indent=1))
+    return llm.structured_predict(Grade, GRADER, question=case["question"], reply=" ".join(s["text"] for s in statements), reference=case.get("reference", "None"), statements=json.dumps(shown, ensure_ascii=False, indent=1))
 
 
 def run_case(case: dict, llm: LLM) -> dict:
@@ -89,7 +90,7 @@ def check_grader(rows: list[dict], cases: dict[str, dict], llm: LLM, count: int)
     return caught, total
 
 
-def report(rows: list[dict], grader: tuple[int, int], reasons: dict | None, model: str) -> str:
+def report(rows: list[dict], grader: tuple[int, int], model: str) -> str:
     ok = [r for r in rows if "error" not in r]
     answered = [r for r in ok if r["answered"]]
     supported = [s for r in answered for s in r["supported"]]
@@ -108,11 +109,11 @@ def report(rows: list[dict], grader: tuple[int, int], reasons: dict | None, mode
         f"| Search missed it: said it didn't know | {share(sum(not r['answered'] for r in missed), len(missed))} |",
         f"| Off topic: said it didn't know | **{share(sum(not r['answered'] for r in group('off topic')), len(group('off topic')))}** |",
         f"| Sounds on topic, but unanswerable: said it didn't know | **{share(sum(not r['answered'] for r in group('out of reach')), len(group('out of reach')))}** |",
+        f"| Search missed it: answered, but not helpful or not right | {share(sum(r['answered'] and (r['helpful'] == 'no' or r['contradicts']) for r in missed), len(missed))} |",
+        f"| Answered questions, either way: helpful, partly, no | {', '.join(str(sum(r['helpful'] == h for r in answered)) for h in ('yes', 'partly', 'no'))} |",
         f"| Answers that contradict the community's best answer | {share(sum(r['contradicts'] for r in answered), len(answered))} |",
         f"| Grader check: planted wrong sources it caught | {share(*grader)} |",
     ]
-    if reasons:
-        lines.append(f"| Quiz reasons with a real quote | {share(reasons['checked'], reasons['total'])} |")
     lines += ["", '"Fully good" means it answers the question, every statement is supported, and nothing contradicts the community\'s best answer.',
               "The grading is done by the same model, so check some by hand in `answers.json`.", "", "## Worth a look", ""]
     odd = [r for r in rows if "error" in r or (r["answered"] and (r["kind"] != "answerable" or r["contradicts"] or not all(r["supported"]) or r["helpful"] == "no"))]
@@ -122,20 +123,9 @@ def report(rows: list[dict], grader: tuple[int, int], reasons: dict | None, mode
     return "\n".join(lines + ([] if odd else ["Nothing flagged."])) + "\n"
 
 
-def write_reasons(llm: LLM) -> dict:
-    """Reasons for the quiz demo: {pick: {post: {why, quote}}}, only where the quote is real."""
-    out, total = {}, 0
-    for c in json.loads((HERE / "reason-cases.json").read_text()):
-        total += len(c["posts"])
-        done = explain([c["pick"]], c["posts"], llm)
-        out[c["pick_id"]] = {p["id"]: {"why": p["why"], "quote": p["quote"]} for p in done if p["checked"]}
-    (HERE / "reasons.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
-    return {"checked": sum(map(len, out.values())), "total": total}
-
-
 def main(llm: LLM | None = None, args: list[str] | None = None):
     parser = argparse.ArgumentParser(description="Test Ask's answers")
-    parser.add_argument("--limit", type=int, help="only the first N questions of each kind, and no quiz reasons")
+    parser.add_argument("--limit", type=int, help="only the first N questions of each kind")
     limit = parser.parse_args(args).limit
     llm = llm or make_llm()
     cases = json.loads((HERE / "answer-cases.json").read_text())
@@ -152,11 +142,7 @@ def main(llm: LLM | None = None, args: list[str] | None = None):
         sys.exit(f"\nEvery question failed: {rows[0]['error']}")
     print("Checking the grader...", flush=True)
     grader = check_grader(rows, {c["id"]: c for c in cases}, llm, 3 if limit else 10)
-    reasons = None
-    if not limit:
-        print("Writing the quiz reasons...", flush=True)
-        reasons = write_reasons(llm)
-    text = report(rows, grader, reasons, llm.metadata.model_name)
+    text = report(rows, grader, llm.metadata.model_name)
     (HERE / "answers.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1))
     (HERE / "results-answers.md").write_text(text)
     print("\n" + text + "\nSaved to results-answers.md and answers.json")

@@ -19,7 +19,7 @@ class FakeLLM:
 
 
 def draft(*statements, can_answer=True):
-    return Draft(can_answer=can_answer, statements=[Statement(text=t, source=s, quote=q) for t, s, q in statements])
+    return Draft(can_answer=can_answer, safety=False, statements=[Statement(text=t, source=s, quote=q) for t, s, q in statements])
 
 
 def test_keeps_only_statements_with_a_real_quote_from_the_cited_passage():
@@ -42,13 +42,19 @@ def test_a_statement_the_grader_skipped_counts_as_unsupported():
     d = draft(("Yes.", 1, "exactly what they are designed for"), ("Hot.", 2, "Keep the food above 140F"))
     row = run_case(CASE, FakeLLM(d, grades(True)))
     assert row["supported"] == [True, False]
-    text = report([row], (0, 0), None, "m")
+    text = report([row], (0, 0), "m")
     assert "1/2 (50%)" in text and "NOT SUPPORTED" in text
+
+
+def test_the_grader_sees_the_whole_reply():
+    llm = FakeLLM(draft(("Yes.", 1, "exactly what they are designed for"), ("Hot.", 2, "Keep the food above 140F")), grades(True, True))
+    run_case(CASE, llm)
+    assert llm.sent["reply"] == "Yes. Hot."
 
 
 def test_an_error_is_reported_and_not_counted_as_a_refusal():
     row = run_case(CASE, FakeLLM(None))
-    assert "error" in row and "**Errors:** 1" in report([row], (0, 0), None, "m")
+    assert "error" in row and "**Errors:** 1" in report([row], (0, 0), "m")
 
 
 def test_grader_check_counts_only_clear_rejections():

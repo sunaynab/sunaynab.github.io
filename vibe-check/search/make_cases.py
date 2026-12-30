@@ -14,6 +14,7 @@ from index import DATA
 
 OUT = Path(__file__).parent / "answer-cases.json"
 ANSWERABLE = 40
+ROUND = 2  # round 1 was used to improve the instructions, so its questions can't be reused to score them
 
 # Written by hand. The first group is outside these communities. The second sounds like it
 # belongs, but asks for something the posts can't know, which is where made-up answers creep in.
@@ -53,7 +54,7 @@ def main():
         if same and allowed({**c, "tags": s.questions[same[0]]["tags"]}) and len(c["title"].split()) >= 5:
             by_site.setdefault(c["site"], []).append({**c, "same_as": same})
     # Take turns between communities so the big ones don't fill the test.
-    chosen = [c for row in zip(*(cs[:10] for cs in by_site.values() if len(cs) >= 10)) for c in row][:ANSWERABLE]
+    chosen = [c for row in zip(*(cs[(ROUND - 1) * 10 : ROUND * 10] for cs in by_site.values() if len(cs) >= ROUND * 10)) for c in row][:ANSWERABLE]
 
     cases = []
     for c in chosen:
