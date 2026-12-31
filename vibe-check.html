@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("js")</script>
 <title>Vibe Check by Sunayna Bhikha</title>
-<meta name="description" content="A 60-second quiz that solves cold start for new users. Product concept and prototype.">
+<meta name="description" content="A quiz that solves cold start, with RAG answers from community posts. Built with LlamaIndex, Claude and Python.">
 <meta property="og:title" content="Vibe Check by Sunayna Bhikha">
 <meta property="og:description" content="A 60-second quiz that solves cold start for new users. Product concept and prototype.">
 <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Noto+Serif+Display:ital,wght@1,400..600&display=swap">
-<link rel="stylesheet" href="style.css?v=51">
+<link rel="stylesheet" href="style.css?v=53">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -29,7 +29,8 @@
   <div class="logo late"><svg class="disc" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="200" fill="#EBA58C"/><g transform="translate(-38 -26) scale(1.16)" fill="none" stroke="#10353D" stroke-width="17" stroke-linecap="round"><path d="M100 250a100 100 0 0 1 200 0"/><path stroke-width="13" d="M130 250h2M150 200l2 2M200 180v2M268 250h2"/><path class="needle" stroke="#FFFFFF" d="M200 250l50-68"/><circle cx="200" cy="250" r="17" fill="#10353D" stroke="none"/><g fill="#FFFFFF" stroke="none"><path class="spark " d="M292 96Q296.2 117.8 318 122Q296.2 126.2 292 148Q287.8 126.2 266 122Q287.8 117.8 292 96Z"/><path class="spark two" d="M326 148Q327.9 158.1 338 160Q327.9 161.9 326 172Q324.1 161.9 314 160Q324.1 158.1 326 148Z"/></g></g></svg></div>
   <h1><span class="line"><span>Vibe Check</span></span></h1>
   <p class="lede late">A 60-second quiz that gets new users to a feed they love.</p>
-  <div class="actions late"><a class="main" href="/vibe-check/">Try the prototype</a><a href="https://github.com/sunaynab/sunayna.github.io/tree/main/vibe-check">Full teardown on GitHub</a></div>
+  <p class="tech late">Built with RAG, LlamaIndex, Claude, vector search and Python</p>
+  <div class="actions late"><a class="main" href="/vibe-check/">Try the prototype</a><a href="https://github.com/sunaynab/sunaynab.github.io/tree/main/vibe-check">Full teardown on GitHub</a></div>
   <p class="small late" style="margin-top:2rem;max-width:38ch">A concept for community and content apps. The&nbsp;posts&nbsp;are real, from Stack Exchange.</p>
  </div>
  <figure class="phone"><video controls playsinline preload="none" width="720" height="1274" poster="vibe-check-poster.jpg?v=9" aria-label="Walkthrough of the Vibe Check quiz, from the first question to a personalized feed. Background music only."><source src="vibe-check-demo.mp4?v=9" type="video/mp4"></video><figcaption>Music only, no narration.</figcaption></figure>
@@ -54,7 +55,32 @@
   <div><h3>But fewer surprises</h3><p>Of people who later joined a new community, only 12% would have seen one.</p></div>
   <div><h3>So I saved two spots</h3><p>Two of ten posts are something new. That&nbsp;12%&nbsp;became 40%, and matches fell to 46%.</p></div>
  </div>
- <p class="small" style="margin-top:2.5rem">This uses public Stack Exchange history. Nobody&nbsp;in&nbsp;it took the quiz. <a href="https://github.com/sunaynab/sunayna.github.io/tree/main/vibe-check/search">See&nbsp;the&nbsp;method&nbsp;and&nbsp;limits</a></p>
+ <p class="small" style="margin-top:2.5rem">This uses public Stack Exchange history. Nobody&nbsp;in&nbsp;it took the quiz. <a href="https://github.com/sunaynab/sunaynab.github.io/tree/main/vibe-check/search">See&nbsp;the&nbsp;method&nbsp;and&nbsp;limits</a></p>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>Then I added RAG</h2>
+ <p>It answers questions using only what community posts say, with sources. If&nbsp;they&nbsp;don't cover it, it says so.</p>
+ <div class="ask">
+  <details name="ask" open><summary>A book series about a Prehistoric Man versus Intelligent Reptilians</summary><div><p>You may be thinking of West of Eden by Harry Harrison.&nbsp;<sup>1</sup> In&nbsp;it,&nbsp;the lizard people use biology-based technology and genetic engineering.&nbsp;<sup>1</sup> It&nbsp;is&nbsp;the first of three books, continuing in Winter in Eden and Return to Eden.&nbsp;<sup>1</sup></p><ol><li><a href="https://scifi.stackexchange.com/a/5271">Trying to Remember a Book that explored evolution of Dinosaurs to intelligence and then encountering humans</a> by&nbsp;<a href="https://scifi.stackexchange.com/users/2495">Nathan Kinsinger</a></li></ol></div></details>
+  <details name="ask"><summary>what does it mean to temper chocolate?</summary><div><p>Tempering chocolate means encouraging the cocoa butter to form a stable Form V crystal structure.&nbsp;<sup>1</sup> The&nbsp;first&nbsp;step is melting the chocolate to a temperature that breaks all of its crystals.&nbsp;<sup>1</sup> Tempered&nbsp;chocolate&nbsp;has a glossy finish, a hard snap, a higher melting temperature, and does not get fat bloom.&nbsp;<sup>1</sup></p><ol><li><a href="https://cooking.stackexchange.com/a/11671">What is the purpose of tempering chocolate?</a> by&nbsp;<a href="https://cooking.stackexchange.com/users/3779">Computerish</a></li></ol></div></details>
+  <details name="ask"><summary>My pug doesn’t eat until fed by hand</summary><div><p>He may have got used to being fed by hand and now expects it.&nbsp;<sup>1</sup> You&nbsp;can&nbsp;gradually move your hand closer to the bowl until he eats from it without your help.&nbsp;<sup>1</sup> Put&nbsp;the&nbsp;food in his bowl and wait, then reward him with treats and praise once he eats from it.&nbsp;<sup>2</sup></p><p class="note">This could affect someone's safety or money, so check with a professional before acting on it.</p><ol><li><a href="https://pets.stackexchange.com/a/16577">Dog refuses to eat unless fed by hand</a> by&nbsp;<a href="https://pets.stackexchange.com/users/9063">Iqbal Khan</a></li><li><a href="https://pets.stackexchange.com/a/16354">Dog refuses to eat unless fed by hand</a> by&nbsp;<a href="https://pets.stackexchange.com/users/7526">Rebecca RVT</a></li></ol></div></details>
+  <details name="ask"><summary>What is my cat Biscuit's vet's phone number?</summary><div><p>I couldn't find a good answer to that in these communities.</p></div></details>
+ </div>
+ <p class="small" style="margin-top:2rem">Saved answers from my test, word for word. Posts&nbsp;are&nbsp;from Stack Exchange, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC&nbsp;BY-SA</a>.</p>
+ <div class="three">
+  <div><h3>95% backed up</h3><p>70 of 74 statements matched the source they cited.</p></div>
+  <div><h3>Knows its limits</h3><p>It declined all 20 questions it couldn't answer.</p></div>
+  <div><h3>Search is the weak spot</h3><p>It answered 25 of 40 real questions, and only about half of those fully.</p></div>
+ </div>
+ <p class="small" style="margin-top:2.5rem">AI graded these, and I checked a sample by hand. <a href="https://github.com/sunaynab/sunaynab.github.io/tree/main/vibe-check/search#ask-answers-with-sources-full-rag">See&nbsp;how&nbsp;it&nbsp;works</a></p>
+</div></section>
+<section class="part"><div class="wrap">
+ <h2>What it's built on</h2>
+ <div class="three">
+  <div><h3>RAG</h3><p>LlamaIndex and Claude, with embeddings, vector search and passage re-ranking.</p></div>
+  <div><h3>Recommendations</h3><p>Vector search with FAISS plus BM25 keyword search, in Python. The&nbsp;quiz&nbsp;itself is JavaScript.</p></div>
+  <div><h3>Skills it covers</h3><p>Cold start, search quality, checking AI against its sources, evals and human review.</p></div>
+ </div>
 </div></section>
 <section class="part"><div class="wrap">
  <h2>How I'd prove it</h2>
@@ -69,7 +95,7 @@
 <a class="down next" href="#more" aria-label="Next section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5.5 12.5L12 19l6.5-6.5"/></svg></a>
 <footer><div class="wrap">
 <h2>Next: <a href="rebuild-dont-restore.html">Rebuild, Don't Restore</a></h2>
-<div class="links"><a href="mailto:sunaynabhikha@gmail.com">sunaynabhikha@gmail.com</a><a href="https://github.com/sunaynab/sunayna.github.io/tree/main/vibe-check">Vibe Check on GitHub</a><a href="projects.html">All projects</a></div>
+<div class="links"><a href="mailto:sunaynabhikha@gmail.com">sunaynabhikha@gmail.com</a><a href="https://github.com/sunaynab/sunaynab.github.io/tree/main/vibe-check">Vibe Check on GitHub</a><a href="projects.html">All projects</a></div>
 </div></footer>
 <script src="site.js?v=6"></script>
 <script src="/analytics.js?v=1"></script>

@@ -324,3 +324,24 @@ figcaption{text-align:center;text-wrap:balance}
  .projects-page .project h2{font-size:clamp(1.5rem,2.3vw,2.5rem);white-space:nowrap}
  .projects-page .project .wrap>p{max-width:min(100%,32ch)}
 }
+/* Ask: saved questions that open to a sourced answer */
+.ask{max-width:42rem;margin:2.5rem auto 0;text-align:left;border-top:1px solid var(--line)}
+.ask details{border-bottom:1px solid var(--line)}
+.ask summary{display:flex;justify-content:space-between;align-items:center;gap:1.25rem;min-height:3.25rem;padding:1rem .25rem;font-weight:700;color:var(--navy);line-height:1.4;cursor:pointer;list-style:none}
+.ask summary::-webkit-details-marker{display:none}
+.ask summary::after{content:"";flex:none;width:.6rem;height:.6rem;margin-top:-.3rem;border:solid var(--indigo);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .25s var(--ease)}
+.ask [open] summary::after{transform:translateY(.3rem) rotate(225deg)}
+.ask details>div{padding:0 .25rem 1.5rem}
+.ask p{max-width:62ch}
+.ask sup{font-size:.7em;font-weight:700;color:var(--indigo);line-height:0}
+.ask .note,.ask ol{font-size:.9375rem;line-height:1.55;color:var(--soft);margin-top:.9rem}
+.ask ol{padding-left:1.25rem}
+.ask li+li{margin-top:.35rem}
+@media(prefers-reduced-motion:reduce){.ask summary::after{transition:none}}
+/* What each project is built with */
+.tech{font-size:.9375rem;line-height:1.5;color:var(--indigo);font-weight:600;text-wrap:balance}
+.head .tech{max-width:34ch;margin:1.1rem auto 0}
+.home .tech{display:block;font-size:.875rem;font-weight:500;margin-top:.5rem}
+.project .wrap>.tech{margin-top:.6rem;font-size:.9375rem}
+@media(min-width:60rem) and (max-height:50rem){.projects-page .project .logo{width:clamp(7.5rem,17svh,9rem);margin-bottom:1.25rem}}
+@media(min-width:60rem){.split .tech{margin-inline:0}.projects-page main{grid-template-rows:auto repeat(6,auto)}.projects-page .project{grid-row:2/span 6}}

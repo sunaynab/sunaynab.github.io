@@ -1,0 +1,93 @@
+[
+ {
+  "id": "travel-3328",
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "pets-20443",
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "boardgames-50343",
+  "supported": [
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "raspberrypi-8610",
+  "supported": [
+   false,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "astronomy-17831",
+  "supported": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "outdoors-28861",
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "raspberrypi-33723",
+  "supported": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "raspberrypi-44852",
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "diy-39138",
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ },
+ {
+  "id": "scifi-197128",
+  "supported": [
+   true,
+   true,
+   true
+  ],
+  "helpful": "yes"
+ }
+]

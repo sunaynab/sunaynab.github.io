@@ -8,6 +8,17 @@
 
 > A product concept for community and content apps, shown in a fictional app. The posts are real questions from Stack Exchange, used under CC BY-SA. The four jokes are made up. Not affiliated with Stack Exchange.
 
+## Built with
+
+| | |
+|---|---|
+| **RAG** | LlamaIndex, Claude, embeddings (BGE), FAISS vector search, cross-encoder re-ranking, checked citations |
+| **Recommendations** | Hybrid search (vectors + BM25 keywords), rank fusion, exploration slots |
+| **Languages** | Python for search and testing, JavaScript for the quiz |
+| **Skills it covers** | Cold start, search quality, RAG evaluation, AI-graded tests with a human check, responsible defaults, product design |
+
+**The RAG feature, Ask,** answers questions using only what community posts say, with sources. In a 60-question test, 95% of its statements were backed by the source they cited, and it declined all 20 questions it couldn't answer. It's a command-line tool with [saved examples on my site](https://sunaynabhikha.com/vibe-check.html). [How it works, results and limits](search/README.md#ask-answers-with-sources-full-rag).
+
 ---
 
 ## The problem
@@ -105,8 +116,8 @@ The goal is retention, not quiz completion. A fun quiz that leads to a bad feed 
 `index.html` is vanilla JavaScript and CSS, with no build step and no dependencies apart from Google Fonts. `posts.js` holds the posts, prepared ahead of time by the Python and LlamaIndex search in [`search/`](search/README.md).
 
 ```bash
-git clone https://github.com/sunaynab/sunayna.github.io.git
-cd sunayna.github.io/vibe-check
+git clone https://github.com/sunaynab/sunaynab.github.io.git
+cd sunaynab.github.io/vibe-check
 open index.html
 ```
 
