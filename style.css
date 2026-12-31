@@ -338,3 +338,10 @@ figcaption{text-align:center;text-wrap:balance}
 .ask ol{padding-left:1.25rem}
 .ask li+li{margin-top:.35rem}
 @media(prefers-reduced-motion:reduce){.ask summary::after{transition:none}}
+/* What each project is built with */
+.tech{font-size:.9375rem;line-height:1.5;color:var(--indigo);font-weight:600;text-wrap:balance}
+.head .tech{max-width:34ch;margin:1.1rem auto 0}
+.home .tech{display:block;font-size:.875rem;font-weight:500;margin-top:.5rem}
+.project .wrap>.tech{margin-top:.6rem;font-size:.9375rem}
+@media(min-width:60rem) and (max-height:50rem){.projects-page .project .logo{width:clamp(7.5rem,17svh,9rem);margin-bottom:1.25rem}}
+@media(min-width:60rem){.split .tech{margin-inline:0}.projects-page main{grid-template-rows:auto repeat(6,auto)}.projects-page .project{grid-row:2/span 6}}
